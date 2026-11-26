@@ -1,0 +1,38 @@
+{
+  "domain": "Equipment Rental Operations (Crestline Equipment Rentals)",
+  "why_different_from_demos_a_and_b": "Commercial construction/site equipment rental with daily/weekly pricing, security deposits, damage waivers, operator licensing, and wind-speed shutdown rules — unrelated to HR policy or maritime ship spares.",
+  "documents": [
+    "rental_fleet_rates.csv",
+    "rental_terms_and_damage_waiver.md",
+    "safety_and_certification_rules.txt"
+  ],
+  "intentionally_supported_areas": [
+    "Equipment specs, daily/weekly rates, and security deposits (CSV)",
+    "Damage waiver (LDW) 12% fee, $1,000 deductible, and exclusions",
+    "Late-return hourly/daily penalty rules and weekend billing rules",
+    "Cancellation notice windows (48h free vs <24h 50% fee)",
+    "Operator certification requirements by equipment class",
+    "Wind-speed shutdown thresholds (28 mph scissor/boom lifts, 20 mph cranes)",
+    "Multi-day rental rate + deposit + LDW cost calculation"
+  ],
+  "intentionally_unsupported_areas": [
+    "Live yard equipment availability / real-time reservation calendar",
+    "Instant customer credit-limit approvals or credit scoring",
+    "Live GPS telematics location of rented machines",
+    "Local municipal road-transport permit legal advice",
+    "Weather forecasts for job sites"
+  ],
+  "cross_document_relationships": [
+    "CSV daily_rate_usd + MD LDW 12% fee + MD security deposit rules (e.g. EX-300 excavator 3-day rental with LDW)",
+    "CSV operator_cert_required + TXT specific certification code & age/training rules (e.g. BL-60 requires IPAF 3b and 21+ age)",
+    "CSV equipment category (Boom Lift / Crane) + TXT wind-speed shutdown limit + MD weather-delay billing policy",
+    "CSV weekly_rate_usd vs daily_rate_usd + MD 4-day weekly cap billing rule (4+ days billed at weekly rate)"
+  ],
+  "known_factual_anchors": [
+    {"id": "A1", "fact": "EX-300 Mini Excavator costs $380/day, $1,420/week, $1,000 deposit, and requires EXC-CAT1 certification."},
+    {"id": "A2", "fact": "4+ consecutive rental days within a 7-day period are billed at the weekly rate (4-day cap rule)."},
+    {"id": "A3", "fact": "Loss & Damage Waiver (LDW) costs 12% of the gross rental charge and reduces customer deductible to $1,000, but does NOT cover tire punctures or unauthorized operator use."},
+    {"id": "A4", "fact": "Boom lifts (BL-60, BL-80) must cease operation when sustained winds exceed 28 mph; mobile cranes (CR-25) shut down above 20 mph."},
+    {"id": "A5", "fact": "Late returns after 09:00 grace end incur 25% of the daily rate per hour up to 3 hours, after which a full additional day is charged."}
+  ]
+}

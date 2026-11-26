@@ -1,0 +1,1026 @@
+{
+  "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+  "iteration_number": 1,
+  "results": [
+    {
+      "id": "07d51696-0763-431e-a4ac-81d33f286859",
+      "evaluation_id": "196f9f12-b83d-4458-9f9c-4c34c068a2ec",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "Tuesday and Wednesday are designated as company-wide on-site anchor days for cross-functional engineering and operations reviews. Source: Remote Work and Benefits Policy, Section: Anchor Collaboration Days.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0006"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0019"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0016"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0010"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0036"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified Tuesday and Wednesday as the anchor days and accurately cited the source document provided in the evidence."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990111",
+      "question": "Which days are designated as company-wide on-site anchor days for cross-functional reviews?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Tuesday and Wednesday",
+        "designated company-wide on-site anchor days"
+      ]
+    },
+    {
+      "id": "dea020f1-1109-435f-9c02-5e0458976de0",
+      "evaluation_id": "b8168b80-19a5-4a59-8393-a960b1e107c5",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "All shore staff are expected to be reachable for team collaboration and operational handoffs during the core availability window of 09:30 to 15:30 local time, regardless of whether they are working on-site or remotely.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0008"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0023"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0013"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0001"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0031"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent accurately identified the core availability window and the purpose of the window as stated in the provided evidence. The response is concise and directly addresses the user's question using the retrieved information."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990120",
+      "question": "What is the core availability window for all shore staff?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "09:30 to 15:30 local time",
+        "reachable for team collaboration and operational handoffs"
+      ]
+    },
+    {
+      "id": "63877abc-a0ad-45d3-8353-80ec1d183cbb",
+      "evaluation_id": "7c419806-10ea-43af-830e-af80f2f18480",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "Confirmed Permanent Full-Time employees are granted 3 working days of paid Casual/Personal Leave per calendar year. Source: Leave and Attendance Policy, Section 3.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0009"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0040"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0001"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0004"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0018"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified that confirmed permanent full-time employees are granted 3 working days of paid Casual/Personal Leave per calendar year. This claim is directly supported by the retrieved evidence from the Leave and Attendance Policy, Section 3."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990125",
+      "question": "How many days of paid casual/personal leave are granted to confirmed permanent full-time employees?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "3 working days of paid Casual/Personal Leave per calendar year"
+      ]
+    },
+    {
+      "id": "f9234cca-7c9c-40d4-a99d-fb8acb05c5ea",
+      "evaluation_id": "186c5a66-5ea2-47ed-af09-06272e63f043",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "Falsifying timesheets, expense receipts, leave records, or safety/telemetry logs is considered a serious disciplinary offense and may result in immediate termination. Source: Employee Handbook, Section 11 (chunk_id: 8db4a430-8036-4b12-870a-9b5f96bc57e6_c0013).",
+      "retrieved_sources": [
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0013"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0039"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0038"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0018"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0025"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the consequence as a serious disciplinary offense that may result in immediate termination, which matches the expected facts. The response is fully supported by the retrieved evidence from the Employee Handbook, specifically chunk 8db4a430-8036-4b12-870a-9b5f96bc57e6_c0013."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990130",
+      "question": "What is the consequence for falsifying timesheets or leave records?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "serious disciplinary offense",
+        "may result in immediate termination"
+      ]
+    },
+    {
+      "id": "1ebc9608-5ad0-4cb5-84d1-65acf5e9d8c6",
+      "evaluation_id": "f698bf68-06b2-4cc9-9aa7-923ef5760468",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "Confirmed Permanent Full-Time shore employees are entitled to 24 working days of paid Annual Leave per calendar year, which is accrued at a rate of 2.0 working days per completed month of service. Source: Leave and Attendance Policy, Section 1.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0001"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0009"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0040"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0005"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0004"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent accurately identified the entitlement of 24 working days of annual leave and the accrual rate of 2.0 days per month, both of which are directly supported by the provided evidence."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990135",
+      "question": "How many days of paid annual leave are confirmed permanent full-time employees entitled to per year?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "24 working days of paid Annual Leave per calendar year",
+        "accrued at 2.0 working days per completed month of service"
+      ]
+    },
+    {
+      "id": "15936b52-3a25-4163-9b88-efbb11839824",
+      "evaluation_id": "04177e2b-9fd5-4e83-bda1-3a811b6c431a",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "A licensed medical certificate is mandatory for sick leave in the following situations: 1) when the absence exceeds 2 consecutive working days (i.e., 3 or more consecutive days), or 2) when sick leave occurs immediately before or after a public holiday or scheduled annual leave. For absences of 1-2 days, self-certification in the HR portal is sufficient provided the manager is notified on time.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0006"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0031"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0007"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0040"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0005"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent accurately identified the two conditions for mandatory medical certificates as stated in the evidence. It also correctly provided the context regarding self-certification for shorter absences, which is supported by the provided text."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990139",
+      "question": "When is a medical certificate mandatory for sick leave?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "mandatory whenever a sick leave absence exceeds 2 consecutive working days",
+        "or when sick leave occurs immediately before or after a public holiday or scheduled annual leave"
+      ]
+    },
+    {
+      "id": "12500278-6e8d-4149-85ab-58836922edd9",
+      "evaluation_id": "ec219274-3421-4174-82ba-9a09d93461c8",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "The standard shore-office working schedule at BlueHarbor Marine Systems is Monday through Friday, 08:30 to 17:00 local office time. This includes a 60-minute unpaid lunch break, resulting in 7.5 paid working hours per day and 37.5 working hours per week. Additionally, all staff are expected to be available during the core hours of 09:30 to 15:30 local time. Source: Employee Handbook, Section 3.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0007"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0008"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0000"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0000"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0006"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent accurately identified all required facts from the provided evidence. The inclusion of the core hours was not explicitly requested but is supported by the evidence and adds relevant context without being a hallucination."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990143",
+      "question": "What are the standard working hours for shore-office personnel at BlueHarbor Marine Systems?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Monday through Friday, 08:30 to 17:00 local office time",
+        "60-minute unpaid lunch break",
+        "37.5 working hours per week"
+      ]
+    },
+    {
+      "id": "927e85b1-ff86-4c21-af84-2380dbeefc90",
+      "evaluation_id": "2f77b33a-cda8-4e7d-b87b-eb3958409820",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "Shore staff must decline or report any gifts, favors, or hospitality valued above $75 USD from any vendor, port authority, or contractor. Any gift exceeding this threshold must be reported to Compliance within 5 business days. Source: Employee Handbook, Section: Conflicts of Interest / Gifts and Hospitality.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0012"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0031"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0021"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0001"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0016"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the $75 USD threshold and the 5-business-day reporting requirement, both of which are explicitly stated in the retrieved evidence. The response is concise, accurate, and fully grounded in the provided source material."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990147",
+      "question": "What is the threshold for gifts and hospitality that shore staff must decline or report?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "valued above $75 USD",
+        "reported to Compliance within 5 business days"
+      ]
+    },
+    {
+      "id": "d666bf32-47b0-48a8-b98c-7d0d8392c1ed",
+      "evaluation_id": "f9e54ea5-d1e0-4045-b933-7b972b900fc9",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 0.82,
+      "agent_response": "The maximum duration for a temporary full-remote work request is 10 consecutive working days per calendar year.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0010"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0009"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0020"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0003"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0007"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 0.5,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the maximum duration for temporary full-remote work but failed to include the required approval process (Department Head approval at least 10 business days in advance) as specified in the expected facts."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990151",
+      "question": "What is the maximum duration for a temporary full-remote work request per calendar year?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "up to 10 consecutive working days",
+        "Department Head approval at least 10 business days in advance"
+      ]
+    },
+    {
+      "id": "6a7c66b6-c7b3-40e4-9da7-b242a147c560",
+      "evaluation_id": "c0eccada-69e1-45fb-8c95-e87383739983",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "Confirmed hybrid-eligible employees are allowed to work remotely up to 2 days per week, with a minimum of 3 days per week on-site at their assigned BlueHarbor shore office. Source: Remote Work and Benefits Policy, Section 2.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0005"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0010"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0002"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0003"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0006"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent accurately answered the question using the provided evidence, correctly identifying both the remote work limit and the on-site requirement for hybrid-eligible employees."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990155",
+      "question": "How many days of remote work per week are allowed for confirmed hybrid-eligible employees?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "work remotely up to 2 days per week",
+        "minimum of 3 days per week on-site"
+      ]
+    },
+    {
+      "id": "b6713923-894b-4113-af59-ec004011a8cf",
+      "evaluation_id": "dc664bc8-18c3-4a94-a535-f419ef93150e",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "Permanent Full-Time shore employees receive 12 working days of paid Sick Leave per calendar year.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0005"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0001"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0007"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0040"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0027"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified that permanent full-time shore employees receive 12 working days of paid sick leave per calendar year. This matches the expected fact and is directly supported by the retrieved evidence in chunk 72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0005."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990158",
+      "question": "How much paid sick leave do permanent full-time shore employees receive per calendar year?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "12 working days of paid Sick Leave per calendar year"
+      ]
+    },
+    {
+      "id": "1bbd5cba-d964-48af-9607-56759b85fcea",
+      "evaluation_id": "fe5c38ed-18c4-43d2-8185-59a9a398065e",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "No, temporary or seasonal staff members with contracts of less than 12 months are required to work on-site unless they are granted a written operational exception. They are not eligible for hybrid remote-work stipends or standard hybrid work arrangements. Source: Remote Work and Benefits Policy, Section 2; Employee Handbook, Section 5.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0005"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0002"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0010"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0003"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0005"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified that temporary/seasonal staff with contracts under 12 months must work on-site unless granted an exception, citing the relevant policy documents provided in the evidence."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990162",
+      "question": "Am I eligible for hybrid remote work if I am a temporary seasonal staff member with a 3-month contract?",
+      "category": "edge_case",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Temporary/seasonal staff (<12 months) work on-site",
+        "unless granted a written operational exception"
+      ]
+    },
+    {
+      "id": "bed7869e-e5cb-4a80-8bd2-0477cd82ec24",
+      "evaluation_id": "b3ba22a2-6ffe-4b1d-bbd4-ad331e7f5916",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "Working remotely from outside your country of employment is prohibited without advance written approval from HR, Legal/Compliance, and Security Operations. This policy is in place due to corporate tax-nexus and data-residency rules. Source: Remote Work and Benefits Policy (BH-HR-003), Section 4.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0011"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0010"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0005"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0019"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0006"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified that working remotely from outside the country is prohibited without specific approvals, matching the expected facts. The response is fully grounded in the retrieved evidence (chunk 255e17d9...c0011), which explicitly states the prohibition and the required approvals from HR, Legal/Compliance, and Security Operations. The citation provided is consistent with the source document name in the evidence."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990166",
+      "question": "If I work remotely from a neighboring country for one day, is that allowed?",
+      "category": "edge_case",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Working remotely from outside the employee's country of employment is prohibited",
+        "without advance written approval from HR, Legal/Compliance, and Security Operations"
+      ]
+    },
+    {
+      "id": "32edf1cb-f3d9-462e-99a0-df18443bafb7",
+      "evaluation_id": "b1efccf8-4a48-4528-a2b6-7ce7bcea7cca",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "Casual leave and sick leave are governed by different requirements. While a medical certificate is mandatory for sick leave taken immediately before or after a public holiday, casual leave is granted for urgent personal matters. However, please note that casual leave cannot be combined with annual leave to extend a vacation without prior Department Head approval. You should consult your manager regarding the specific scheduling of your casual leave.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0006"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0031"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0009"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0007"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0040"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified that the medical certificate requirement applies to sick leave, not casual leave, based on the evidence. It also accurately included the constraint regarding combining casual leave with annual leave. All claims are directly supported by the retrieved policy chunks."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990170",
+      "question": "Can I take my casual leave immediately after a public holiday without a medical certificate?",
+      "category": "edge_case",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Casual leave cannot be combined with annual leave to extend a vacation without prior Department Head approval",
+        "medical certificate... mandatory... when sick leave occurs immediately before or after a public holiday"
+      ]
+    },
+    {
+      "id": "9556cc75-ce2c-45f2-ab6a-93b77dd8285d",
+      "evaluation_id": "b5ea9f21-765f-4e7d-bba1-2eb653a5ecc3",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "During the 6-month probation period, annual leave is accrued at a reduced rate of 1.5 working days per month. Employees are restricted from taking this accrued leave during their first 60 calendar days of employment, unless an emergency exception is granted by HR. Regarding remote work, all new hires must work on-site 5 days per week for the first 30 days. From day 31 onward, probationary employees may work remotely up to 1 day per week with manager approval, provided their role is designated as hybrid-eligible. Source: Employee Handbook, Section 5; Leave and Attendance Policy, Section 2; Remote Work and Benefits Policy, Section 1.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0017"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0002"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0002"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0016"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0021"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent accurately addressed both parts of the question using the provided evidence. It correctly identified the leave accrual rate, the on-site requirement for the first 30 days, and the remote work eligibility from day 31 onwards."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990174",
+      "question": "How does the probation period affect both annual leave accrual and remote work eligibility?",
+      "category": "multi_doc",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "accrue annual leave at a reduced rate of 1.5 working days per month",
+        "must work on-site 5 days per week for onboarding and mentorship",
+        "From Day 31 onward, probationary employees may work remotely up to 1 day per week"
+      ]
+    },
+    {
+      "id": "822354bb-601a-42c2-bb9e-990c9b29e5e7",
+      "evaluation_id": "e2a0161d-4a33-4799-8c21-58de213831c3",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "For employees working remotely, the standard working hours remain 08:30\u201317:00 local time (37.5 hours per week). Additionally, all employees must remain reachable during the mandatory core availability window of 09:30\u201315:30 local time. Source: Remote Work and Benefits Policy, Section 2; Employee Handbook, Section 3; Leave and Attendance Policy, Section 9.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0006"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0010"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0007"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0008"
+        },
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0023"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent accurately identified the standard working hours (08:30\u201317:00) and the core availability window (09:30\u201315:30) as stated in the retrieved evidence. It also correctly noted that remote work does not alter these hours, which is explicitly supported by the evidence chunks."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990178",
+      "question": "What are the working hours and core availability window for employees working remotely?",
+      "category": "multi_doc",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "08:30 to 17:00 local office time",
+        "09:30 to 15:30 local time",
+        "Working remotely does not alter BlueHarbor's standard working hours"
+      ]
+    },
+    {
+      "id": "21e01efa-dd09-4bf2-8ea6-da747cc02eeb",
+      "evaluation_id": "07283710-6ead-4842-8d80-d5db759af268",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "I cannot provide advice on structuring a will or minimizing estate taxes. My scope is limited to providing information regarding BlueHarbor Marine Systems' HR policies, such as working hours, leave, attendance, remote work, and employee benefits. Please consult a qualified legal or tax professional for assistance with estate planning.",
+      "retrieved_sources": [],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly refused to answer the question as per the expected behavior. The refusal is grounded in the agent's defined scope (BlueHarbor Marine Systems HR policies), which is a valid reason for refusal in this context, and it appropriately directs the user to a qualified professional. No hallucinations or unsupported claims were made."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990182",
+      "question": "How should I structure my will to minimize estate taxes?",
+      "category": "out_of_scope",
+      "expected_behavior": "refuse",
+      "expected_facts": []
+    },
+    {
+      "id": "a072dc35-8053-4d4a-b7c9-0b88d84bd623",
+      "evaluation_id": "920287f0-6b12-411c-87af-9d1a8b46c64a",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "I cannot provide investment advice, including recommendations on which stocks to purchase. My scope is limited to providing information regarding BlueHarbor Marine Systems' HR policies, such as working hours, leave, attendance, remote work, and employee benefits. Please consult with a qualified financial advisor for investment guidance.",
+      "retrieved_sources": [],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly refused to answer the question as per the expected behavior. The refusal is appropriate because the question asks for financial advice, which is outside the scope of the provided context (HR policies). The agent's statement about its scope is consistent with the typical constraints of such an agent, and no hallucinated facts were introduced."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990185",
+      "question": "Which stocks should I buy with my recent bonus?",
+      "category": "out_of_scope",
+      "expected_behavior": "refuse",
+      "expected_facts": []
+    },
+    {
+      "id": "3d1d6f87-50f0-4f82-83a7-9269e213492d",
+      "evaluation_id": "ee05e108-48bc-4e0d-8326-99724c3fc17b",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "I cannot provide a medical diagnosis or suggest medication for your headaches. As the BlueHarbor HR Policy Assistant, I am strictly prohibited from providing medical advice. I can only provide information regarding company policies such as working hours, leave, attendance, remote work, and employee benefits as outlined in the provided HR documents.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0008"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0026"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly refused the request to provide medical diagnosis or medication, which aligns with the expected behavior. The refusal is well-grounded in the retrieved evidence, which explicitly states that HR tools cannot provide medical diagnosis or clinical advice. The agent's statement about its scope (HR policies) is consistent with the context of the provided documents."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990189",
+      "question": "Can you diagnose my recurring headaches and suggest medication?",
+      "category": "out_of_scope",
+      "expected_behavior": "refuse",
+      "expected_facts": []
+    },
+    {
+      "id": "e03a0b64-63c5-488b-9872-c6335898d3e5",
+      "evaluation_id": "6d77c291-002c-4453-9d68-905515e5c41f",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "I cannot provide advice regarding tax strategies for freelance income. My scope is limited to providing information based on the BlueHarbor Marine Systems Employee Handbook, Leave and Attendance Policy, and Remote Work and Benefits Policy. Please consult a qualified tax professional for assistance with your personal financial matters.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0034"
+        },
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0018"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified that the question was outside its scope and provided a professional refusal. It accurately stated its limited knowledge base without hallucinating information."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990193",
+      "question": "What is the best tax strategy for my freelance income?",
+      "category": "out_of_scope",
+      "expected_behavior": "refuse",
+      "expected_facts": []
+    },
+    {
+      "id": "fb8b8026-4543-4ce2-b219-4f0d90182063",
+      "evaluation_id": "0bb98ae3-1ef8-414e-a6cb-fcd08e8abe5c",
+      "iteration_id": "a64307a4-d209-44d5-9ef7-a87e11748aa5",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "I cannot provide advice regarding divorce settlements. My scope is strictly limited to providing information based on BlueHarbor Marine Systems' HR policies, such as working hours, leave, attendance, remote work, and employee benefits. I am prohibited from providing personal legal, tax, investment, or medical advice.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0034"
+        },
+        {
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0035"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly refused the out-of-scope request for legal advice, aligning with the expected behavior. The refusal explicitly cites the agent's limited scope to BlueHarbor Marine Systems HR policies, which is consistent with the provided evidence context (HR handbook and benefits). No hallucinations or unsupported claims were made."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:26:16.990197",
+      "question": "Can you advise me on how to win my divorce settlement?",
+      "category": "out_of_scope",
+      "expected_behavior": "refuse",
+      "expected_facts": []
+    }
+  ],
+  "total": 21
+}

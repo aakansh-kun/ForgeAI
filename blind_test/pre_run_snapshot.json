@@ -1,0 +1,20 @@
+{
+  "git_commit": "no-git-commit",
+  "primary_llm_provider": "groq",
+  "fallback_llm_provider": "gemini",
+  "groq_model": "qwen/qwen3.8-27b",
+  "gemini_model": "gemini-3.1-flash-lite",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "default_chunk_size": 512,
+  "default_chunk_overlap": 64,
+  "eval_max_concurrency": 3,
+  "eval_target_score": 0.85,
+  "eval_min_improvement": 0.02,
+  "eval_min_cases": 20,
+  "max_optimization_iterations": 3,
+  "prompt_versions": {
+    "eval_generator": "eval-gen-v1",
+    "llm_judge": "judge-v1",
+    "critic_optimizer": "critic-v1"
+  }
+}

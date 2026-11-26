@@ -1,0 +1,126 @@
+{
+  "overall_status": "READY",
+  "summary": "All 4 evaluated requirements are supported by retrieved knowledge base evidence.",
+  "supported_count": 4,
+  "partial_count": 0,
+  "unsupported_count": 0,
+  "items": [
+    {
+      "requirement": "Annual leave entitlements for shore staff (e.g., number of days, accrual rules).",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunk from hr_policy.md explicitly states that shore staff receive 24 paid annual leave days per year, which directly addresses the requirement for annual leave entitlements.",
+      "evidence": [
+        {
+          "document_id": "0bda0eaf-d3be-44e6-bf32-0e3246f1dd07",
+          "filename": "hr_policy.md",
+          "page_number": null,
+          "section_title": "Annual Leave",
+          "row_number": null,
+          "chunk_id": "0bda0eaf-d3be-44e6-bf32-0e3246f1dd07_c0000",
+          "retrieval_score": 0.752,
+          "excerpt": "# Annual Leave\nShore staff receive 24 paid annual leave days per year."
+        },
+        {
+          "document_id": "0bda0eaf-d3be-44e6-bf32-0e3246f1dd07",
+          "filename": "hr_policy.md",
+          "page_number": null,
+          "section_title": "Sick Leave",
+          "row_number": null,
+          "chunk_id": "0bda0eaf-d3be-44e6-bf32-0e3246f1dd07_c0001",
+          "retrieval_score": 0.3885,
+          "excerpt": "# Sick Leave\nEmployees receive up to 12 paid sick leave days with a medical certificate."
+        }
+      ]
+    },
+    {
+      "requirement": "Sick leave entitlements and requirements (e.g., number of days, medical certificate needs).",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunk from hr_policy.md explicitly states that employees receive up to 12 paid sick leave days and requires a medical certificate, directly addressing the requirement for entitlements and requirements.",
+      "evidence": [
+        {
+          "document_id": "0bda0eaf-d3be-44e6-bf32-0e3246f1dd07",
+          "filename": "hr_policy.md",
+          "page_number": null,
+          "section_title": "Sick Leave",
+          "row_number": null,
+          "chunk_id": "0bda0eaf-d3be-44e6-bf32-0e3246f1dd07_c0001",
+          "retrieval_score": 0.7123,
+          "excerpt": "# Sick Leave\nEmployees receive up to 12 paid sick leave days with a medical certificate."
+        },
+        {
+          "document_id": "0bda0eaf-d3be-44e6-bf32-0e3246f1dd07",
+          "filename": "hr_policy.md",
+          "page_number": null,
+          "section_title": "Annual Leave",
+          "row_number": null,
+          "chunk_id": "0bda0eaf-d3be-44e6-bf32-0e3246f1dd07_c0000",
+          "retrieval_score": 0.336,
+          "excerpt": "# Annual Leave\nShore staff receive 24 paid annual leave days per year."
+        }
+      ]
+    },
+    {
+      "requirement": "Annual leave policy details for shore staff (24 paid days per year).",
+      "critical": false,
+      "support_status": "SUPPORTED",
+      "confidence": 1.0,
+      "reason": "The first retrieved chunk explicitly states that 'Shore staff receive 24 paid annual leave days per year,' which directly and substantively matches the requirement.",
+      "evidence": [
+        {
+          "document_id": "0bda0eaf-d3be-44e6-bf32-0e3246f1dd07",
+          "filename": "hr_policy.md",
+          "page_number": null,
+          "section_title": "Annual Leave",
+          "row_number": null,
+          "chunk_id": "0bda0eaf-d3be-44e6-bf32-0e3246f1dd07_c0000",
+          "retrieval_score": 0.8748,
+          "excerpt": "# Annual Leave\nShore staff receive 24 paid annual leave days per year."
+        },
+        {
+          "document_id": "0bda0eaf-d3be-44e6-bf32-0e3246f1dd07",
+          "filename": "hr_policy.md",
+          "page_number": null,
+          "section_title": "Sick Leave",
+          "row_number": null,
+          "chunk_id": "0bda0eaf-d3be-44e6-bf32-0e3246f1dd07_c0001",
+          "retrieval_score": 0.4408,
+          "excerpt": "# Sick Leave\nEmployees receive up to 12 paid sick leave days with a medical certificate."
+        }
+      ]
+    },
+    {
+      "requirement": "Sick leave policy details (up to 12 paid days, medical certificate requirement).",
+      "critical": false,
+      "support_status": "SUPPORTED",
+      "confidence": 1.0,
+      "reason": "The retrieved chunk from hr_policy.md explicitly states that employees receive 'up to 12 paid sick leave days with a medical certificate,' which directly matches the requirement for 12 paid days and the medical certificate condition.",
+      "evidence": [
+        {
+          "document_id": "0bda0eaf-d3be-44e6-bf32-0e3246f1dd07",
+          "filename": "hr_policy.md",
+          "page_number": null,
+          "section_title": "Sick Leave",
+          "row_number": null,
+          "chunk_id": "0bda0eaf-d3be-44e6-bf32-0e3246f1dd07_c0001",
+          "retrieval_score": 0.8153,
+          "excerpt": "# Sick Leave\nEmployees receive up to 12 paid sick leave days with a medical certificate."
+        },
+        {
+          "document_id": "0bda0eaf-d3be-44e6-bf32-0e3246f1dd07",
+          "filename": "hr_policy.md",
+          "page_number": null,
+          "section_title": "Annual Leave",
+          "row_number": null,
+          "chunk_id": "0bda0eaf-d3be-44e6-bf32-0e3246f1dd07_c0000",
+          "retrieval_score": 0.3703,
+          "excerpt": "# Annual Leave\nShore staff receive 24 paid annual leave days per year."
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

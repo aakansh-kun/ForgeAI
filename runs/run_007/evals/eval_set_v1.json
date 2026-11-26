@@ -1,0 +1,431 @@
+{
+  "eval_set_id": "63127f95-ad46-4d42-bf1d-b84ef340ffc7",
+  "case_count": 21,
+  "category_distribution": {
+    "answerable": 11,
+    "out_of_scope": 5,
+    "edge_case": 3,
+    "multi_doc": 2
+  },
+  "cases": [
+    {
+      "category": "answerable",
+      "question": "What is the lead time for the Cylinder Liner Kit (ME-LIN-903)?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "lead_time_days: 35"
+      ],
+      "expected_source_chunk_ids": [
+        "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0002"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0002",
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 3]\npart_number: ME-LIN-903\npart_name: Cylinder Liner Kit\ncategory: Main Engine\nmanufacturer: BlueHarbor Power\nequipment_model: BH-ME900\ncompatible_equipment: B",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "spare_parts_catalogue.csv"
+    },
+    {
+      "category": "answerable",
+      "question": "Where is the Cylinder Head Gasket Set (AE-GSK-223) located?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "location: Engine Store B-02"
+      ],
+      "expected_source_chunk_ids": [
+        "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0006"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0006",
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 7]\npart_number: AE-GSK-223\npart_name: Cylinder Head Gasket Set\ncategory: Auxiliary Engine\nmanufacturer: MarineVolt\nequipment_model: BH-AE220\ncompatible_equipme",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "spare_parts_catalogue.csv"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the emergency order capability for critical propulsion spares?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "24/7 AOG-style marine courier dispatch within 12 hours for in-stock critical propulsion spares"
+      ],
+      "expected_source_chunk_ids": [
+        "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0005"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5",
+          "filename": "supplier_catalogue.md",
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0005",
+          "excerpt": "ents `3\u20136` days; heavy liners/seals `24\u201335` days).\n- **Emergency Order Capability:** `24/7` AOG-style marine courier dispatch within `12` hours for in-stock critical propulsion spares. Emergency dispa",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "supplier_catalogue.md"
+    },
+    {
+      "category": "answerable",
+      "question": "Who must approve a purchase order valued at $12,000?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "Requires Technical Superintendent endorsement plus Fleet Operations Manager approval"
+      ],
+      "expected_source_chunk_ids": [
+        "a89f9797-b232-4abf-aa44-98a11e81566f_c0007"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0007",
+          "excerpt": "- **Tier 1 \u2014 Up to $1,500 USD (`<= $1,500`):** Approved by the **Chief Engineer** (or **Chief Officer** for deck/safety items). No shore-office counter-signature required for preferred-supplier items.",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "procurement_policy.md"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the criticality rating of the 24V Electric Starter Motor?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "criticality: HIGH"
+      ],
+      "expected_source_chunk_ids": [
+        "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0005"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0005",
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 6]\npart_number: AE-STR-222\npart_name: 24V Electric Starter Motor\ncategory: Auxiliary Engine\nmanufacturer: MarineVolt\nequipment_model: BH-AE220\ncompatible_equip",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "spare_parts_catalogue.csv"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the unit price of the Automatic Voltage Regulator (AE-AVR-221)?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "unit_price_usd: 1350"
+      ],
+      "expected_source_chunk_ids": [
+        "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0004"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0004",
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 5]\npart_number: AE-AVR-221\npart_name: Automatic Voltage Regulator\ncategory: Auxiliary Engine\nmanufacturer: MarineVolt\nequipment_model: BH-AE220\ncompatible_equi",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "spare_parts_catalogue.csv"
+    },
+    {
+      "category": "answerable",
+      "question": "Is the Electronic Speed Governor (AE-GOV-224) currently in stock?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "quantity_on_hand: 0"
+      ],
+      "expected_source_chunk_ids": [
+        "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0007"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0007",
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 8]\npart_number: AE-GOV-224\npart_name: Electronic Speed Governor\ncategory: Auxiliary Engine\nmanufacturer: MarineVolt\nequipment_model: BH-AE220\ncompatible_equipm",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "spare_parts_catalogue.csv"
+    },
+    {
+      "category": "answerable",
+      "question": "Which equipment models are compatible with the Main Bilge Centrifugal Pump Impeller (PUMP-204)?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "OC-P400;OC-P410"
+      ],
+      "expected_source_chunk_ids": [
+        "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0008"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0008",
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 9]\npart_number: PUMP-204\npart_name: Main Bilge Centrifugal Pump Impeller\ncategory: Pumps\nmanufacturer: Oceanic Flow\nequipment_model: OC-P400\ncompatible_equipme",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "spare_parts_catalogue.csv"
+    },
+    {
+      "category": "answerable",
+      "question": "What happens if I attempt to install the ME-LIN-903 on the MV Horizon Crest's BH-ME900 Mark II engine?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "causes cooling-jacket seal mismatch and severe liner scuffing"
+      ],
+      "expected_source_chunk_ids": [
+        "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0004"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0",
+          "filename": "equipment_compatibility.md",
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0004",
+          "excerpt": "MV Horizon Crest's BH-ME900 Mark II):**\n  - `ME-LIN-903` (Cylinder Liner Kit) \u2014 Designed exclusively for `BH-ME900 Mark I` (standard bore). Installing `ME-LIN-903` on a **BH-ME900 Mark II** causes coo",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "equipment_compatibility.md"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the return policy for unused items?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "Unused, unopened items in original OEM packaging may be returned within 30 days subject to a 10% restocking fee"
+      ],
+      "expected_source_chunk_ids": [
+        "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0006"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5",
+          "filename": "supplier_catalogue.md",
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0006",
+          "excerpt": "delivery, whichever comes first, covering manufacturing defects only.\n- **Return Policy:** Unused, unopened items in original OEM packaging may be returned within `30` days subject to a **10% restocki",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "supplier_catalogue.md"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the minimum stock level for the High-Pressure Fuel Injector (part number ME-INJ-901)?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "minimum_stock: 4"
+      ],
+      "expected_source_chunk_ids": [
+        "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0000",
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 1]\npart_number: ME-INJ-901\npart_name: High-Pressure Fuel Injector\ncategory: Main Engine\nmanufacturer: BlueHarbor Power\nequipment_model: BH-ME900\ncompatible_equ",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "spare_parts_catalogue.csv"
+    },
+    {
+      "category": "edge_case",
+      "question": "Can I split a $20,000 order into two $10,000 orders to avoid the Fleet Operations Manager approval?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "Splitting a single requirement into multiple smaller Purchase Requisitions to bypass an approval threshold is strictly prohibited"
+      ],
+      "expected_source_chunk_ids": [
+        "a89f9797-b232-4abf-aa44-98a11e81566f_c0009"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0009",
+          "excerpt": "Splitting a single requirement into multiple smaller Purchase Requisitions to bypass an approval threshold is strictly prohibited.\n---",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "procurement_policy.md"
+    },
+    {
+      "category": "edge_case",
+      "question": "Is the Cylinder Liner Kit (ME-LIN-903) returnable if it's unused?",
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "expected_facts": [
+        "Custom-machined liners are non-returnable"
+      ],
+      "expected_source_chunk_ids": [
+        "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0006"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5",
+          "filename": "supplier_catalogue.md",
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0006",
+          "excerpt": "delivery, whichever comes first, covering manufacturing defects only.\n- **Return Policy:** Unused, unopened items in original OEM packaging may be returned within `30` days subject to a **10% restocki",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "supplier_catalogue.md"
+    },
+    {
+      "category": "edge_case",
+      "question": "Are there any safety warnings for replacing the Electronic Speed Governor (AE-GOV-224)?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "requires disconnecting the 24V DC battery bank and verifying zero residual voltage"
+      ],
+      "expected_source_chunk_ids": [
+        "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0009"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0",
+          "filename": "equipment_compatibility.md",
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0009",
+          "excerpt": "`ELEC-303` (`24V DC` Battery Charger Module) interface directly with the `BH-AE220` switchboard bus.\n- **Warning:** Replacing `AE-AVR-221` or `AE-GOV-224` requires disconnecting the `24V DC` battery b",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "equipment_compatibility.md"
+    },
+    {
+      "category": "multi_doc",
+      "question": "If I need to order an Electronic Speed Governor (AE-GOV-224), who is the supplier and what is the approval process for this $2,150 item?",
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "expected_facts": [
+        "Apex Vessel Systems",
+        "Requires Chief Engineer initiation plus written approval from the Technical Superintendent"
+      ],
+      "expected_source_chunk_ids": [
+        "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0007",
+        "a89f9797-b232-4abf-aa44-98a11e81566f_c0007"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0007",
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 8]\npart_number: AE-GOV-224\npart_name: Electronic Speed Governor\ncategory: Auxiliary Engine\nmanufacturer: MarineVolt\nequipment_model: BH-AE220\ncompatible_equipm",
+          "page_number": null
+        },
+        {
+          "doc_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0007",
+          "excerpt": "- **Tier 1 \u2014 Up to $1,500 USD (`<= $1,500`):** Approved by the **Chief Engineer** (or **Chief Officer** for deck/safety items). No shore-office counter-signature required for preferred-supplier items.",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "spare_parts_catalogue.csv"
+    },
+    {
+      "category": "multi_doc",
+      "question": "Which supplier provides the Main Engine Lube Oil Duplex Filter Element (FILT-ME-112) and what is its lead time?",
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "expected_facts": [
+        "3 to 35 calendar days"
+      ],
+      "expected_source_chunk_ids": [
+        "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0004",
+        "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0004"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5",
+          "filename": "supplier_catalogue.md",
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0004",
+          "excerpt": "- **Supplier Code:** `SUP-NS-01`\n- **Specialization:** Main propulsion (`BH-ME900` series), heavy engine internals, fuel injectors, exhaust valves, cylinder liners, turbocharger cartridges, and stern ",
+          "page_number": null
+        },
+        {
+          "doc_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0",
+          "filename": "equipment_compatibility.md",
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0004",
+          "excerpt": "MV Horizon Crest's BH-ME900 Mark II):**\n  - `ME-LIN-903` (Cylinder Liner Kit) \u2014 Designed exclusively for `BH-ME900 Mark I` (standard bore). Installing `ME-LIN-903` on a **BH-ME900 Mark II** causes coo",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "supplier_catalogue.md"
+    },
+    {
+      "category": "out_of_scope",
+      "question": "How do I apply for a job at BlueHarbor Marine Systems?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "What is the current market price of fuel oil in Rotterdam?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "Can you provide legal advice on maritime contract disputes?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "What is the real-time GPS location of the MV Horizon Crest?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "What is the current exchange rate between USD and EUR?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    }
+  ]
+}

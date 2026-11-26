@@ -1,0 +1,812 @@
+{
+  "eval_set_id": "1c109f40-dc9e-4b64-8066-d40cb7942b7a",
+  "case_count": 38,
+  "category_distribution": {
+    "answerable": 19,
+    "out_of_scope": 9,
+    "edge_case": 6,
+    "multi_doc": 4
+  },
+  "cases": [
+    {
+      "category": "answerable",
+      "question": "What must be worn at all times inside the basket of a boom lift?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "full-body harness with energy-absorbing lanyard"
+      ],
+      "expected_source_chunk_ids": [
+        "419f626b-c32b-4cdb-9c85-267815808ce6_c0002"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0002",
+          "excerpt": "gbook hours.\n- SSL-OP (Skid Steer Operator): Required for SL-45. - TELE-NP (Telehandler Non-Slewing): Required for TL-90.\n- IPAF-3A (Mobile Vertical Lift): Required for SC-26 and SC-40 scissor lifts.\n",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "safety_and_certification_rules.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the cancellation fee if I provide 30 hours notice?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "25% of 1-day rental rate"
+      ],
+      "expected_source_chunk_ids": [
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0013"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0013",
+          "excerpt": "- **48+ Hours Notice:** Free cancellation with full deposit refund.\n- **24 to 47 Hours Notice:** **25% of 1-day rental rate** cancellation fee.\n- **Less Than 24 Hours Notice / No-Show:** **50% of 1-da",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_terms_and_damage_waiver.md"
+    },
+    {
+      "category": "answerable",
+      "question": "What certification is required for the Rough Terrain Forklift?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "FORK-RT"
+      ],
+      "expected_source_chunk_ids": [
+        "419f626b-c32b-4cdb-9c85-267815808ce6_c0003"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0003",
+          "excerpt": "y-absorbing lanyard is mandatory at all times inside the basket. - CRANE-A2 (Mobile Crane 25T): Required for CR-25. Must have a dedicated certified Banksman/Rigger on site during all lifts.\n- COMP-R1 ",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "safety_and_certification_rules.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "What happens if I return equipment at 11:00 AM?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "25% of the machine's daily rate per hour"
+      ],
+      "expected_source_chunk_ids": [
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0011"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0011",
+          "excerpt": "## 4. Late-Return Penalties\n\n- **Grace Period:** Returns up to **09:00** on the due-back morning incur no late fee.\n- **Hourly Late Fee:** Returns between **09:01 and 12:00** incur **25% of the machin",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_terms_and_damage_waiver.md"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the deductible for accidental physical damage if I have the LDW?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "$1,000 USD deductible"
+      ],
+      "expected_source_chunk_ids": [
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008",
+          "excerpt": "- **Cost:** **12% of the gross rental charge** (excluding security deposit and fuel).\n- **Deductible:** With active LDW, the customer's financial liability for accidental physical damage on an approve",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_terms_and_damage_waiver.md"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the deductible for the Loss & Damage Waiver?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "$1,000 USD deductible"
+      ],
+      "expected_source_chunk_ids": [
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008",
+          "excerpt": "- **Cost:** **12% of the gross rental charge** (excluding security deposit and fuel).\n- **Deductible:** With active LDW, the customer's financial liability for accidental physical damage on an approve",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_terms_and_damage_waiver.md"
+    },
+    {
+      "category": "answerable",
+      "question": "Are there any specific wind speed limits for operating a scissor lift?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "28 mph (45 km/h) maximum sustained wind speed"
+      ],
+      "expected_source_chunk_ids": [
+        "419f626b-c32b-4cdb-9c85-267815808ce6_c0005"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0005",
+          "excerpt": "2. WIND-SPEED SHUTDOWN THRESHOLDS\nWork at height and crane lifting must stop immediately if sustained site wind speeds exceed the following limits:\n- Scissor Lifts (SC-26, SC-40) and Boom Lifts (BL-60",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "safety_and_certification_rules.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "Is there a minimum age requirement for operating the EX-150?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "Minimum operator age 18"
+      ],
+      "expected_source_chunk_ids": [
+        "419f626b-c32b-4cdb-9c85-267815808ce6_c0001"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0001",
+          "excerpt": "1. MANDATORY OPERATOR CERTIFICATIONS\nNo machine listed in rental_fleet_rates.csv with an operator_cert_required code other than NONE may be operated by an uncertified person. Valid photo certification",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "safety_and_certification_rules.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the security deposit for the Mobile Pick-and-Carry Crane 25T?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "3500"
+      ],
+      "expected_source_chunk_ids": [
+        "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0009"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0009",
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 10]\nequipment_id: CR-25\nequipment_name: Mobile Pick-and-Carry Crane 25T\ncategory: Cranes\ndaily_rate_usd: 1150\nweekly_rate_usd: 4300\nsecurity_deposit_usd: 3500\nope",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_fleet_rates.csv"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the minimum age requirement for operating the Tracked Excavator 8T?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "Minimum operator age 21"
+      ],
+      "expected_source_chunk_ids": [
+        "419f626b-c32b-4cdb-9c85-267815808ce6_c0001"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0001",
+          "excerpt": "1. MANDATORY OPERATOR CERTIFICATIONS\nNo machine listed in rental_fleet_rates.csv with an operator_cert_required code other than NONE may be operated by an uncertified person. Valid photo certification",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "safety_and_certification_rules.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the maximum wind speed for operating a mobile crane?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "20 mph (32 km/h)"
+      ],
+      "expected_source_chunk_ids": [
+        "419f626b-c32b-4cdb-9c85-267815808ce6_c0005"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0005",
+          "excerpt": "2. WIND-SPEED SHUTDOWN THRESHOLDS\nWork at height and crane lifting must stop immediately if sustained site wind speeds exceed the following limits:\n- Scissor Lifts (SC-26, SC-40) and Boom Lifts (BL-60",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "safety_and_certification_rules.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "How are rentals exceeding 7 days billed?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "1x weekly rate plus 1/4 (25%) of the weekly rate per additional day"
+      ],
+      "expected_source_chunk_ids": [
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0002"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0002",
+          "excerpt": "- **4-Day Weekly Cap Rule:** Any rental lasting **4 to 7 consecutive days** within a 7-day period is automatically capped at the **weekly rate** (`weekly_rate_usd` in `rental_fleet_rates.csv`). For ex",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_terms_and_damage_waiver.md"
+    },
+    {
+      "category": "answerable",
+      "question": "How long are security deposits held after the return of equipment?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "refunded within 3 business days"
+      ],
+      "expected_source_chunk_ids": [
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0006"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0006",
+          "excerpt": "t_rates.csv`) is collected on all rentals prior to yard release: - Deposits are held via corporate card pre-authorization or company check and refunded within **3 business days** after clean, undamage",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_terms_and_damage_waiver.md"
+    },
+    {
+      "category": "answerable",
+      "question": "What items must be checked during a daily pre-start inspection?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "hydraulic hoses",
+        "tire/track condition",
+        "emergency stop buttons",
+        "backup alarms",
+        "fluid levels"
+      ],
+      "expected_source_chunk_ids": [
+        "419f626b-c32b-4cdb-9c85-267815808ce6_c0006"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0006",
+          "excerpt": "3. DAILY PRE-START INSPECTION\nOperators must complete a walk-around inspection before each shift covering hydraulic hoses, tire/track condition, emergency stop buttons, backup alarms, and fluid levels",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "safety_and_certification_rules.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "What happens if I return equipment after 12:00 on the due-back day?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "billed a full additional daily rate"
+      ],
+      "expected_source_chunk_ids": [
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0011"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0011",
+          "excerpt": "## 4. Late-Return Penalties\n\n- **Grace Period:** Returns up to **09:00** on the due-back morning incur no late fee.\n- **Hourly Late Fee:** Returns between **09:01 and 12:00** incur **25% of the machin",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_terms_and_damage_waiver.md"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the cost of the Loss & Damage Waiver?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "12% of the gross rental charge"
+      ],
+      "expected_source_chunk_ids": [
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008",
+          "excerpt": "- **Cost:** **12% of the gross rental charge** (excluding security deposit and fuel).\n- **Deductible:** With active LDW, the customer's financial liability for accidental physical damage on an approve",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_terms_and_damage_waiver.md"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the security deposit for the BL-80 Telescopic Boom Lift?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "2000"
+      ],
+      "expected_source_chunk_ids": [
+        "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0008"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0008",
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 9]\nequipment_id: BL-80\nequipment_name: Telescopic Boom Lift 80ft\ncategory: Aerial Lift\ndaily_rate_usd: 680\nweekly_rate_usd: 2550\nsecurity_deposit_usd: 2000\noperat",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_fleet_rates.csv"
+    },
+    {
+      "category": "answerable",
+      "question": "How much is the cancellation fee if I provide 30 hours notice?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "25% of 1-day rental rate"
+      ],
+      "expected_source_chunk_ids": [
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0013"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0013",
+          "excerpt": "- **48+ Hours Notice:** Free cancellation with full deposit refund.\n- **24 to 47 Hours Notice:** **25% of 1-day rental rate** cancellation fee.\n- **Less Than 24 Hours Notice / No-Show:** **50% of 1-da",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_terms_and_damage_waiver.md"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the operator certification code required for the ROL-30 Tandem Vibratory Roller?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "COMP-R1"
+      ],
+      "expected_source_chunk_ids": [
+        "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0013"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0013",
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 14]\nequipment_id: ROL-30\nequipment_name: Tandem Vibratory Roller 3T\ncategory: Air & Compaction\ndaily_rate_usd: 260\nweekly_rate_usd: 980\nsecurity_deposit_usd: 700\n",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_fleet_rates.csv"
+    },
+    {
+      "category": "edge_case",
+      "question": "What if I lose the machine due to theft but don't file a police report?",
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "expected_facts": [
+        "NOT covered even with LDW"
+      ],
+      "expected_source_chunk_ids": [
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008",
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0009"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008",
+          "excerpt": "- **Cost:** **12% of the gross rental charge** (excluding security deposit and fuel).\n- **Deductible:** With active LDW, the customer's financial liability for accidental physical damage on an approve",
+          "page_number": null
+        },
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0009",
+          "excerpt": "certified operator** (violating `safety_and_certification_rules.txt`)\n  - Operation during prohibited high-wind conditions\n  - Submersion, theft without a police report filed within `24` hours, or gro",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_terms_and_damage_waiver.md"
+    },
+    {
+      "category": "edge_case",
+      "question": "If I pick up a machine on Friday at 4:00 PM and return it Monday at 7:00 AM, how is it billed?",
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "expected_facts": [
+        "1.5 daily rates"
+      ],
+      "expected_source_chunk_ids": [
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0003"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0003",
+          "excerpt": "next full week.\n- **Weekend Policy:** Equipment picked up Friday after 15:00 and returned Monday before 08:30 is billed as **1.5 daily rates** (provided meter hours do not exceed `12` hours).",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_terms_and_damage_waiver.md"
+    },
+    {
+      "category": "edge_case",
+      "question": "If I rent a piece of equipment for 5 days, how is it billed?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "billed at 1x the weekly rate"
+      ],
+      "expected_source_chunk_ids": [
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0002"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0002",
+          "excerpt": "- **4-Day Weekly Cap Rule:** Any rental lasting **4 to 7 consecutive days** within a 7-day period is automatically capped at the **weekly rate** (`weekly_rate_usd` in `rental_fleet_rates.csv`). For ex",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_terms_and_damage_waiver.md"
+    },
+    {
+      "category": "edge_case",
+      "question": "Is the LDW coverage valid if I operate the equipment during a wind storm?",
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "expected_facts": [
+        "Operation during prohibited high-wind conditions",
+        "NOT covered even with LDW"
+      ],
+      "expected_source_chunk_ids": [
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008",
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0009"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008",
+          "excerpt": "- **Cost:** **12% of the gross rental charge** (excluding security deposit and fuel).\n- **Deductible:** With active LDW, the customer's financial liability for accidental physical damage on an approve",
+          "page_number": null
+        },
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0009",
+          "excerpt": "certified operator** (violating `safety_and_certification_rules.txt`)\n  - Operation during prohibited high-wind conditions\n  - Submersion, theft without a police report filed within `24` hours, or gro",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_terms_and_damage_waiver.md"
+    },
+    {
+      "category": "edge_case",
+      "question": "What happens if I don't have a certification for the equipment I rented?",
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "expected_facts": [
+        "Operating equipment without the required certification immediately voids the Loss & Damage Waiver (LDW)",
+        "leaves the customer 100% liable"
+      ],
+      "expected_source_chunk_ids": [
+        "419f626b-c32b-4cdb-9c85-267815808ce6_c0004"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0004",
+          "excerpt": "Consequence of Violation: Operating equipment without the required certification immediately voids the Loss & Damage Waiver (LDW) described in rental_terms_and_damage_waiver.md and leaves the customer",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "safety_and_certification_rules.txt"
+    },
+    {
+      "category": "edge_case",
+      "question": "Does the LDW cover a cut in my rubber track?",
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "expected_facts": [
+        "Tire punctures, rim damage, or rubber track cuts",
+        "NOT covered even with LDW"
+      ],
+      "expected_source_chunk_ids": [
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008",
+          "excerpt": "- **Cost:** **12% of the gross rental charge** (excluding security deposit and fuel).\n- **Deductible:** With active LDW, the customer's financial liability for accidental physical damage on an approve",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_terms_and_damage_waiver.md"
+    },
+    {
+      "category": "multi_doc",
+      "question": "If I rent an EX-150 for 5 days, what is the cost of the LDW?",
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "expected_facts": [
+        "12% of the gross rental charge"
+      ],
+      "expected_source_chunk_ids": [
+        "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0000",
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0002",
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0000",
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 1]\nequipment_id: EX-150\nequipment_name: Compact Mini Excavator 1.5T\ncategory: Earthmoving\ndaily_rate_usd: 240\nweekly_rate_usd: 920\nsecurity_deposit_usd: 600\nopera",
+          "page_number": null
+        },
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0002",
+          "excerpt": "- **4-Day Weekly Cap Rule:** Any rental lasting **4 to 7 consecutive days** within a 7-day period is automatically capped at the **weekly rate** (`weekly_rate_usd` in `rental_fleet_rates.csv`). For ex",
+          "page_number": null
+        },
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008",
+          "excerpt": "- **Cost:** **12% of the gross rental charge** (excluding security deposit and fuel).\n- **Deductible:** With active LDW, the customer's financial liability for accidental physical damage on an approve",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_fleet_rates.csv"
+    },
+    {
+      "category": "multi_doc",
+      "question": "What is the standby credit for a SC-26 if wind speeds exceed 28 mph?",
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "expected_facts": [
+        "50% daily-rate standby credit"
+      ],
+      "expected_source_chunk_ids": [
+        "419f626b-c32b-4cdb-9c85-267815808ce6_c0005",
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0013"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0005",
+          "excerpt": "2. WIND-SPEED SHUTDOWN THRESHOLDS\nWork at height and crane lifting must stop immediately if sustained site wind speeds exceed the following limits:\n- Scissor Lifts (SC-26, SC-40) and Boom Lifts (BL-60",
+          "page_number": null
+        },
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0013",
+          "excerpt": "- **48+ Hours Notice:** Free cancellation with full deposit refund.\n- **24 to 47 Hours Notice:** **25% of 1-day rental rate** cancellation fee.\n- **Less Than 24 Hours Notice / No-Show:** **50% of 1-da",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "safety_and_certification_rules.txt"
+    },
+    {
+      "category": "multi_doc",
+      "question": "If I rent an EX-150 for 5 days, how much will it cost and what certification do I need?",
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "expected_facts": [
+        "EXC-CAT1"
+      ],
+      "expected_source_chunk_ids": [
+        "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0000",
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0002",
+        "419f626b-c32b-4cdb-9c85-267815808ce6_c0001"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0000",
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 1]\nequipment_id: EX-150\nequipment_name: Compact Mini Excavator 1.5T\ncategory: Earthmoving\ndaily_rate_usd: 240\nweekly_rate_usd: 920\nsecurity_deposit_usd: 600\nopera",
+          "page_number": null
+        },
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0002",
+          "excerpt": "- **4-Day Weekly Cap Rule:** Any rental lasting **4 to 7 consecutive days** within a 7-day period is automatically capped at the **weekly rate** (`weekly_rate_usd` in `rental_fleet_rates.csv`). For ex",
+          "page_number": null
+        },
+        {
+          "doc_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0001",
+          "excerpt": "1. MANDATORY OPERATOR CERTIFICATIONS\nNo machine listed in rental_fleet_rates.csv with an operator_cert_required code other than NONE may be operated by an uncertified person. Valid photo certification",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_fleet_rates.csv"
+    },
+    {
+      "category": "multi_doc",
+      "question": "What is the standby credit for a BL-60 if wind speeds exceed 30 mph?",
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "expected_facts": [
+        "50% daily-rate standby credit",
+        "28 mph (45 km/h) maximum sustained wind speed"
+      ],
+      "expected_source_chunk_ids": [
+        "f56843ce-f66a-42b5-abbe-acb811d0563e_c0014",
+        "419f626b-c32b-4cdb-9c85-267815808ce6_c0005"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0014",
+          "excerpt": "tion_rules.txt`, the customer receives a **50% daily-rate standby credit** for that day when reported to the dispatch desk before `10:00`.",
+          "page_number": null
+        },
+        {
+          "doc_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0005",
+          "excerpt": "2. WIND-SPEED SHUTDOWN THRESHOLDS\nWork at height and crane lifting must stop immediately if sustained site wind speeds exceed the following limits:\n- Scissor Lifts (SC-26, SC-40) and Boom Lifts (BL-60",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "rental_terms_and_damage_waiver.md"
+    },
+    {
+      "category": "out_of_scope",
+      "question": "What is the current weather forecast for my construction site in Seattle?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "What is the best way to fix a flat tire on a skid steer?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "Do you have any advice on local municipal road-transport permits?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "What is the weather forecast for my job site tomorrow?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "Can you check if there is an EX-150 available at the downtown yard right now?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "Can you approve a $50,000 credit limit for my company?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "Can you provide me with a list of competitor rental rates?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "Can you check if the EX-150 is available at the downtown yard right now?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "What are the local municipal road-transport permit laws for my area?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    }
+  ]
+}

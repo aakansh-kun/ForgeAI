@@ -1,0 +1,20 @@
+{
+  "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+  "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+  "agent_id": "43a928b2-8656-475d-8b3e-db8baef23b8b",
+  "agent_version": "v1",
+  "iteration_number": 1,
+  "overall_score": 0.9524,
+  "correctness_score": 0.9286,
+  "grounding_score": 0.9524,
+  "retrieval_quality_score": 0.9524,
+  "refusal_accuracy_score": 1.0,
+  "passed_count": 20,
+  "failed_count": 1,
+  "evaluation_error_count": 0,
+  "total_cases": 21,
+  "pass_rate": 0.9524,
+  "stop_reason": null,
+  "applied_changes": null,
+  "created_at": "2026-11-26T19:41:07.277646"
+}

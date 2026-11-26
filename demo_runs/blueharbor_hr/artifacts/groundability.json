@@ -1,0 +1,543 @@
+{
+  "overall_status": "READY_WITH_WARNINGS",
+  "summary": "6 supported, 3 partially supported, and 0 unsupported requirement(s). Unsupported items should be treated as refusal boundaries.",
+  "supported_count": 6,
+  "partial_count": 3,
+  "unsupported_count": 0,
+  "items": [
+    {
+      "requirement": "Company working hours",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 1.0,
+      "reason": "The retrieved documents explicitly define the standard working hours as Monday through Friday, 08:30 to 17:00 local time, totaling 37.5 hours per week, and specify a core availability window of 09:30 to 15:30.",
+      "evidence": [
+        {
+          "document_id": "255e17d9-4913-4f85-9e04-46d985982a54",
+          "filename": "remote_work_and_benefits.md",
+          "page_number": null,
+          "section_title": "2. Hybrid Work Schedule",
+          "row_number": null,
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0006",
+          "retrieval_score": 0.6146,
+          "excerpt": "- **Anchor Collaboration Days:** **Tuesday and Wednesday** are designated company-wide on-site anchor days for cross-functional engineering and operations reviews. Remote days are normally selected from Monday, Thursday, or Friday.\n- **Working Hours Unchanged:** Working remotely does **not** alter BlueHarbor's standard working hours (**08:30\u201317:00 local time**, `37.5` hours/week) or the mandatory core availability window (**09:30\u201315:30 local time**) established in the Employee Handbook (BH-HR-001, Section 3"
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "3. Working Hours",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0007",
+          "retrieval_score": 0.5632,
+          "excerpt": "## 3. Working Hours\nBlueHarbor's standard shore-office working schedule is **Monday through Friday, 08:30 to 17:00 local office time**, including a **60-minute unpaid lunch break** (typically taken between 12:00 and 14:00). This equates to **7.5 paid working hours per day** and **37.5 working hours per week**."
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "3. Working Hours",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0008",
+          "retrieval_score": 0.5612,
+          "excerpt": "- **Core Availability Window:** All shore staff are expected to be reachable for team collaboration and operational handoffs during core hours from **09:30 to 15:30 local time**, regardless of whether they are working on-site or remotely (see Policy BH-HR-003).\n- **Overtime Exception:** Exempt engineering and management roles do not receive hourly overtime pay, though compensatory time off may be granted by a Department Head for pre-approved weekend incident response exceeding `4` hours. Non-exempt administ"
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "12. HR Contact and Escalation",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0041",
+          "retrieval_score": 0.5327,
+          "excerpt": "## 12. HR Contact and Escalation\n\n- **General HR Inquiries:** `hr-desk@blueharbor-marine.example` (Response SLA: `1` business day)\n- **Leave & Payroll:** `payroll@blueharbor-marine.example`\n- **Corporate Travel Desk:** `travel@blueharbor-marine.example`\n- **Security Operations:** `secops@blueharbor-marine.example`\n- **Office Hours:** Monday\u2013Friday, `08:30\u201317:00` local time."
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "2. Employment Categories",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0004",
+          "retrieval_score": 0.4706,
+          "excerpt": "- **Permanent Full-Time Employees:** Hired on an indefinite basis to work standard weekly hours (`37.5` hours per week). Eligible for the full corporate benefits package upon successful completion of probation (see Section 5 and Policy BH-HR-003).\n- **Fixed-Term Contract Employees:** Hired for a defined project or term (typically `6` to `24` months). Fixed-term staff whose contracts exceed `12` months are eligible for corporate Health Insurance only, and are excluded from Learning & Development and Wellness"
+        }
+      ]
+    },
+    {
+      "requirement": "Leave policies",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunks provide detailed factual evidence for multiple leave policies, including annual leave accrual rates, block leave recommendations, carry-forward rules and expiry dates, and specific parental leave entitlements (primary and secondary caregiver) with eligibility criteria.",
+      "evidence": [
+        {
+          "document_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4",
+          "filename": "leave_and_attendance_policy.md",
+          "page_number": null,
+          "section_title": "1. Annual Leave",
+          "row_number": null,
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0003",
+          "retrieval_score": 0.4727,
+          "excerpt": "s or longer accrue `20` working days of annual leave per year pro-rata. Temporary staff under `12` months accrue statutory minimum leave only.\n- **Block Leave Recommendation:** Employees are encouraged to take at least one continuous block of `5` working days per year for rest and operational resilience."
+        },
+        {
+          "document_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4",
+          "filename": "leave_and_attendance_policy.md",
+          "page_number": null,
+          "section_title": "7. Leave Carry-Forward",
+          "row_number": null,
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0018",
+          "retrieval_score": 0.4404,
+          "excerpt": "- **Maximum Carry-Forward:** Permanent Full-Time employees may carry forward a maximum of **5 unused Annual Leave days** from one calendar year into the next.\n- **Carry-Forward Expiry:** Any carried-forward annual leave days **must be used by March 31** of the following year. Unused carried-forward days remaining after March 31 are automatically forfeited without payout.\n- **Temporary Staff Exclusion:** Temporary and seasonal employees (BH-HR-001, Section 2) are **not** eligible for leave carry-forward.\n---"
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "11. Separation and Notice",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0038",
+          "retrieval_score": 0.4304,
+          "excerpt": "## 11. Separation and Notice\nConfirmed Permanent Full-Time employees who resign or are separated without cause are subject to the following notice periods:"
+        },
+        {
+          "document_id": "255e17d9-4913-4f85-9e04-46d985982a54",
+          "filename": "remote_work_and_benefits.md",
+          "page_number": null,
+          "section_title": "11. Benefit Eligibility Summary",
+          "row_number": null,
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0034",
+          "retrieval_score": 0.4232,
+          "excerpt": "| Benefit | Permanent (Probation) | Permanent (Confirmed) | Fixed-Term (>12 mo) | Temporary (<12 mo) |\n|---|---|---|---|---|\n| Health Insurance | Yes (1st of next month) | Yes | Yes (Employee only) | No |\n| Hybrid Remote Work | Days 31\u2013180: 1 day/wk | Up to 2 days/wk | If in contract | No |\n| $500 Home Setup Stipend | No | Yes (after 6-mo pass) | No | No |\n| $50/mo Internet | No | Yes | No | No |\n| $600/yr Wellness | No | Yes | No | No |\n| $1,800/yr L&D | No | Yes | No | No |\n| Corporate Travel Ins. | Yes ("
+        },
+        {
+          "document_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4",
+          "filename": "leave_and_attendance_policy.md",
+          "page_number": null,
+          "section_title": "4. Parental Leave",
+          "row_number": null,
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0011",
+          "retrieval_score": 0.4186,
+          "excerpt": "- **Primary Caregiver Leave:** **16 weeks (80 working days) of paid leave** for Permanent Full-Time employees who have completed at least **12 continuous months** of service prior to the expected birth or placement date.\n- **Secondary Caregiver / Partner Leave:** **4 weeks (20 working days) of paid leave**, usable in one continuous block or two 2-week blocks within `6` months of birth/placement.\n- **Probationary / <12 Months Exception:** Employees with less than `12` months of service receive **4 weeks** of"
+        }
+      ]
+    },
+    {
+      "requirement": "Attendance policies",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunks contain a dedicated section titled '9. Attendance' which explicitly details expectations for reliable attendance, standard working hours (08:30\u201317:00), core hours, badge-in/log-in procedures for on-site and remote staff, and monthly review processes. Additionally, a section on 'Unplanned Absence' provides specific notification deadlines and check-in rules, directly covering the requirement for attendance policies.",
+      "evidence": [
+        {
+          "document_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4",
+          "filename": "leave_and_attendance_policy.md",
+          "page_number": null,
+          "section_title": "9. Attendance",
+          "row_number": null,
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0023",
+          "retrieval_score": 0.4896,
+          "excerpt": "## 9. Attendance\n\nShore staff are expected to maintain reliable attendance during standard working hours (`08:30\u201317:00` local time, Monday\u2013Friday) and be reachable during core hours (`09:30\u201315:30`), whether working on-site or remotely (BH-HR-001, Section 3; BH-HR-003, Section 2).\n\n- On-site staff badge in at office entry; remote staff log active status on the team collaboration platform by `08:30`.\n- Attendance records are reviewed monthly by department managers.\n\n---"
+        },
+        {
+          "document_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4",
+          "filename": "leave_and_attendance_policy.md",
+          "page_number": null,
+          "section_title": "BlueHarbor Marine Systems \u2014 Leave and Attendance Policy",
+          "row_number": null,
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0000",
+          "retrieval_score": 0.4181,
+          "excerpt": "# BlueHarbor Marine Systems \u2014 Leave and Attendance Policy\n\n**Document ID:** BH-HR-002  \n**Effective Date:** January 1, 2026  \n**Applies To:** All Shore-Based Personnel  \n\n---"
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "2. Employment Categories",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0006",
+          "retrieval_score": 0.3957,
+          "excerpt": "All categories must comply with BlueHarbor's Code of Conduct, Information Security rules, and attendance reporting procedures.\n---"
+        },
+        {
+          "document_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4",
+          "filename": "leave_and_attendance_policy.md",
+          "page_number": null,
+          "section_title": "11. Unplanned Absence",
+          "row_number": null,
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0027",
+          "retrieval_score": 0.3812,
+          "excerpt": "- **Notification Deadline:** The employee (or a family member if incapacitated) must notify their **Direct Manager via phone or direct message by 09:00 local time** on the first day of absence. Sending an email alone without manager acknowledgment is insufficient for shift-critical roles.\n- **Daily Check-In:** For multi-day unplanned absences, the employee must update their manager daily unless a medical certificate specifying a return date has already been submitted to HR.\n- **Job Abandonment Rule:** **Thr"
+        },
+        {
+          "document_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4",
+          "filename": "leave_and_attendance_policy.md",
+          "page_number": null,
+          "section_title": "7. Leave Carry-Forward",
+          "row_number": null,
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0018",
+          "retrieval_score": 0.3734,
+          "excerpt": "- **Maximum Carry-Forward:** Permanent Full-Time employees may carry forward a maximum of **5 unused Annual Leave days** from one calendar year into the next.\n- **Carry-Forward Expiry:** Any carried-forward annual leave days **must be used by March 31** of the following year. Unused carried-forward days remaining after March 31 are automatically forfeited without payout.\n- **Temporary Staff Exclusion:** Temporary and seasonal employees (BH-HR-001, Section 2) are **not** eligible for leave carry-forward.\n---"
+        }
+      ]
+    },
+    {
+      "requirement": "Remote work policies",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunks provide specific details on remote work policies, including approval processes for standard hybrid schedules and temporary full-remote requests, restrictions on international remote work, and information security requirements during remote work.",
+      "evidence": [
+        {
+          "document_id": "255e17d9-4913-4f85-9e04-46d985982a54",
+          "filename": "remote_work_and_benefits.md",
+          "page_number": null,
+          "section_title": "6. Information Security (Remote Work)",
+          "row_number": null,
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0019",
+          "retrieval_score": 0.6802,
+          "excerpt": "## 6. Information Security (Remote Work)\nAll Information Security rules from the Employee Handbook (BH-HR-001, Section 8) apply strictly during remote work, with the following additional controls:"
+        },
+        {
+          "document_id": "255e17d9-4913-4f85-9e04-46d985982a54",
+          "filename": "remote_work_and_benefits.md",
+          "page_number": null,
+          "section_title": "3. Remote Work Approval",
+          "row_number": null,
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0010",
+          "retrieval_score": 0.6632,
+          "excerpt": "- **Standard Hybrid Schedule:** Employees register their recurring weekly remote days in the HR Portal for **Direct Manager** approval.\n- **Temporary Full-Remote Request:** Confirmed employees may request up to **10 consecutive working days** of temporary full-remote work per calendar year (e.g., for family care or domestic relocation) with **Department Head** approval at least `10` business days in advance.\n- **International Remote Work Restriction:** Working remotely from outside the employee's country of"
+        },
+        {
+          "document_id": "255e17d9-4913-4f85-9e04-46d985982a54",
+          "filename": "remote_work_and_benefits.md",
+          "page_number": null,
+          "section_title": "3. Remote Work Approval",
+          "row_number": null,
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0009",
+          "retrieval_score": 0.6445,
+          "excerpt": "## 3. Remote Work Approval"
+        },
+        {
+          "document_id": "255e17d9-4913-4f85-9e04-46d985982a54",
+          "filename": "remote_work_and_benefits.md",
+          "page_number": null,
+          "section_title": "3. Remote Work Approval",
+          "row_number": null,
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0011",
+          "retrieval_score": 0.6283,
+          "excerpt": "ction:** Working remotely from outside the employee's country of employment is **prohibited** without advance written approval from HR, Legal/Compliance, and Security Operations due to corporate tax-nexus and data-residency rules (note: HR cannot provide personal income-tax advice to employees)."
+        },
+        {
+          "document_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4",
+          "filename": "leave_and_attendance_policy.md",
+          "page_number": null,
+          "section_title": "12. Return-to-Work Requirements",
+          "row_number": null,
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0032",
+          "retrieval_score": 0.5552,
+          "excerpt": "remote-work accommodations following surgery or injury require a physician's recommendation and formal HR sign-off under Policy BH-HR-003."
+        }
+      ]
+    },
+    {
+      "requirement": "Workplace policies",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 1.0,
+      "reason": "The retrieved documents provide specific information regarding workplace conduct (zero-tolerance for harassment, discrimination, bullying, and violence), information security rules for remote work, and the formal grievance process.",
+      "evidence": [
+        {
+          "document_id": "255e17d9-4913-4f85-9e04-46d985982a54",
+          "filename": "remote_work_and_benefits.md",
+          "page_number": null,
+          "section_title": "6. Information Security (Remote Work)",
+          "row_number": null,
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0019",
+          "retrieval_score": 0.5118,
+          "excerpt": "## 6. Information Security (Remote Work)\nAll Information Security rules from the Employee Handbook (BH-HR-001, Section 8) apply strictly during remote work, with the following additional controls:"
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "9. Workplace Conduct",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0030",
+          "retrieval_score": 0.49,
+          "excerpt": "## 9. Workplace Conduct\nBlueHarbor maintains a zero-tolerance policy toward harassment, discrimination, bullying, and workplace violence."
+        },
+        {
+          "document_id": "255e17d9-4913-4f85-9e04-46d985982a54",
+          "filename": "remote_work_and_benefits.md",
+          "page_number": null,
+          "section_title": "12. Exceptions",
+          "row_number": null,
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0037",
+          "retrieval_score": 0.4786,
+          "excerpt": "## 12. Exceptions\n\nAny exception to hybrid schedule limits, remote-work hardware stipends, or benefit eligibility requires a written business justification from the Department Head and formal co-approval from the **Director of People & Culture** (`hr-desk@blueharbor-marine.example`). Temporary operational adjustments for medical return-to-work (BH-HR-002, Section 12) are processed directly through HR with supporting physician documentation."
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "1. Purpose",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0002",
+          "retrieval_score": 0.4733,
+          "excerpt": "-002)** and the **Remote Work and Benefits Policy (BH-HR-003)**. This handbook covers company employment practices only. It does not provide personal tax advice, individual legal counsel, financial or investment guidance, medical diagnosis, or shipboard maritime navigation regulations.\n---"
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "10. Grievance Process",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0037",
+          "retrieval_score": 0.4716,
+          "excerpt": "Retaliation against any employee raising a grievance in good faith is strictly prohibited.\n---"
+        }
+      ]
+    },
+    {
+      "requirement": "Employee benefits",
+      "critical": true,
+      "support_status": "PARTIALLY_SUPPORTED",
+      "confidence": 0.85,
+      "reason": "The retrieved chunks provide specific details on benefit eligibility based on employment categories (e.g., full-time vs. fixed-term vs. temporary) and mention specific benefits like Health Insurance, Learning & Development, and Wellness stipends. However, they do not provide a comprehensive list of all employee benefits (such as retirement plans, specific leave entitlements, or other perks) or the detailed terms of the 'full corporate benefits package' referenced in the text. The evidence covers eligibility rules and partial benefit types but lacks the full scope of the benefits program.",
+      "evidence": [
+        {
+          "document_id": "255e17d9-4913-4f85-9e04-46d985982a54",
+          "filename": "remote_work_and_benefits.md",
+          "page_number": null,
+          "section_title": "11. Benefit Eligibility Summary",
+          "row_number": null,
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0033",
+          "retrieval_score": 0.5101,
+          "excerpt": "## 11. Benefit Eligibility Summary"
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "2. Employment Categories",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0004",
+          "retrieval_score": 0.4965,
+          "excerpt": "- **Permanent Full-Time Employees:** Hired on an indefinite basis to work standard weekly hours (`37.5` hours per week). Eligible for the full corporate benefits package upon successful completion of probation (see Section 5 and Policy BH-HR-003).\n- **Fixed-Term Contract Employees:** Hired for a defined project or term (typically `6` to `24` months). Fixed-term staff whose contracts exceed `12` months are eligible for corporate Health Insurance only, and are excluded from Learning & Development and Wellness"
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "1. Purpose",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0002",
+          "retrieval_score": 0.4641,
+          "excerpt": "-002)** and the **Remote Work and Benefits Policy (BH-HR-003)**. This handbook covers company employment practices only. It does not provide personal tax advice, individual legal counsel, financial or investment guidance, medical diagnosis, or shipboard maritime navigation regulations.\n---"
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "2. Employment Categories",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0005",
+          "retrieval_score": 0.4517,
+          "excerpt": "only, and are excluded from Learning & Development and Wellness stipends unless explicitly stated in their contract.\n- **Temporary and Seasonal Staff:** Engaged for short-term operational support of less than `12` months. Temporary staff are paid hourly or daily rates and are excluded from corporate benefits, hybrid remote-work stipends, and leave carry-forward privileges."
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "6. Performance Reviews",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0020",
+          "retrieval_score": 0.4419,
+          "excerpt": "progress, workload balance, and Learning & Development planning. Individual employee performance ratings, compensation records, and promotion files are strictly confidential and stored in the HR Information System; they are not accessible through general policy tools.\n---"
+        }
+      ]
+    },
+    {
+      "requirement": "BlueHarbor Marine Systems Employee Handbook (BH-HR-001)",
+      "critical": false,
+      "support_status": "SUPPORTED",
+      "confidence": 1.0,
+      "reason": "The first retrieved chunk explicitly identifies the document as 'BlueHarbor Marine Systems \u2014 Employee Handbook' with the Document ID 'BH-HR-001', directly matching the requirement.",
+      "evidence": [
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "BlueHarbor Marine Systems \u2014 Employee Handbook",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0000",
+          "retrieval_score": 0.8869,
+          "excerpt": "# BlueHarbor Marine Systems \u2014 Employee Handbook\n\n**Document ID:** BH-HR-001  \n**Effective Date:** January 1, 2026  \n**Applies To:** All Shore-Based Personnel  \n\n---"
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "1. Purpose",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0001",
+          "retrieval_score": 0.8612,
+          "excerpt": "## 1. Purpose\nBlueHarbor Marine Systems (\"BlueHarbor\") provides shore-based marine telemetry, fleet analytics, and port logistics engineering services. This Employee Handbook establishes the foundational workplace standards, operational expectations, and administrative procedures for all shore-office personnel. It is designed to be read alongside the **Leave and Attendance Policy (BH-HR-002)** and the **Remote Work and Benefits Policy (BH-HR-003)**."
+        },
+        {
+          "document_id": "255e17d9-4913-4f85-9e04-46d985982a54",
+          "filename": "remote_work_and_benefits.md",
+          "page_number": null,
+          "section_title": "BlueHarbor Marine Systems \u2014 Remote Work and Benefits Policy",
+          "row_number": null,
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0000",
+          "retrieval_score": 0.7998,
+          "excerpt": "# BlueHarbor Marine Systems \u2014 Remote Work and Benefits Policy\n\n**Document ID:** BH-HR-003  \n**Effective Date:** January 1, 2026  \n**Applies To:** All Eligible Shore-Based Personnel  \n\n---"
+        },
+        {
+          "document_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4",
+          "filename": "leave_and_attendance_policy.md",
+          "page_number": null,
+          "section_title": "BlueHarbor Marine Systems \u2014 Leave and Attendance Policy",
+          "row_number": null,
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0000",
+          "retrieval_score": 0.76,
+          "excerpt": "# BlueHarbor Marine Systems \u2014 Leave and Attendance Policy\n\n**Document ID:** BH-HR-002  \n**Effective Date:** January 1, 2026  \n**Applies To:** All Shore-Based Personnel  \n\n---"
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "12. HR Contact and Escalation",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0041",
+          "retrieval_score": 0.6454,
+          "excerpt": "## 12. HR Contact and Escalation\n\n- **General HR Inquiries:** `hr-desk@blueharbor-marine.example` (Response SLA: `1` business day)\n- **Leave & Payroll:** `payroll@blueharbor-marine.example`\n- **Corporate Travel Desk:** `travel@blueharbor-marine.example`\n- **Security Operations:** `secops@blueharbor-marine.example`\n- **Office Hours:** Monday\u2013Friday, `08:30\u201317:00` local time."
+        }
+      ]
+    },
+    {
+      "requirement": "BlueHarbor Marine Systems Leave and Attendance Policy (BH-HR-002)",
+      "critical": false,
+      "support_status": "PARTIALLY_SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunks confirm the existence of the 'Leave and Attendance Policy' with Document ID BH-HR-002, its effective date (January 1, 2026), and its applicability to all shore-based personnel. However, the chunks only contain the document header and metadata; they do not include the substantive policy details (such as specific leave types, attendance rules, or procedures) required to provide accurate answers about the policy's content.",
+      "evidence": [
+        {
+          "document_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4",
+          "filename": "leave_and_attendance_policy.md",
+          "page_number": null,
+          "section_title": "BlueHarbor Marine Systems \u2014 Leave and Attendance Policy",
+          "row_number": null,
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0000",
+          "retrieval_score": 0.88,
+          "excerpt": "# BlueHarbor Marine Systems \u2014 Leave and Attendance Policy\n\n**Document ID:** BH-HR-002  \n**Effective Date:** January 1, 2026  \n**Applies To:** All Shore-Based Personnel  \n\n---"
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "1. Purpose",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0001",
+          "retrieval_score": 0.7473,
+          "excerpt": "## 1. Purpose\nBlueHarbor Marine Systems (\"BlueHarbor\") provides shore-based marine telemetry, fleet analytics, and port logistics engineering services. This Employee Handbook establishes the foundational workplace standards, operational expectations, and administrative procedures for all shore-office personnel. It is designed to be read alongside the **Leave and Attendance Policy (BH-HR-002)** and the **Remote Work and Benefits Policy (BH-HR-003)**."
+        },
+        {
+          "document_id": "255e17d9-4913-4f85-9e04-46d985982a54",
+          "filename": "remote_work_and_benefits.md",
+          "page_number": null,
+          "section_title": "BlueHarbor Marine Systems \u2014 Remote Work and Benefits Policy",
+          "row_number": null,
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0000",
+          "retrieval_score": 0.7465,
+          "excerpt": "# BlueHarbor Marine Systems \u2014 Remote Work and Benefits Policy\n\n**Document ID:** BH-HR-003  \n**Effective Date:** January 1, 2026  \n**Applies To:** All Eligible Shore-Based Personnel  \n\n---"
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "BlueHarbor Marine Systems \u2014 Employee Handbook",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0000",
+          "retrieval_score": 0.7329,
+          "excerpt": "# BlueHarbor Marine Systems \u2014 Employee Handbook\n\n**Document ID:** BH-HR-001  \n**Effective Date:** January 1, 2026  \n**Applies To:** All Shore-Based Personnel  \n\n---"
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "12. HR Contact and Escalation",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0041",
+          "retrieval_score": 0.6489,
+          "excerpt": "## 12. HR Contact and Escalation\n\n- **General HR Inquiries:** `hr-desk@blueharbor-marine.example` (Response SLA: `1` business day)\n- **Leave & Payroll:** `payroll@blueharbor-marine.example`\n- **Corporate Travel Desk:** `travel@blueharbor-marine.example`\n- **Security Operations:** `secops@blueharbor-marine.example`\n- **Office Hours:** Monday\u2013Friday, `08:30\u201317:00` local time."
+        }
+      ]
+    },
+    {
+      "requirement": "BlueHarbor Marine Systems Remote Work and Benefits Policy (BH-HR-003)",
+      "critical": false,
+      "support_status": "PARTIALLY_SUPPORTED",
+      "confidence": 0.9,
+      "reason": "The retrieved chunks confirm the existence and document ID (BH-HR-003) of the 'Remote Work and Benefits Policy', but they do not contain the actual content, rules, or details of the policy itself.",
+      "evidence": [
+        {
+          "document_id": "255e17d9-4913-4f85-9e04-46d985982a54",
+          "filename": "remote_work_and_benefits.md",
+          "page_number": null,
+          "section_title": "BlueHarbor Marine Systems \u2014 Remote Work and Benefits Policy",
+          "row_number": null,
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0000",
+          "retrieval_score": 0.8562,
+          "excerpt": "# BlueHarbor Marine Systems \u2014 Remote Work and Benefits Policy\n\n**Document ID:** BH-HR-003  \n**Effective Date:** January 1, 2026  \n**Applies To:** All Eligible Shore-Based Personnel  \n\n---"
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "1. Purpose",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0001",
+          "retrieval_score": 0.8355,
+          "excerpt": "## 1. Purpose\nBlueHarbor Marine Systems (\"BlueHarbor\") provides shore-based marine telemetry, fleet analytics, and port logistics engineering services. This Employee Handbook establishes the foundational workplace standards, operational expectations, and administrative procedures for all shore-office personnel. It is designed to be read alongside the **Leave and Attendance Policy (BH-HR-002)** and the **Remote Work and Benefits Policy (BH-HR-003)**."
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "BlueHarbor Marine Systems \u2014 Employee Handbook",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0000",
+          "retrieval_score": 0.7936,
+          "excerpt": "# BlueHarbor Marine Systems \u2014 Employee Handbook\n\n**Document ID:** BH-HR-001  \n**Effective Date:** January 1, 2026  \n**Applies To:** All Shore-Based Personnel  \n\n---"
+        },
+        {
+          "document_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4",
+          "filename": "leave_and_attendance_policy.md",
+          "page_number": null,
+          "section_title": "BlueHarbor Marine Systems \u2014 Leave and Attendance Policy",
+          "row_number": null,
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0000",
+          "retrieval_score": 0.7295,
+          "excerpt": "# BlueHarbor Marine Systems \u2014 Leave and Attendance Policy\n\n**Document ID:** BH-HR-002  \n**Effective Date:** January 1, 2026  \n**Applies To:** All Shore-Based Personnel  \n\n---"
+        },
+        {
+          "document_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "page_number": null,
+          "section_title": "1. Purpose",
+          "row_number": null,
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0002",
+          "retrieval_score": 0.7185,
+          "excerpt": "-002)** and the **Remote Work and Benefits Policy (BH-HR-003)**. This handbook covers company employment practices only. It does not provide personal tax advice, individual legal counsel, financial or investment guidance, medical diagnosis, or shipboard maritime navigation regulations.\n---"
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "Some requirements are only partially supported or unsupported; review gaps before generating the agent."
+  ]
+}

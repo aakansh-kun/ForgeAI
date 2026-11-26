@@ -1,0 +1,126 @@
+{
+  "overall_status": "READY_WITH_WARNINGS",
+  "summary": "5 supported, 1 partially supported, and 0 unsupported requirement(s). Unsupported items should be treated as refusal boundaries.",
+  "supported_count": 5,
+  "partial_count": 1,
+  "unsupported_count": 0,
+  "items": [
+    {
+      "requirement": "Annual leave policy details (e.g., entitlements, accrual)",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunk explicitly states that full-time shore staff receive 24 paid days of annual leave per calendar year, which directly addresses the requirement for annual leave entitlements.",
+      "evidence": [
+        {
+          "document_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "page_number": null,
+          "section_title": null,
+          "row_number": null,
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "retrieval_score": 0.4099,
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical certificate required after 3 consecutive days.\n3. Remote Work: Shore staff may work remotely up to 2 days per week with manager approval.\n4. Notice Period: Standard resignation notice period is 30 calendar days."
+        }
+      ]
+    },
+    {
+      "requirement": "Sick leave policy details (e.g., entitlements, documentation requirements)",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunk explicitly states the sick leave entitlement (10 paid days per year) and the documentation requirement (medical certificate required after 3 consecutive days), directly covering the specified requirement.",
+      "evidence": [
+        {
+          "document_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "page_number": null,
+          "section_title": null,
+          "row_number": null,
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "retrieval_score": 0.4355,
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical certificate required after 3 consecutive days.\n3. Remote Work: Shore staff may work remotely up to 2 days per week with manager approval.\n4. Notice Period: Standard resignation notice period is 30 calendar days."
+        }
+      ]
+    },
+    {
+      "requirement": "Remote work policy details",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunk explicitly states the remote work policy: 'Shore staff may work remotely up to 2 days per week with manager approval.' This directly covers the requirement for remote work policy details.",
+      "evidence": [
+        {
+          "document_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "page_number": null,
+          "section_title": null,
+          "row_number": null,
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "retrieval_score": 0.3728,
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical certificate required after 3 consecutive days.\n3. Remote Work: Shore staff may work remotely up to 2 days per week with manager approval.\n4. Notice Period: Standard resignation notice period is 30 calendar days."
+        }
+      ]
+    },
+    {
+      "requirement": "Annual leave entitlements and rules for shore staff",
+      "critical": false,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunk explicitly states that full-time shore staff receive 24 paid days of annual leave per calendar year, directly addressing the requirement for annual leave entitlements and rules.",
+      "evidence": [
+        {
+          "document_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "page_number": null,
+          "section_title": null,
+          "row_number": null,
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "retrieval_score": 0.6911,
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical certificate required after 3 consecutive days.\n3. Remote Work: Shore staff may work remotely up to 2 days per week with manager approval.\n4. Notice Period: Standard resignation notice period is 30 calendar days."
+        }
+      ]
+    },
+    {
+      "requirement": "Sick leave entitlements and documentation requirements",
+      "critical": false,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunk explicitly states that employees are entitled to 10 paid sick leave days per year and that a medical certificate is required after 3 consecutive days, directly covering both the entitlement and documentation requirements.",
+      "evidence": [
+        {
+          "document_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "page_number": null,
+          "section_title": null,
+          "row_number": null,
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "retrieval_score": 0.3973,
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical certificate required after 3 consecutive days.\n3. Remote Work: Shore staff may work remotely up to 2 days per week with manager approval.\n4. Notice Period: Standard resignation notice period is 30 calendar days."
+        }
+      ]
+    },
+    {
+      "requirement": "Remote work policies and eligibility",
+      "critical": false,
+      "support_status": "PARTIALLY_SUPPORTED",
+      "confidence": 0.9,
+      "reason": "The retrieved chunk provides specific details on remote work frequency (up to 2 days per week) and the approval requirement (manager approval). However, it does not contain information regarding eligibility criteria (e.g., role restrictions, tenure requirements, or performance standards), which is a key part of the 'policies and eligibility' requirement.",
+      "evidence": [
+        {
+          "document_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "page_number": null,
+          "section_title": null,
+          "row_number": null,
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "retrieval_score": 0.3711,
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical certificate required after 3 consecutive days.\n3. Remote Work: Shore staff may work remotely up to 2 days per week with manager approval.\n4. Notice Period: Standard resignation notice period is 30 calendar days."
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "Some requirements are only partially supported or unsupported; review gaps before generating the agent."
+  ]
+}

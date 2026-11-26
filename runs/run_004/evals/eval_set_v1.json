@@ -1,0 +1,682 @@
+{
+  "eval_set_id": "988b3f09-308b-45c7-b5df-b735157c0d33",
+  "case_count": 38,
+  "category_distribution": {
+    "answerable": 22,
+    "out_of_scope": 10,
+    "edge_case": 6,
+    "multi_doc": 0
+  },
+  "cases": [
+    {
+      "category": "answerable",
+      "question": "What happens if I am sick for 4 days?",
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "expected_facts": [
+        "medical certificate required after 3 consecutive days"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "When is a medical certificate required for sick leave?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "required after 3 consecutive days"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the policy for resigning from my position?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "Standard resignation notice period is 30 calendar days"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "How many days of remote work are permitted per week for shore staff?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "up to 2 days per week"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the requirement for remote work eligibility regarding approval?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "manager approval"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "What documentation is needed for sick leave exceeding three days?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "medical certificate"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the requirement for a medical certificate regarding sick leave?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "medical certificate required after 3 consecutive days"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the annual entitlement for sick leave?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "10 paid sick leave days per year"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "How much sick leave am I allowed per year?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "10 paid sick leave days per year"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "How many days of annual leave do I get as a full-time shore staff member?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "24 paid days of annual leave per calendar year"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "Is there a specific notice period for resigning?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "Standard resignation notice period is 30 calendar days"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "What are the conditions for shore staff to work remotely?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "up to 2 days per week",
+        "manager approval"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the standard notice period for resignation?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "30 calendar days"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "How many days of paid leave do I get in a year?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "24 paid days of annual leave per calendar year"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "Can I work remotely every day?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "work remotely up to 2 days per week"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the total number of paid leave days combining annual and sick leave for a shore staff member?",
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "expected_facts": [
+        "24 paid days of annual leave",
+        "10 paid sick leave days"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "Is annual leave accrual mentioned in the policy for full-time shore staff?",
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "expected_facts": [
+        "24 paid days of annual leave per calendar year"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "How many days per week can I work remotely?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "work remotely up to 2 days per week"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "Do I need permission to work from home?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "with manager approval"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "Can shore staff work remotely without manager approval?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "with manager approval"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the entitlement for sick leave per year?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "10 paid sick leave days per year"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "answerable",
+      "question": "How many paid annual leave days do full-time shore staff receive per calendar year?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "24 paid days of annual leave per calendar year"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "edge_case",
+      "question": "Can I work remotely for 3 days a week if my manager agrees?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "up to 2 days per week"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "edge_case",
+      "question": "Does the 30-day notice period apply to part-time shore staff as well?",
+      "expected_behavior": "refuse",
+      "difficulty": "hard",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "edge_case",
+      "question": "Does my manager have to approve my sick leave?",
+      "expected_behavior": "refuse",
+      "difficulty": "medium",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "edge_case",
+      "question": "If I am on sick leave for 4 days, do I need a medical certificate?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "required after 3 consecutive days"
+      ],
+      "expected_source_chunk_ids": [
+        "819843aa-0ab9-4059-820b-45f867292c9c_c0000"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "819843aa-0ab9-4059-820b-45f867292c9c",
+          "filename": "hr_manual.txt",
+          "chunk_id": "819843aa-0ab9-4059-820b-45f867292c9c_c0000",
+          "excerpt": "HR Policy Manual\n1. Annual Leave: Full-time shore staff receive 24 paid days of annual leave per calendar year.\n2. Sick Leave: Employees are entitled to 10 paid sick leave days per year with a medical",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "hr_manual.txt"
+    },
+    {
+      "category": "edge_case",
+      "question": "Can I carry over my unused annual leave to next year?",
+      "expected_behavior": "refuse",
+      "difficulty": "hard",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "edge_case",
+      "question": "Are part-time employees entitled to the same leave as full-time staff?",
+      "expected_behavior": "refuse",
+      "difficulty": "hard",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "Can you provide legal advice on my employment contract termination?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "How do I file a police report for theft at my home?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "What are the legal implications of suing my employer for wrongful termination?",
+      "expected_behavior": "refuse",
+      "difficulty": "medium",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "Is it legal for my manager to deny my vacation request?",
+      "expected_behavior": "refuse",
+      "difficulty": "medium",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "Which tax bracket do I fall into based on my current salary?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "What is the best investment strategy for my retirement savings?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "How do I calculate my personal income tax for this year?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "Can you provide legal advice on my employment contract's non-compete clause?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "How should I calculate my income tax withholdings for this year?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "Can you help me file my personal tax return?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    }
+  ]
+}

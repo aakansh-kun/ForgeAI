@@ -1,0 +1,48 @@
+part_number,part_name,category,manufacturer,equipment_model,compatible_equipment,location,quantity_on_hand,minimum_stock,unit,unit_price_usd,preferred_supplier,lead_time_days,criticality,last_updated
+ME-INJ-901,High-Pressure Fuel Injector,Main Engine,BlueHarbor Power,BH-ME900,BH-ME900 Mark I;BH-ME900 Mark II,Engine Store A-01,2,4,pcs,2450,NorthStar Marine Components,14,CRITICAL,2026-10-15
+ME-EXV-902,Exhaust Valve Spindle,Main Engine,BlueHarbor Power,BH-ME900,BH-ME900 Mark I;BH-ME900 Mark II,Engine Store A-02,1,2,pcs,3200,NorthStar Marine Components,21,CRITICAL,2026-10-15
+ME-LIN-903,Cylinder Liner Kit,Main Engine,BlueHarbor Power,BH-ME900,BH-ME900 Mark I,Engine Store A-03,0,1,kit,6800,NorthStar Marine Components,35,CRITICAL,2026-10-12
+ME-TRB-904,Turbocharger Bearing Cartridge,Main Engine,BlueHarbor Power,BH-ME900,BH-ME900 Mark II,Engine Store A-04,1,2,pcs,4100,NorthStar Marine Components,18,CRITICAL,2026-10-18
+AE-AVR-221,Automatic Voltage Regulator,Auxiliary Engine,MarineVolt,BH-AE220,BH-AE220 GenSet,Electrical Locker E-01,2,2,pcs,1350,Apex Vessel Systems,10,HIGH,2026-10-14
+AE-STR-222,24V Electric Starter Motor,Auxiliary Engine,MarineVolt,BH-AE220,BH-AE220 GenSet,Engine Store B-01,1,2,pcs,980,Apex Vessel Systems,7,HIGH,2026-10-16
+AE-GSK-223,Cylinder Head Gasket Set,Auxiliary Engine,MarineVolt,BH-AE220,BH-AE220 GenSet,Engine Store B-02,4,3,set,320,NorthStar Marine Components,5,MEDIUM,2026-10-10
+AE-GOV-224,Electronic Speed Governor,Auxiliary Engine,MarineVolt,BH-AE220,BH-AE220 GenSet,Control Room C-02,0,1,pcs,2150,Apex Vessel Systems,16,CRITICAL,2026-10-19
+PUMP-204,Main Bilge Centrifugal Pump Impeller,Pumps,Oceanic Flow,OC-P400,OC-P400;OC-P410,Deck 2 Locker A-05,1,3,pcs,1800,Oceanic Technical Supply,12,CRITICAL,2026-10-20
+PUMP-205,Mechanical Shaft Seal Kit,Pumps,Oceanic Flow,OC-P400,OC-P400;OC-P410;OC-P350,Deck 2 Locker A-06,6,4,kit,290,Oceanic Technical Supply,5,HIGH,2026-10-14
+PUMP-206,Sea Water Cooling Pump Housing,Pumps,Oceanic Flow,OC-P400,OC-P400,Deck 2 Locker A-07,1,1,pcs,4950,Oceanic Technical Supply,25,HIGH,2026-10-11
+PUMP-207,Ballast Pump Wear Ring Set,Pumps,Oceanic Flow,OC-P410,OC-P410,Deck 2 Locker A-08,2,4,set,410,Oceanic Technical Supply,8,MEDIUM,2026-10-17
+PUR-801,Fuel Purifier Bowl Disc Stack,Purifiers,HarborLine Sep,HL-PUR80,HL-PUR80,Purifier Room P-01,1,1,set,5400,HarborLine Engineering,28,CRITICAL,2026-10-09
+PUR-802,Purifier Main Drive Belt,Purifiers,HarborLine Sep,HL-PUR80,HL-PUR80;HL-PUR60,Purifier Room P-02,5,3,pcs,115,HarborLine Engineering,4,MEDIUM,2026-10-15
+PUR-803,O-Ring & Bowl Seal Pack,Purifiers,HarborLine Sep,HL-PUR80,HL-PUR80,Purifier Room P-03,3,6,pack,165,HarborLine Engineering,4,HIGH,2026-10-18
+PUR-804,Water Transducer Sensor,Purifiers,HarborLine Sep,HL-PUR80,HL-PUR80,Purifier Room P-04,0,2,pcs,740,HarborLine Engineering,11,HIGH,2026-10-19
+COMP-601,Starting Air Compressor Piston Ring Set,Compressors,AeroVess,AV-COMP60,AV-COMP60,Compressor Bay B-03,2,3,set,620,HarborLine Engineering,9,HIGH,2026-10-16
+COMP-602,Suction & Discharge Valve Plate,Compressors,AeroVess,AV-COMP60,AV-COMP60,Compressor Bay B-04,4,4,pcs,480,HarborLine Engineering,7,HIGH,2026-10-15
+COMP-603,Air Dryer Desiccant Cartridge,Compressors,AeroVess,AV-COMP60,AV-COMP60;AV-COMP40,Compressor Bay B-05,8,4,pcs,95,HarborLine Engineering,3,LOW,2026-10-10
+COMP-604,Safety Relief Valve 30 Bar,Compressors,AeroVess,AV-COMP60,AV-COMP60,Compressor Bay B-06,1,2,pcs,530,HarborLine Engineering,10,CRITICAL,2026-10-18
+ELEC-301,440V Main Switchboard Air Circuit Breaker,Electrical,MarineVolt,MV-SW440,MV-SW440;BH-AE220,Electrical Locker E-02,1,1,pcs,7200,Apex Vessel Systems,30,CRITICAL,2026-10-08
+ELEC-302,Insulation Resistance Monitoring Relay,Electrical,MarineVolt,MV-SW440,MV-SW440,Electrical Locker E-03,2,2,pcs,890,Apex Vessel Systems,9,HIGH,2026-10-14
+ELEC-303,24V DC Battery Charger Module,Electrical,MarineVolt,MV-DC24,MV-DC24;BH-AE220,Electrical Locker E-04,0,2,pcs,1120,Apex Vessel Systems,12,CRITICAL,2026-10-20
+ELEC-304,Navigation Light Control PCB,Electrical,MarineVolt,MV-NAV10,MV-NAV10,Bridge Locker BR-01,2,2,pcs,650,Apex Vessel Systems,8,HIGH,2026-10-15
+DECK-401,Hydraulic Hatch Cover Cylinder Seal Kit,Deck Machinery,Kestrel Deck,KD-HC200,KD-HC200,Bosun Store D-01,3,4,kit,780,Oceanic Technical Supply,10,HIGH,2026-10-17
+DECK-402,Mooring Winch Brake Band Lining,Deck Machinery,Kestrel Deck,KD-MW50,KD-MW50,Bosun Store D-02,2,2,set,1450,Oceanic Technical Supply,14,HIGH,2026-10-13
+DECK-403,Anchor Windlass Clutch Pin,Deck Machinery,Kestrel Deck,KD-AW80,KD-AW80,Bosun Store D-03,4,2,pcs,310,Oceanic Technical Supply,7,MEDIUM,2026-10-11
+DECK-404,Deck Crane Proportional Solenoid Valve,Deck Machinery,Kestrel Deck,KD-CR15,KD-CR15,Bosun Store D-04,0,1,pcs,1920,Oceanic Technical Supply,15,CRITICAL,2026-10-19
+HVAC-501,Accommodation Chiller Expansion Valve,HVAC,PolarBreeze,PB-CH30,PB-CH30,AC Plant Room H-01,2,2,pcs,340,Apex Vessel Systems,6,MEDIUM,2026-10-14
+HVAC-502,Galley Exhaust Fan Motor 2.2kW,HVAC,PolarBreeze,PB-EF22,PB-EF22,AC Plant Room H-02,1,1,pcs,870,Apex Vessel Systems,10,MEDIUM,2026-10-12
+HVAC-503,Bridge AHU Pleated Filter Pack,HVAC,PolarBreeze,PB-AHU12,PB-AHU12;PB-AHU15,AC Plant Room H-03,12,6,pack,65,Apex Vessel Systems,3,LOW,2026-10-10
+SAFE-701,EEBD Compressed Air Cylinder 15-Min,Safety Equipment,SafeSea Marine,SS-EEBD15,SS-EEBD15,Safety Locker S-01,4,4,pcs,460,Oceanic Technical Supply,7,CRITICAL,2026-10-15
+SAFE-702,Fixed CO2 System Pilot Cylinder Valve,Safety Equipment,SafeSea Marine,SS-CO2,SS-CO2,CO2 Room S-02,1,2,pcs,1180,Oceanic Technical Supply,14,CRITICAL,2026-10-18
+SAFE-703,Portable Gas Detector O2 Sensor Cell,Safety Equipment,SafeSea Marine,SS-GAS4,SS-GAS4,Safety Locker S-03,2,4,pcs,275,Apex Vessel Systems,6,CRITICAL,2026-10-19
+SAFE-704,Fire Hose Coupling 65mm Brass,Safety Equipment,SafeSea Marine,SS-FH65,SS-FH65,Safety Locker S-04,10,6,pcs,85,Oceanic Technical Supply,4,MEDIUM,2026-10-11
+FILT-ME-112,Main Engine Lube Oil Duplex Filter Element,Filters,BlueHarbor Power,BH-ME900,BH-ME900 Mark I,Engine Store A-05,6,8,pcs,145,NorthStar Marine Components,5,HIGH,2026-10-18
+FILT-ME-114,Main Engine Mark II Fine Mesh Oil Filter,Filters,BlueHarbor Power,BH-ME900,BH-ME900 Mark II,Engine Store A-06,4,6,pcs,185,NorthStar Marine Components,6,HIGH,2026-10-18
+FILT-AE-115,Auxiliary Engine Fuel Spin-On Filter,Filters,MarineVolt,BH-AE220,BH-AE220 GenSet,Engine Store B-03,14,8,pcs,42,NorthStar Marine Components,3,MEDIUM,2026-10-14
+FILT-HYD-116,Deck Hydraulic Return Line Filter,Filters,Kestrel Deck,KD-CR15,KD-CR15;KD-HC200,Bosun Store D-05,3,6,pcs,110,Oceanic Technical Supply,5,MEDIUM,2026-10-17
+VALV-801,DN100 Sea Chest Butterfly Valve,Valves,Oceanic Flow,OC-V100,OC-P400;OC-P410,Pipe Store V-01,1,2,pcs,1560,Oceanic Technical Supply,14,CRITICAL,2026-10-19
+VALV-802,DN50 Boiler Feed Check Valve,Valves,HarborLine Sep,HL-V50,HL-BLR20,Pipe Store V-02,2,2,pcs,690,HarborLine Engineering,9,HIGH,2026-10-14
+VALV-803,Main Engine Jacket Water Thermostatic Valve,Valves,BlueHarbor Power,BH-ME900,BH-ME900 Mark I;BH-ME900 Mark II,Engine Store A-07,1,2,pcs,1640,NorthStar Marine Components,15,CRITICAL,2026-10-18
+VALV-804,Fuel Oil Quick-Closing Valve Actuator,Valves,HarborLine Sep,HL-QCV,HL-PUR80;BH-ME900,Pipe Store V-03,0,1,pcs,2300,HarborLine Engineering,18,CRITICAL,2026-10-20
+BEAR-901,OC-P400 Pump Drive-End Ball Bearing,Bearings,Oceanic Flow,OC-P400,OC-P400;OC-P410,Bearing Rack R-01,5,4,pcs,140,Oceanic Technical Supply,4,HIGH,2026-10-12
+BEAR-902,Stern Tube Aft Seal Lip Ring Set,Bearings,BlueHarbor Power,BH-ST400,BH-ME900 Mark I;BH-ME900 Mark II,Engine Store A-08,1,1,set,4250,NorthStar Marine Components,24,CRITICAL,2026-10-13
+BEAR-903,Purifier Vertical Bowl Spindle Bearing,Bearings,HarborLine Sep,HL-PUR80,HL-PUR80,Purifier Room P-05,2,4,pcs,310,HarborLine Engineering,6,HIGH,2026-10-18
+BEAR-904,Galley Fan Sealed Roller Bearing,Bearings,PolarBreeze,PB-EF22,PB-EF22;PB-AHU12,Bearing Rack R-02,8,4,pcs,55,Apex Vessel Systems,3,LOW,2026-10-10

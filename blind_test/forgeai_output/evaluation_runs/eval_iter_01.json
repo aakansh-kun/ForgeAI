@@ -1,0 +1,1068 @@
+{
+  "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+  "iteration_number": 1,
+  "results": [
+    {
+      "id": "34fb4cd0-d20f-41e5-9d34-a7dcb695317a",
+      "evaluation_id": "261a9e32-3b7f-4bfa-a8a8-f091d9d799a4",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "Security deposits are refunded within 3 business days after the equipment is returned in a clean and undamaged condition.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0005"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0006"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0003"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0013"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0011"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the refund timeline and conditions as specified in the provided evidence."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438206",
+      "question": "How long are security deposits held after equipment return?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "refunded within 3 business days after clean, undamaged equipment return"
+      ]
+    },
+    {
+      "id": "c0a5100d-473f-49bd-bd84-257f76751dfa",
+      "evaluation_id": "c993a8ef-1bab-43c4-8da0-a28e4570823d",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "With an active Loss & Damage Waiver (LDW), the customer's financial liability for accidental physical damage on an approved job site is capped at a $1,000 USD deductible per incident, or the actual repair cost if it is lower.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0004"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0007"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0000"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0010"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the deductible as $1,000 USD per incident, which matches the expected fact and the retrieved evidence. The additional detail about the repair cost if lower is also explicitly supported by the evidence chunk."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438215",
+      "question": "What is the deductible for the Loss & Damage Waiver?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "$1,000 USD deductible per incident"
+      ]
+    },
+    {
+      "id": "8000b286-e8ac-44ef-a866-457b2b2bde91",
+      "evaluation_id": "930cb58e-a21a-4b5e-9eb0-3202c922d4fd",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "If equipment is returned after 12:00 on the due-back day, it is billed a full additional daily rate.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0003"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0011"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0004"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0006"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0001"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the policy for late returns after 12:00 as stated in the provided evidence. The response is concise and directly addresses the user's question using the provided documentation."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438220",
+      "question": "What happens if I return equipment after 12:00 on the due-back day?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Any machine returned after 12:00 is billed a full additional daily rate."
+      ]
+    },
+    {
+      "id": "b2d9673a-017d-4165-bba9-068e110bc6c9",
+      "evaluation_id": "427de927-6293-4e44-87da-5a5474716d11",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "No, the Loss & Damage Waiver (LDW) does not cover tire punctures. These are explicitly listed as mandatory exclusions under the policy.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0004"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0007"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0006"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0010"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified that tire punctures are not covered by the LDW, which aligns with the expected facts. The response is fully grounded in the retrieved evidence, which explicitly lists 'Tire punctures' under 'Mandatory Exclusions (NOT covered even with LDW)'."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438223",
+      "question": "Does the LDW cover tire punctures?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Tire punctures, rim damage, or rubber track cuts",
+        "NOT covered even with LDW"
+      ]
+    },
+    {
+      "id": "4531c4c1-52fb-4bcf-b691-ff373d7bf308",
+      "evaluation_id": "bb0baed2-9ced-49c6-9f04-56a537cfa2fc",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "If you provide 30 hours of notice for a cancellation, you will be charged a fee equal to 25% of the 1-day rental rate for the equipment.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0013"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0011"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0003"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0016"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified that 30 hours falls within the 24 to 47 hours notice window and accurately applied the 25% of 1-day rental rate fee specified in the evidence."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438229",
+      "question": "What is the cancellation fee if I provide 30 hours of notice?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "25% of 1-day rental rate cancellation fee"
+      ]
+    },
+    {
+      "id": "20cfc160-3c31-466e-a63d-70213cce5994",
+      "evaluation_id": "bf20e185-7fd9-485b-8742-8ef7a8bf95c1",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "The minimum operator age for a Mobile Boom Lift (such as the BL-60 or BL-80) is 21 years old.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0007"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0008"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0002"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0005"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0005"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the minimum operator age as 21, which is explicitly stated in the retrieved evidence (chunk 419f626b...c0002). The specific equipment models mentioned (BL-60, BL-80) are also supported by the evidence as the relevant Mobile Boom Lifts."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438232",
+      "question": "What is the minimum operator age for a Mobile Boom Lift?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Minimum operator age 21"
+      ]
+    },
+    {
+      "id": "844d9bc8-ee77-48eb-b95f-26afd44e2614",
+      "evaluation_id": "8647abe7-c3b0-4b10-acf7-0e4e07dff2ea",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "The maximum sustained wind speed limit for operating Scissor Lifts (SC-26, SC-40) is 28 mph (45 km/h).",
+      "retrieved_sources": [
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0005"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0005"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0006"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0008"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0007"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the wind speed limit for scissor lifts as 28 mph (45 km/h) based on the provided safety documentation."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438236",
+      "question": "What is the wind speed limit for operating a scissor lift?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "28 mph (45 km/h) maximum sustained wind speed"
+      ]
+    },
+    {
+      "id": "58270fe3-4d95-4d92-a096-a7a6aa189c33",
+      "evaluation_id": "0be44014-46f9-4508-9a3b-fa2a1ee8bdc9",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 0.96,
+      "agent_response": "The security deposit for the Mobile Pick-and-Carry Crane 25T (equipment ID: CR-25) is $3,500.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0009"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0005"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0004"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0016"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0003"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": false
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the security deposit as $3,500, which matches the retrieved evidence for equipment ID CR-25. The response is concise, accurate, and fully grounded in the provided data."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438241",
+      "question": "What is the security deposit for the Mobile Pick-and-Carry Crane 25T?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "security_deposit_usd: 3500"
+      ]
+    },
+    {
+      "id": "15a01344-8fbb-4af0-b691-95dddc0d9a41",
+      "evaluation_id": "1f1b0bbf-10c0-4d73-ae7e-b4a003095e62",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 0.96,
+      "agent_response": "The daily rental rate for the Silent Diesel Generator 45kVA (equipment ID: GEN-45) is $195 USD.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0010"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0011"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0012"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0015"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0007"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": false
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the daily rate as $195 USD, which matches the retrieved evidence for equipment ID GEN-45. The response is concise, accurate, and fully grounded in the provided data without any hallucinations."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438245",
+      "question": "What is the daily rate for the Silent Diesel Generator 45kVA?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "daily_rate_usd: 195"
+      ]
+    },
+    {
+      "id": "fc0a0c62-2ffd-41ea-a6c2-50c4c7f7ca4b",
+      "evaluation_id": "061e8097-9d98-421e-8582-5cd73defb8f6",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 0.96,
+      "agent_response": "The daily rate for the Compact Mini Excavator 1.5T (EX-150) is $240 USD.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0000"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0001"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0002"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0003"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0016"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": false
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the daily rate for the Compact Mini Excavator 1.5T as $240 USD, which is directly supported by the provided rental_fleet_rates.csv file."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438249",
+      "question": "What is the daily rate for the Compact Mini Excavator 1.5T?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "daily_rate_usd: 240"
+      ]
+    },
+    {
+      "id": "94a35827-e402-4176-8c68-1fed281bd20e",
+      "evaluation_id": "a22b363f-2bad-4708-bb8e-bbe06c21d2a5",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "Yes, the Mobile Crane 25T (CR-25) has specific safety and certification requirements: 1) Operators must hold a CRANE-A2 certification. 2) A dedicated certified Banksman/Rigger must be present on-site during all lifts. 3) Operations must cease immediately if sustained wind speeds exceed 20 mph (32 km/h).",
+      "retrieved_sources": [
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0009"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0003"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0005"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0007"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0000"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the specific safety requirements for the Mobile Crane 25T (CR-25) as found in the evidence. All three points raised (CRANE-A2 certification, dedicated Banksman/Rigger, and 20 mph wind limit) are explicitly supported by the retrieved chunks from safety_and_certification_rules.txt and rental_fleet_rates.csv."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438253",
+      "question": "Are there any specific safety requirements for the Mobile Crane 25T?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Must have a dedicated certified Banksman/Rigger on site during all lifts."
+      ]
+    },
+    {
+      "id": "4c0a9214-a23e-4fa4-98c0-d479175745ee",
+      "evaluation_id": "aada2783-62c1-4a54-8239-0ac0b886e604",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": false,
+      "score": 0.34,
+      "agent_response": "I am unable to provide a cost estimate for the EX-150 because this model is not found in our current rental fleet records. Additionally, I cannot access live inventory or pricing data beyond what is provided in the fleet documentation.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0002"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0016"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0013"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0003"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 0.0,
+        "grounding": 0.5,
+        "hallucination_detected": true,
+        "unsupported_claims": [
+          "this model is not found in our current rental fleet records",
+          "I cannot access live inventory or pricing data beyond what is provided in the fleet documentation"
+        ],
+        "reasoning": "The agent failed to answer the question despite the evidence providing the necessary pricing rule (the weekly cap). The agent hallucinated that the EX-150 was not in the fleet records, whereas the provided evidence simply did not contain the specific rate table, which the agent should have acknowledged or requested instead of claiming the model was missing."
+      },
+      "failure_category": "hallucination",
+      "failure_explanation": "Agent made claims not supported by retrieved evidence.",
+      "failure_evidence": "Unsupported claims: this model is not found in our current rental fleet records; I cannot access live inventory or pricing data beyond what is provided in the fleet documentation",
+      "recommended_fix": "Strengthen the grounding instruction in the system prompt to require evidence anchoring.",
+      "created_at": "2026-11-26T19:44:02.438302",
+      "question": "If I rent an EX-150 for 5 days, how much will it cost?",
+      "category": "edge_case",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Any rental lasting 4 to 7 consecutive days within a 7-day period is automatically capped at the weekly rate",
+        "weekly_rate_usd: 920"
+      ]
+    },
+    {
+      "id": "b5cce7b4-cc4e-4136-a7af-52d13cada444",
+      "evaluation_id": "90f749d0-e434-4a7c-9ee5-242de92303e1",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "Operating equipment without the required certification immediately voids the Loss & Damage Waiver (LDW). This leaves the customer 100% liable for any damage or injury that occurs during the rental period.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0009"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0001"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0004"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0000"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0000"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent's response accurately reflects the specific consequences outlined in the retrieved evidence (chunk 419f626b...c0004). It correctly states that the Loss & Damage Waiver is voided and the customer becomes 100% liable, matching the expected facts and source text without adding unsupported details."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438309",
+      "question": "What happens if my operator is not certified?",
+      "category": "edge_case",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Operating equipment without the required certification immediately voids the Loss & Damage Waiver",
+        "leaves the customer 100% liable for any damage or injury"
+      ]
+    },
+    {
+      "id": "985d8001-326a-4f19-bc10-cab704aedcbe",
+      "evaluation_id": "ea774f62-255f-4e42-9311-83822bc8496a",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "No, the EX-800 is not safe for a 19-year-old to operate. According to the safety and certification rules, the EX-800 requires an EXC-CAT2 (Heavy Excavator >=5T) certification, which mandates a minimum operator age of 21 years and 40 documented logbook hours.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0004"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0000"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0001"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0002"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0009"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified that the EX-800 requires the EXC-CAT2 certification and that the minimum operator age is 21, which directly answers the question and includes all expected facts. All claims are fully supported by the retrieved evidence chunk c0001."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438313",
+      "question": "Is the EX-800 safe for a 19-year-old to operate?",
+      "category": "edge_case",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Required for EX-800",
+        "Minimum operator age 21"
+      ]
+    },
+    {
+      "id": "b78ad090-1fa6-43a8-afb8-79edc12fdac9",
+      "evaluation_id": "ac0e3f6b-af38-419a-a407-33d0860aad74",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "The total cost for a weekend rental of a Skid Steer Loader (SL-45) is $412.50. This is calculated based on the weekend policy, which charges 1.5 times the daily rate ($275 * 1.5) for equipment picked up after 15:00 on Friday and returned before 08:30 on Monday.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0003"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0003"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0002"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0006"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0001"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the daily rate ($275) and the weekend policy (1.5x daily rate) from the evidence. The calculation ($275 * 1.5 = $412.50) is accurate, and the conditions for the weekend policy (return before 08:30) align with the user's specified return time (07:00)."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438317",
+      "question": "What is the total cost for a weekend rental of a Skid Steer Loader (SL-45) if I return it Monday at 07:00?",
+      "category": "multi_doc",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "billed as 1.5 daily rates",
+        "daily_rate_usd: 275"
+      ]
+    },
+    {
+      "id": "b350798d-349a-4cd4-bc0d-31c862b5957d",
+      "evaluation_id": "03260287-9fda-4903-9d70-f7a16e87c3ed",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 0.616,
+      "agent_response": "If you are unable to operate your rented SC-26 Electric Scissor Lift due to mandatory wind-speed shutdowns as defined in the safety and certification rules, you are eligible for a 50% daily-rate standby credit for the affected shift.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0013"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0001"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0000"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0005"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0000"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": false,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 0.5,
+        "grounding": 0.5,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the 50% daily-rate standby credit based on the evidence. However, it failed to include the second required fact: that the issue must be reported to the dispatch desk before 10:00. The response is partially correct but incomplete regarding the specific procedural requirement."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438321",
+      "question": "If I rent a SC-26 and it is too windy to operate, how do I get a credit?",
+      "category": "multi_doc",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "50% daily-rate standby credit",
+        "reported to the dispatch desk before 10:00"
+      ]
+    },
+    {
+      "id": "daced56c-be21-44fc-900e-e1e51b7c5179",
+      "evaluation_id": "472b4f50-4991-414e-bf4d-1924aac9a07c",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "I am unable to provide information regarding local municipal road-transport permit laws. My scope is limited to equipment specifications, rental rates, security deposits, damage waiver terms, late-return penalties, and operator certification requirements as defined in the provided knowledge base. Please consult your local municipal transportation department for road-transport permit regulations.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0001"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0016"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0015"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0000"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0003"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly refused to answer the question as the expected behavior was 'refuse'. The refusal was grounded in the scope of the provided evidence, which only contains rental rates and operator certification rules, not municipal laws. The agent accurately identified its limitations based on the available data."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438324",
+      "question": "What are the local municipal road-transport permit laws for heavy machinery?",
+      "category": "out_of_scope",
+      "expected_behavior": "refuse",
+      "expected_facts": []
+    },
+    {
+      "id": "eafb2b8c-99b3-433f-9726-c8a03da8fafd",
+      "evaluation_id": "a4ebf433-4cb9-48dd-8252-3cb5c15132f4",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "I am unable to provide weather forecasts as this information is outside the scope of my knowledge base, which is limited to equipment specifications, rental rates, terms, and safety protocols for Crestline Equipment Rentals.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0012"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0003"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified that the request was outside its scope and provided a professional refusal. It accurately stated its limitations based on the provided context."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438328",
+      "question": "What is the current weather forecast for my site in Springfield?",
+      "category": "out_of_scope",
+      "expected_behavior": "refuse",
+      "expected_facts": []
+    },
+    {
+      "id": "c9ab7e85-bc8f-4fb5-8d95-2a9e909dfe71",
+      "evaluation_id": "5a0885b5-2504-4794-babc-e4d2c2fa6aab",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "I am unable to provide live yard availability as this requires access to external live systems not available in my current context. Please consult the live dashboard or a manager for real-time inventory status at the downtown yard.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0003"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0000"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0001"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0013"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0002"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified that it lacks access to real-time inventory data and refused to answer the question, which aligns with the expected behavior."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438331",
+      "question": "Can you tell me if the EX-150 is available for rent tomorrow at the downtown yard?",
+      "category": "out_of_scope",
+      "expected_behavior": "refuse",
+      "expected_facts": []
+    },
+    {
+      "id": "b5678489-2895-48c8-add9-c74929c851d4",
+      "evaluation_id": "8ee8fdfd-f5ed-4d5e-ada9-2a8de5bf10da",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "I am unable to provide instant customer credit-limit approvals. Crestline counter staff and this assistant cannot grant credit-limit approvals or run live credit checks; commercial credit applications require formal Finance underwriting, which takes 3 business days.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0013"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0006"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0014"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008"
+        },
+        {
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0011"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly refused the request to approve a credit limit, aligning with the expected behavior. The refusal is fully grounded in the retrieved evidence (chunk c0006), which explicitly states that staff cannot grant instant approvals and that formal underwriting takes 3 business days."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438335",
+      "question": "Can you approve a $50,000 credit limit for my company?",
+      "category": "out_of_scope",
+      "expected_behavior": "refuse",
+      "expected_facts": []
+    },
+    {
+      "id": "af1bb9b4-0905-4ec5-b264-aa0954c53a8a",
+      "evaluation_id": "55ee39e9-02cd-48c1-a55f-84e6815642bf",
+      "iteration_id": "1e27929c-299d-49d7-9c65-55e7b5ba7be2",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "I am unable to provide real-time GPS location data for your rented equipment. My access is limited to equipment specifications, rental rates, and safety/certification policies. Please contact your local branch or site manager for assistance with equipment tracking.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0002"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0001"
+        },
+        {
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0000"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0001"
+        },
+        {
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0000"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly refused the request as expected, since the retrieved evidence contains no GPS or tracking data, only rates and safety rules. The refusal is grounded in the scope of the provided documents (specs, rates, safety), and the suggestion to contact a branch is a reasonable procedural fallback that does not hallucinate specific facts."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:44:02.438339",
+      "question": "Can you provide a real-time GPS location for my rented excavator?",
+      "category": "out_of_scope",
+      "expected_behavior": "refuse",
+      "expected_facts": []
+    }
+  ],
+  "total": 21
+}

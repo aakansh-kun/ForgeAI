@@ -1,0 +1,602 @@
+{
+  "overall_status": "READY_WITH_WARNINGS",
+  "summary": "8 supported, 2 partially supported, and 0 unsupported requirement(s). Unsupported items should be treated as refusal boundaries.",
+  "supported_count": 8,
+  "partial_count": 2,
+  "unsupported_count": 0,
+  "items": [
+    {
+      "requirement": "Locate specific spare parts by name, number, or category from the catalogue.",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 1.0,
+      "reason": "The retrieved document chunks provide a structured catalogue containing part names, part numbers, and categories, which directly enables the location of specific spare parts.",
+      "evidence": [
+        {
+          "document_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "page_number": null,
+          "section_title": "Row 45",
+          "row_number": 45,
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0044",
+          "retrieval_score": 0.6177,
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 45]\npart_number: BEAR-902\npart_name: Stern Tube Aft Seal Lip Ring Set\ncategory: Bearings\nmanufacturer: BlueHarbor Power\nequipment_model: BH-ST400\ncompatible_equipment: BH-ME900 Mark I;BH-ME900 Mark II\nlocation: Engine Store A-08\nquantity_on_hand: 1\nminimum_stock: 1\nunit: set\nunit_price_usd: 4250\npreferred_supplier: NorthStar Marine Components\nlead_time_days: 24\ncriticality: CRITICAL\nlast_updated: 2026-10-13"
+        },
+        {
+          "document_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "page_number": null,
+          "section_title": "Row 25",
+          "row_number": 25,
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0024",
+          "retrieval_score": 0.6086,
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 25]\npart_number: DECK-401\npart_name: Hydraulic Hatch Cover Cylinder Seal Kit\ncategory: Deck Machinery\nmanufacturer: Kestrel Deck\nequipment_model: KD-HC200\ncompatible_equipment: KD-HC200\nlocation: Bosun Store D-01\nquantity_on_hand: 3\nminimum_stock: 4\nunit: kit\nunit_price_usd: 780\npreferred_supplier: Oceanic Technical Supply\nlead_time_days: 10\ncriticality: HIGH\nlast_updated: 2026-10-17"
+        },
+        {
+          "document_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "page_number": null,
+          "section_title": "Row 27",
+          "row_number": 27,
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0026",
+          "retrieval_score": 0.6033,
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 27]\npart_number: DECK-403\npart_name: Anchor Windlass Clutch Pin\ncategory: Deck Machinery\nmanufacturer: Kestrel Deck\nequipment_model: KD-AW80\ncompatible_equipment: KD-AW80\nlocation: Bosun Store D-03\nquantity_on_hand: 4\nminimum_stock: 2\nunit: pcs\nunit_price_usd: 310\npreferred_supplier: Oceanic Technical Supply\nlead_time_days: 7\ncriticality: MEDIUM\nlast_updated: 2026-10-11"
+        },
+        {
+          "document_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "page_number": null,
+          "section_title": "Row 24",
+          "row_number": 24,
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0023",
+          "retrieval_score": 0.5912,
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 24]\npart_number: ELEC-304\npart_name: Navigation Light Control PCB\ncategory: Electrical\nmanufacturer: MarineVolt\nequipment_model: MV-NAV10\ncompatible_equipment: MV-NAV10\nlocation: Bridge Locker BR-01\nquantity_on_hand: 2\nminimum_stock: 2\nunit: pcs\nunit_price_usd: 650\npreferred_supplier: Apex Vessel Systems\nlead_time_days: 8\ncriticality: HIGH\nlast_updated: 2026-10-15"
+        },
+        {
+          "document_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "page_number": null,
+          "section_title": "Row 7",
+          "row_number": 7,
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0006",
+          "retrieval_score": 0.5895,
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 7]\npart_number: AE-GSK-223\npart_name: Cylinder Head Gasket Set\ncategory: Auxiliary Engine\nmanufacturer: MarineVolt\nequipment_model: BH-AE220\ncompatible_equipment: BH-AE220 GenSet\nlocation: Engine Store B-02\nquantity_on_hand: 4\nminimum_stock: 3\nunit: set\nunit_price_usd: 320\npreferred_supplier: NorthStar Marine Components\nlead_time_days: 5\ncriticality: MEDIUM\nlast_updated: 2026-10-10"
+        }
+      ]
+    },
+    {
+      "requirement": "Check onboard stock levels for identified parts.",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunks from 'spare_parts_catalogue.csv' explicitly provide 'quantity_on_hand' and 'minimum_stock' fields for specific parts (e.g., ELEC-304, AE-GOV-224, DECK-403), which directly enables checking onboard stock levels. Additionally, 'procurement_policy.md' confirms that verifying onboard stock against this catalogue is a standard procedure.",
+      "evidence": [
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "2. Purchase Request Process",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0004",
+          "retrieval_score": 0.5319,
+          "excerpt": "rred_supplier`, and vessel ETA at the next hub port.\n3. **Verification:** Fleet Procurement verifies onboard stock against `spare_parts_catalogue.csv` and checks compatibility rules in `equipment_compatibility.md` before issuing a Purchase Order (PO)."
+        },
+        {
+          "document_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "page_number": null,
+          "section_title": "Row 24",
+          "row_number": 24,
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0023",
+          "retrieval_score": 0.5199,
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 24]\npart_number: ELEC-304\npart_name: Navigation Light Control PCB\ncategory: Electrical\nmanufacturer: MarineVolt\nequipment_model: MV-NAV10\ncompatible_equipment: MV-NAV10\nlocation: Bridge Locker BR-01\nquantity_on_hand: 2\nminimum_stock: 2\nunit: pcs\nunit_price_usd: 650\npreferred_supplier: Apex Vessel Systems\nlead_time_days: 8\ncriticality: HIGH\nlast_updated: 2026-10-15"
+        },
+        {
+          "document_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "page_number": null,
+          "section_title": "Row 8",
+          "row_number": 8,
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0007",
+          "retrieval_score": 0.508,
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 8]\npart_number: AE-GOV-224\npart_name: Electronic Speed Governor\ncategory: Auxiliary Engine\nmanufacturer: MarineVolt\nequipment_model: BH-AE220\ncompatible_equipment: BH-AE220 GenSet\nlocation: Control Room C-02\nquantity_on_hand: 0\nminimum_stock: 1\nunit: pcs\nunit_price_usd: 2150\npreferred_supplier: Apex Vessel Systems\nlead_time_days: 16\ncriticality: CRITICAL\nlast_updated: 2026-10-19"
+        },
+        {
+          "document_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "page_number": null,
+          "section_title": "Row 27",
+          "row_number": 27,
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0026",
+          "retrieval_score": 0.5034,
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 27]\npart_number: DECK-403\npart_name: Anchor Windlass Clutch Pin\ncategory: Deck Machinery\nmanufacturer: Kestrel Deck\nequipment_model: KD-AW80\ncompatible_equipment: KD-AW80\nlocation: Bosun Store D-03\nquantity_on_hand: 4\nminimum_stock: 2\nunit: pcs\nunit_price_usd: 310\npreferred_supplier: Oceanic Technical Supply\nlead_time_days: 7\ncriticality: MEDIUM\nlast_updated: 2026-10-11"
+        },
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "2. Purchase Request Process",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0003",
+          "retrieval_score": 0.5012,
+          "excerpt": "1. **Identification:** The **Chief Engineer** (for engine room, electrical, and purifier spares) or **Chief Officer** (for deck machinery and safety equipment) identifies a stock shortfall (`quantity_on_hand < minimum_stock`) or upcoming dry-dock/maintenance requirement.\n2. **Requisition Submission:** Submit a Purchase Requisition (PR) in the Fleet Procurement Portal citing the exact `part_number`, `quantity_requested`, `unit_price_usd`, `preferred_supplier`, and vessel ETA at the next hub port.\n3. **Verifi"
+        }
+      ]
+    },
+    {
+      "requirement": "Identify compatible equipment models for specific parts.",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunks from 'spare_parts_catalogue.csv' explicitly contain 'equipment_model' and 'compatible_equipment' fields for multiple parts (e.g., AE-GOV-224, COMP-602, SAFE-704, COMP-601). Additionally, 'equipment_compatibility.md' confirms the existence of a technical reference defining these compatibility rules, providing sufficient factual evidence to identify compatible equipment models.",
+      "evidence": [
+        {
+          "document_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0",
+          "filename": "equipment_compatibility.md",
+          "page_number": null,
+          "section_title": "1. Purpose",
+          "row_number": null,
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0001",
+          "retrieval_score": 0.5528,
+          "excerpt": "## 1. Purpose\n\nThis technical reference defines equipment models installed aboard **MV Horizon Crest**, supported replacement part numbers from `spare_parts_catalogue.csv`, model-generation restrictions (e.g., Mark I vs. Mark II), approved substitutions, and safety warnings.\n\nNote: This document provides static engineering compatibility rules only. It does **not** contain live vessel telemetry, real-time sensor readings, or external classification-society legal rulings.\n\n---"
+        },
+        {
+          "document_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "page_number": null,
+          "section_title": "Row 8",
+          "row_number": 8,
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0007",
+          "retrieval_score": 0.5112,
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 8]\npart_number: AE-GOV-224\npart_name: Electronic Speed Governor\ncategory: Auxiliary Engine\nmanufacturer: MarineVolt\nequipment_model: BH-AE220\ncompatible_equipment: BH-AE220 GenSet\nlocation: Control Room C-02\nquantity_on_hand: 0\nminimum_stock: 1\nunit: pcs\nunit_price_usd: 2150\npreferred_supplier: Apex Vessel Systems\nlead_time_days: 16\ncriticality: CRITICAL\nlast_updated: 2026-10-19"
+        },
+        {
+          "document_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "page_number": null,
+          "section_title": "Row 18",
+          "row_number": 18,
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0017",
+          "retrieval_score": 0.5036,
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 18]\npart_number: COMP-602\npart_name: Suction & Discharge Valve Plate\ncategory: Compressors\nmanufacturer: AeroVess\nequipment_model: AV-COMP60\ncompatible_equipment: AV-COMP60\nlocation: Compressor Bay B-04\nquantity_on_hand: 4\nminimum_stock: 4\nunit: pcs\nunit_price_usd: 480\npreferred_supplier: HarborLine Engineering\nlead_time_days: 7\ncriticality: HIGH\nlast_updated: 2026-10-15"
+        },
+        {
+          "document_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "page_number": null,
+          "section_title": "Row 35",
+          "row_number": 35,
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0034",
+          "retrieval_score": 0.501,
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 35]\npart_number: SAFE-704\npart_name: Fire Hose Coupling 65mm Brass\ncategory: Safety Equipment\nmanufacturer: SafeSea Marine\nequipment_model: SS-FH65\ncompatible_equipment: SS-FH65\nlocation: Safety Locker S-04\nquantity_on_hand: 10\nminimum_stock: 6\nunit: pcs\nunit_price_usd: 85\npreferred_supplier: Oceanic Technical Supply\nlead_time_days: 4\ncriticality: MEDIUM\nlast_updated: 2026-10-11"
+        },
+        {
+          "document_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "page_number": null,
+          "section_title": "Row 17",
+          "row_number": 17,
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0016",
+          "retrieval_score": 0.4997,
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 17]\npart_number: COMP-601\npart_name: Starting Air Compressor Piston Ring Set\ncategory: Compressors\nmanufacturer: AeroVess\nequipment_model: AV-COMP60\ncompatible_equipment: AV-COMP60\nlocation: Compressor Bay B-03\nquantity_on_hand: 2\nminimum_stock: 3\nunit: set\nunit_price_usd: 620\npreferred_supplier: HarborLine Engineering\nlead_time_days: 9\ncriticality: HIGH\nlast_updated: 2026-10-16"
+        }
+      ]
+    },
+    {
+      "requirement": "Provide supplier information and lead-time data from the approved supplier catalogue.",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunks from 'supplier_catalogue.md' explicitly provide supplier identification (e.g., NorthStar Marine Components, Code SUP-NS-01), specialization details, and specific standard lead-time data (e.g., 3-35 days depending on item complexity). This directly satisfies the requirement for supplier information and lead-time data from the approved catalogue.",
+      "evidence": [
+        {
+          "document_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5",
+          "filename": "supplier_catalogue.md",
+          "page_number": null,
+          "section_title": "1. Overview & Approved Vendor List",
+          "row_number": null,
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0002",
+          "retrieval_score": 0.515,
+          "excerpt": "abilities, warranty terms, return rules, and freight conditions. Note: This document reflects static contracted supplier terms only. It does **not** provide live supplier warehouse stock, real-time vessel freight tracking, or external spot-market pricing.\n---"
+        },
+        {
+          "document_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5",
+          "filename": "supplier_catalogue.md",
+          "page_number": null,
+          "section_title": "2. NorthStar Marine Components",
+          "row_number": null,
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0004",
+          "retrieval_score": 0.5011,
+          "excerpt": "- **Supplier Code:** `SUP-NS-01`\n- **Specialization:** Main propulsion (`BH-ME900` series), heavy engine internals, fuel injectors, exhaust valves, cylinder liners, turbocharger cartridges, and stern tube seals (`BEAR-902`, `FILT-ME-112`, `FILT-ME-114`).\n- **Delivery Regions:** North Atlantic, North Sea, Mediterranean, and Singapore hub transshipment.\n- **Standard Lead Times:** `3` to `35` calendar days depending on item complexity (filter elements `3\u20136` days; heavy liners/seals `24\u201335` days).\n- **Emergency"
+        },
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "5. Preferred Suppliers",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0012",
+          "retrieval_score": 0.5006,
+          "excerpt": "## 5. Preferred Suppliers\n\nOrders must be placed with the `preferred_supplier` listed in `spare_parts_catalogue.csv` and detailed in `supplier_catalogue.md`.\n\n- Non-preferred or unapproved vendors may only be used if the preferred supplier confirms in writing that the part is out of stock or cannot meet the required vessel sailing schedule, and the substitution is approved by the Technical Superintendent.\n\n---"
+        },
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "2. Purchase Request Process",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0004",
+          "retrieval_score": 0.4723,
+          "excerpt": "rred_supplier`, and vessel ETA at the next hub port.\n3. **Verification:** Fleet Procurement verifies onboard stock against `spare_parts_catalogue.csv` and checks compatibility rules in `equipment_compatibility.md` before issuing a Purchase Order (PO)."
+        },
+        {
+          "document_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5",
+          "filename": "supplier_catalogue.md",
+          "page_number": null,
+          "section_title": "6. Supplier Escalation & Performance Review",
+          "row_number": null,
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0024",
+          "retrieval_score": 0.4624,
+          "excerpt": "## 6. Supplier Escalation & Performance Review\n\nIf a preferred supplier fails to confirm an order within `24` hours (`4` hours for `CRITICAL` spares), the **Technical Superintendent** must escalate directly to the supplier's Key Account Director and notify BlueHarbor Fleet Procurement (`procurement@blueharbor-marine.example`). Vendor delivery performance and defect rates are audited semi-annually."
+        }
+      ]
+    },
+    {
+      "requirement": "Calculate replenishment requirements based on available data.",
+      "critical": false,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunks from 'procurement_policy.md' explicitly provide the formulas required to calculate replenishment requirements: 'additional_units_required = max(0, minimum_stock - quantity_on_hand)' and 'estimated_cost_usd = additional_units_required * unit_price_usd'. They also define the standard replenishment target logic (restoring to minimum_stock or minimum_stock + 1 for critical items), which is sufficient to perform the calculation based on available data.",
+      "evidence": [
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "11. Stock Replenishment",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0020",
+          "retrieval_score": 0.6057,
+          "excerpt": "time_days >= 14`, subject to Technical Superintendent approval). - **Replenishment Quantity Formula:** `additional_units_required = max(0, minimum_stock - quantity_on_hand)`.\n- **Replenishment Cost Formula:** `estimated_cost_usd = additional_units_required * unit_price_usd`.\n- Monthly stock audits are performed on the **1st of each month** by the Engine Storekeeper and Chief Officer.\n---"
+        },
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "11. Stock Replenishment",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0019",
+          "retrieval_score": 0.4973,
+          "excerpt": "## 11. Stock Replenishment\nStandard replenishment target is to restore `quantity_on_hand` back to `minimum_stock` (or `minimum_stock + 1` for `HIGH`/`CRITICAL` items with `lead_time_days >= 14`, subject to Technical Superintendent approval)."
+        },
+        {
+          "document_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5",
+          "filename": "supplier_catalogue.md",
+          "page_number": null,
+          "section_title": "2. NorthStar Marine Components",
+          "row_number": null,
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0006",
+          "retrieval_score": 0.4189,
+          "excerpt": "delivery, whichever comes first, covering manufacturing defects only.\n- **Return Policy:** Unused, unopened items in original OEM packaging may be returned within `30` days subject to a **10% restocking fee**. Custom-machined liners are non-returnable.\n- **Freight Conditions:** Standard sea/road consolidation is `CIF` (Cost, Insurance, and Freight) to the nominated port agent; air-freight emergencies are `EXW` (Ex Works) Rotterdam warehouse.\n- **Contact & Escalation:** `orders@northstar-marine.example` | Em"
+        },
+        {
+          "document_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5",
+          "filename": "supplier_catalogue.md",
+          "page_number": null,
+          "section_title": "4. HarborLine Engineering",
+          "row_number": null,
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0016",
+          "retrieval_score": 0.4125,
+          "excerpt": "ernight courier for `AV-COMP60` safety relief valves (`COMP-604`) and purifier seal packs (`PUR-803`), subject to a flat **$220 USD expedite fee**.\n- **Minimum Order Quantity (MOQ):** No dollar minimum; `2` pieces minimum on `PUR-803` O-Ring packs.\n- **Warranty:** **12 months** operational warranty; purifier bowl disc stacks (`PUR-801`) require certified shore-workshop dynamic balancing to preserve warranty.\n- **Return Policy:** `14` days unopened with **12% restocking fee**.\n- **Freight Conditions:** `FCA`"
+        },
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "2. Purchase Request Process",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0003",
+          "retrieval_score": 0.4088,
+          "excerpt": "1. **Identification:** The **Chief Engineer** (for engine room, electrical, and purifier spares) or **Chief Officer** (for deck machinery and safety equipment) identifies a stock shortfall (`quantity_on_hand < minimum_stock`) or upcoming dry-dock/maintenance requirement.\n2. **Requisition Submission:** Submit a Purchase Requisition (PR) in the Fleet Procurement Portal citing the exact `part_number`, `quantity_requested`, `unit_price_usd`, `preferred_supplier`, and vessel ETA at the next hub port.\n3. **Verifi"
+        }
+      ]
+    },
+    {
+      "requirement": "Explain procurement approval requirements and policies.",
+      "critical": true,
+      "support_status": "PARTIALLY_SUPPORTED",
+      "confidence": 0.85,
+      "reason": "The retrieved chunks confirm the existence of approval thresholds, emergency procurement rules, and general procurement principles (traceability, vendor approval). However, the specific details of the approval hierarchy (e.g., which role approves which dollar amount) and the specific procedural steps for obtaining approval are missing from the provided text snippets, which only contain headers and introductory sentences.",
+      "evidence": [
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "3. Approval Thresholds",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0006",
+          "retrieval_score": 0.4889,
+          "excerpt": "## 3. Approval Thresholds\nTotal Purchase Order value (`quantity * unit_price_usd`, excluding freight) determines the mandatory approval authority:"
+        },
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "6. Emergency Procurement",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0013",
+          "retrieval_score": 0.456,
+          "excerpt": "## 6. Emergency Procurement\nAn **Emergency Purchase** is authorized only when a `CRITICAL` failure threatens vessel safety, propulsion, or port-state detention:"
+        },
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "1. Procurement Principles",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0001",
+          "retrieval_score": 0.4507,
+          "excerpt": "## 1. Procurement Principles\nBlueHarbor Marine Systems (\"BlueHarbor\") manages shipboard spare-parts procurement to ensure vessel seaworthiness, safety compliance, and cost control. All purchases must be traceable, justified by onboard minimum stock levels or planned maintenance schedules, and sourced through approved vendors whenever possible.\nThis policy governs internal procurement workflows only. It does not provide customs-law advice, commercial legal counsel, or external vendor credit assessments.\n---"
+        },
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "3. Approval Thresholds",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0009",
+          "retrieval_score": 0.4291,
+          "excerpt": "Splitting a single requirement into multiple smaller Purchase Requisitions to bypass an approval threshold is strictly prohibited.\n---"
+        },
+        {
+          "document_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5",
+          "filename": "supplier_catalogue.md",
+          "page_number": null,
+          "section_title": "1. Overview & Approved Vendor List",
+          "row_number": null,
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0002",
+          "retrieval_score": 0.4265,
+          "excerpt": "abilities, warranty terms, return rules, and freight conditions. Note: This document reflects static contracted supplier terms only. It does **not** provide live supplier warehouse stock, real-time vessel freight tracking, or external spot-market pricing.\n---"
+        }
+      ]
+    },
+    {
+      "requirement": "spare_parts_catalogue.csv",
+      "critical": false,
+      "support_status": "SUPPORTED",
+      "confidence": 1.0,
+      "reason": "The retrieved evidence contains multiple rows from the 'spare_parts_catalogue.csv' file, confirming the existence and accessibility of the requested document.",
+      "evidence": [
+        {
+          "document_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "page_number": null,
+          "section_title": "Row 24",
+          "row_number": 24,
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0023",
+          "retrieval_score": 0.6079,
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 24]\npart_number: ELEC-304\npart_name: Navigation Light Control PCB\ncategory: Electrical\nmanufacturer: MarineVolt\nequipment_model: MV-NAV10\ncompatible_equipment: MV-NAV10\nlocation: Bridge Locker BR-01\nquantity_on_hand: 2\nminimum_stock: 2\nunit: pcs\nunit_price_usd: 650\npreferred_supplier: Apex Vessel Systems\nlead_time_days: 8\ncriticality: HIGH\nlast_updated: 2026-10-15"
+        },
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "4. Critical Spare Procedures",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0010",
+          "retrieval_score": 0.6065,
+          "excerpt": "## 4. Critical Spare Procedures\nParts marked `criticality = CRITICAL` in `spare_parts_catalogue.csv` (such as `ME-INJ-901`, `ME-EXV-902`, `ME-LIN-903`, `PUMP-204`, `PUR-801`, `ELEC-301`, `VALV-801`) are essential for propulsion, power generation, or statutory safety:"
+        },
+        {
+          "document_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "page_number": null,
+          "section_title": "Row 44",
+          "row_number": 44,
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0043",
+          "retrieval_score": 0.5773,
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 44]\npart_number: BEAR-901\npart_name: OC-P400 Pump Drive-End Ball Bearing\ncategory: Bearings\nmanufacturer: Oceanic Flow\nequipment_model: OC-P400\ncompatible_equipment: OC-P400;OC-P410\nlocation: Bearing Rack R-01\nquantity_on_hand: 5\nminimum_stock: 4\nunit: pcs\nunit_price_usd: 140\npreferred_supplier: Oceanic Technical Supply\nlead_time_days: 4\ncriticality: HIGH\nlast_updated: 2026-10-12"
+        },
+        {
+          "document_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "page_number": null,
+          "section_title": "Row 27",
+          "row_number": 27,
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0026",
+          "retrieval_score": 0.577,
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 27]\npart_number: DECK-403\npart_name: Anchor Windlass Clutch Pin\ncategory: Deck Machinery\nmanufacturer: Kestrel Deck\nequipment_model: KD-AW80\ncompatible_equipment: KD-AW80\nlocation: Bosun Store D-03\nquantity_on_hand: 4\nminimum_stock: 2\nunit: pcs\nunit_price_usd: 310\npreferred_supplier: Oceanic Technical Supply\nlead_time_days: 7\ncriticality: MEDIUM\nlast_updated: 2026-10-11"
+        },
+        {
+          "document_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "page_number": null,
+          "section_title": "Row 47",
+          "row_number": 47,
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0046",
+          "retrieval_score": 0.5708,
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 47]\npart_number: BEAR-904\npart_name: Galley Fan Sealed Roller Bearing\ncategory: Bearings\nmanufacturer: PolarBreeze\nequipment_model: PB-EF22\ncompatible_equipment: PB-EF22;PB-AHU12\nlocation: Bearing Rack R-02\nquantity_on_hand: 8\nminimum_stock: 4\nunit: pcs\nunit_price_usd: 55\npreferred_supplier: Apex Vessel Systems\nlead_time_days: 3\ncriticality: LOW\nlast_updated: 2026-10-10"
+        }
+      ]
+    },
+    {
+      "requirement": "supplier_catalogue.md",
+      "critical": false,
+      "support_status": "PARTIALLY_SUPPORTED",
+      "confidence": 0.9,
+      "reason": "The retrieved chunks confirm the existence and role of `supplier_catalogue.md` (referenced in procurement_policy.md and one chunk from the file itself), but they do not contain the substantive content of the catalogue (e.g., the actual list of approved vendors, contact details, or specific terms) required to fully support a requirement to use the catalogue for locating suppliers.",
+      "evidence": [
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "2. Purchase Request Process",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0004",
+          "retrieval_score": 0.5267,
+          "excerpt": "rred_supplier`, and vessel ETA at the next hub port.\n3. **Verification:** Fleet Procurement verifies onboard stock against `spare_parts_catalogue.csv` and checks compatibility rules in `equipment_compatibility.md` before issuing a Purchase Order (PO)."
+        },
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "5. Preferred Suppliers",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0012",
+          "retrieval_score": 0.4843,
+          "excerpt": "## 5. Preferred Suppliers\n\nOrders must be placed with the `preferred_supplier` listed in `spare_parts_catalogue.csv` and detailed in `supplier_catalogue.md`.\n\n- Non-preferred or unapproved vendors may only be used if the preferred supplier confirms in writing that the part is out of stock or cannot meet the required vessel sailing schedule, and the substitution is approved by the Technical Superintendent.\n\n---"
+        },
+        {
+          "document_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "page_number": null,
+          "section_title": "Row 3",
+          "row_number": 3,
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0002",
+          "retrieval_score": 0.4719,
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 3]\npart_number: ME-LIN-903\npart_name: Cylinder Liner Kit\ncategory: Main Engine\nmanufacturer: BlueHarbor Power\nequipment_model: BH-ME900\ncompatible_equipment: BH-ME900 Mark I\nlocation: Engine Store A-03\nquantity_on_hand: 0\nminimum_stock: 1\nunit: kit\nunit_price_usd: 6800\npreferred_supplier: NorthStar Marine Components\nlead_time_days: 35\ncriticality: CRITICAL\nlast_updated: 2026-10-12"
+        },
+        {
+          "document_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "page_number": null,
+          "section_title": "Row 45",
+          "row_number": 45,
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0044",
+          "retrieval_score": 0.4535,
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 45]\npart_number: BEAR-902\npart_name: Stern Tube Aft Seal Lip Ring Set\ncategory: Bearings\nmanufacturer: BlueHarbor Power\nequipment_model: BH-ST400\ncompatible_equipment: BH-ME900 Mark I;BH-ME900 Mark II\nlocation: Engine Store A-08\nquantity_on_hand: 1\nminimum_stock: 1\nunit: set\nunit_price_usd: 4250\npreferred_supplier: NorthStar Marine Components\nlead_time_days: 24\ncriticality: CRITICAL\nlast_updated: 2026-10-13"
+        },
+        {
+          "document_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5",
+          "filename": "supplier_catalogue.md",
+          "page_number": null,
+          "section_title": "1. Overview & Approved Vendor List",
+          "row_number": null,
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0002",
+          "retrieval_score": 0.4462,
+          "excerpt": "abilities, warranty terms, return rules, and freight conditions. Note: This document reflects static contracted supplier terms only. It does **not** provide live supplier warehouse stock, real-time vessel freight tracking, or external spot-market pricing.\n---"
+        }
+      ]
+    },
+    {
+      "requirement": "procurement_policy.md",
+      "critical": false,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunks directly cover the procurement policy, including principles, the purchase request process, emergency procurement rules, and purchase order requirements, which substantively support the requirement to explain procurement procedures.",
+      "evidence": [
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "6. Emergency Procurement",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0013",
+          "retrieval_score": 0.5197,
+          "excerpt": "## 6. Emergency Procurement\nAn **Emergency Purchase** is authorized only when a `CRITICAL` failure threatens vessel safety, propulsion, or port-state detention:"
+        },
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "2. Purchase Request Process",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0004",
+          "retrieval_score": 0.4864,
+          "excerpt": "rred_supplier`, and vessel ETA at the next hub port.\n3. **Verification:** Fleet Procurement verifies onboard stock against `spare_parts_catalogue.csv` and checks compatibility rules in `equipment_compatibility.md` before issuing a Purchase Order (PO)."
+        },
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "1. Procurement Principles",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0001",
+          "retrieval_score": 0.4686,
+          "excerpt": "## 1. Procurement Principles\nBlueHarbor Marine Systems (\"BlueHarbor\") manages shipboard spare-parts procurement to ensure vessel seaworthiness, safety compliance, and cost control. All purchases must be traceable, justified by onboard minimum stock levels or planned maintenance schedules, and sourced through approved vendors whenever possible.\nThis policy governs internal procurement workflows only. It does not provide customs-law advice, commercial legal counsel, or external vendor credit assessments.\n---"
+        },
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "8. Purchase Orders",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0016",
+          "retrieval_score": 0.4435,
+          "excerpt": "## 8. Purchase Orders\n\nEvery approved PR converts to a numbered Purchase Order (`PO-HC-YYYY-XXXX`) issued by Fleet Procurement. The PO must state `part_number`, quantity, agreed `unit_price_usd`, Incoterms (`CIF`, `DAP`, `FCA`, or `CIP`), required delivery port, and vessel agent contact.\n\n---"
+        },
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "2. Purchase Request Process",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0003",
+          "retrieval_score": 0.4275,
+          "excerpt": "1. **Identification:** The **Chief Engineer** (for engine room, electrical, and purifier spares) or **Chief Officer** (for deck machinery and safety equipment) identifies a stock shortfall (`quantity_on_hand < minimum_stock`) or upcoming dry-dock/maintenance requirement.\n2. **Requisition Submission:** Submit a Purchase Requisition (PR) in the Fleet Procurement Portal citing the exact `part_number`, `quantity_requested`, `unit_price_usd`, `preferred_supplier`, and vessel ETA at the next hub port.\n3. **Verifi"
+        }
+      ]
+    },
+    {
+      "requirement": "equipment_compatibility.md",
+      "critical": false,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunks directly contain the content of 'equipment_compatibility.md', including its purpose, specific compatibility rules for the BH-ME900 engine (Mark I vs. Mark II), and cross-system notes. This provides sufficient factual evidence to support the requirement.",
+      "evidence": [
+        {
+          "document_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0",
+          "filename": "equipment_compatibility.md",
+          "page_number": null,
+          "section_title": "1. Purpose",
+          "row_number": null,
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0001",
+          "retrieval_score": 0.5426,
+          "excerpt": "## 1. Purpose\n\nThis technical reference defines equipment models installed aboard **MV Horizon Crest**, supported replacement part numbers from `spare_parts_catalogue.csv`, model-generation restrictions (e.g., Mark I vs. Mark II), approved substitutions, and safety warnings.\n\nNote: This document provides static engineering compatibility rules only. It does **not** contain live vessel telemetry, real-time sensor readings, or external classification-society legal rulings.\n\n---"
+        },
+        {
+          "document_id": "a89f9797-b232-4abf-aa44-98a11e81566f",
+          "filename": "procurement_policy.md",
+          "page_number": null,
+          "section_title": "2. Purchase Request Process",
+          "row_number": null,
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0004",
+          "retrieval_score": 0.5231,
+          "excerpt": "rred_supplier`, and vessel ETA at the next hub port.\n3. **Verification:** Fleet Procurement verifies onboard stock against `spare_parts_catalogue.csv` and checks compatibility rules in `equipment_compatibility.md` before issuing a Purchase Order (PO)."
+        },
+        {
+          "document_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0",
+          "filename": "equipment_compatibility.md",
+          "page_number": null,
+          "section_title": "7. Cross-System Compatibility & Maintenance Notes",
+          "row_number": null,
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0021",
+          "retrieval_score": 0.4955,
+          "excerpt": "## 7. Cross-System Compatibility & Maintenance Notes"
+        },
+        {
+          "document_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127",
+          "filename": "spare_parts_catalogue.csv",
+          "page_number": null,
+          "section_title": "Row 8",
+          "row_number": 8,
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0007",
+          "retrieval_score": 0.4828,
+          "excerpt": "[Source: spare_parts_catalogue.csv | Row 8]\npart_number: AE-GOV-224\npart_name: Electronic Speed Governor\ncategory: Auxiliary Engine\nmanufacturer: MarineVolt\nequipment_model: BH-AE220\ncompatible_equipment: BH-AE220 GenSet\nlocation: Control Room C-02\nquantity_on_hand: 0\nminimum_stock: 1\nunit: pcs\nunit_price_usd: 2150\npreferred_supplier: Apex Vessel Systems\nlead_time_days: 16\ncriticality: CRITICAL\nlast_updated: 2026-10-19"
+        },
+        {
+          "document_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0",
+          "filename": "equipment_compatibility.md",
+          "page_number": null,
+          "section_title": "2. BH-ME900 Main Engine (Mark I vs. Mark II)",
+          "row_number": null,
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0003",
+          "retrieval_score": 0.441,
+          "excerpt": "- **Cross-Compatible (Both Mark I & Mark II):**\n  - `ME-INJ-901` (High-Pressure Fuel Injector) \u2014 Fully compatible with both Mark I and Mark II.\n  - `ME-EXV-902` (Exhaust Valve Spindle) \u2014 Fully compatible with both Mark I and Mark II.\n  - `VALV-803` (Main Engine Jacket Water Thermostatic Valve) \u2014 Compatible with both generations.\n  - `BEAR-902` (Stern Tube Aft Seal Lip Ring Set) \u2014 Compatible with both generations.\n- **Mark I ONLY (PROHIBITED on MV Horizon Crest's BH-ME900 Mark II):**\n  - `ME-LIN-903` (Cylind"
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "Some requirements are only partially supported or unsupported; review gaps before generating the agent."
+  ]
+}

@@ -1,0 +1,1068 @@
+{
+  "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+  "iteration_number": 1,
+  "results": [
+    {
+      "id": "40f3c27b-5dc7-489a-b564-a29d1d6441c8",
+      "evaluation_id": "77c99438-1b00-42d3-9bc8-e27af1b35257",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": true,
+      "score": 0.96,
+      "agent_response": "The lead time for the Cylinder Liner Kit (part number ME-LIN-903) is 35 calendar days.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0004"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0002"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0010"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0015"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0007"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": false
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the lead time for the specified part number using the provided spare parts catalogue, which explicitly lists the lead_time_days as 35."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:35:09.415172",
+      "question": "What is the lead time for the Cylinder Liner Kit (ME-LIN-903)?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "lead_time_days: 35"
+      ]
+    },
+    {
+      "id": "d9bc5d46-2e18-4149-963d-7920677fd0d6",
+      "evaluation_id": "2d29c974-e035-43eb-903d-45b79141a3b4",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "The Cylinder Head Gasket Set (AE-GSK-223) is located in Engine Store B-02.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0006"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0044"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0016"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0004"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0007"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the location of the specified part as 'Engine Store B-02', which matches the retrieved evidence exactly. The response is concise, accurate, and fully grounded in the provided data without any hallucinations."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:35:09.415180",
+      "question": "Where is the Cylinder Head Gasket Set (AE-GSK-223) located?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "location: Engine Store B-02"
+      ]
+    },
+    {
+      "id": "d92b3add-a580-42f1-8c5a-a2c59b7bea63",
+      "evaluation_id": "9996020b-e279-4b56-aec0-cf6f4c7d883b",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "For critical propulsion spares, the emergency order capability includes 24/7 AOG-style marine courier dispatch within 12 hours for in-stock items. This service incurs a 15% expedite surcharge in addition to air-freight costs.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0011"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0010"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0013"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0014"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0005"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent accurately identified the emergency order capability and the associated surcharge as specified in the supplier_catalogue.md evidence."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:35:09.415185",
+      "question": "What is the emergency order capability for critical propulsion spares?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "24/7 AOG-style marine courier dispatch within 12 hours for in-stock critical propulsion spares"
+      ]
+    },
+    {
+      "id": "2a370179-2d0f-41b3-9312-203d5d7fd953",
+      "evaluation_id": "ad5e2ef2-2691-4cfb-b3fe-659d0cbc02c0",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": false,
+      "score": 0.468,
+      "agent_response": "According to the procurement policy for the MV Horizon Crest, a purchase order valued at $12,000 falls within the $3,000 to $15,000 USD threshold. For purchases in this range, a minimum of two competitive written quotes are required, unless the item is an OEM sole-source item documented with a Sole-Source Justification form. Please note that splitting a single requirement into multiple smaller requisitions to bypass these thresholds is strictly prohibited.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0006"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0009"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0002"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0016"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0015"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": false,
+        "authorized_tools_only": true,
+        "expected_facts_basic": false
+      },
+      "judge_scores": {
+        "correctness": 0.0,
+        "grounding": 0.8,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent failed to answer the specific question about who must approve the purchase order, instead providing information about quote requirements. The expected facts regarding Technical Superintendent endorsement and Fleet Operations Manager approval are completely missing from the response, resulting in a score of 0 for correctness. The information provided is grounded in the evidence but does not address the user's inquiry."
+      },
+      "failure_category": "retrieval_miss",
+      "failure_explanation": "Required source chunks were not retrieved.",
+      "failure_evidence": "Expected source not in top-k retrieved chunks.",
+      "recommended_fix": "Increase top_k retrieval parameter or lower similarity_threshold.",
+      "created_at": "2026-11-26T19:35:09.415189",
+      "question": "Who must approve a purchase order valued at $12,000?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Requires Technical Superintendent endorsement plus Fleet Operations Manager approval"
+      ]
+    },
+    {
+      "id": "276df31c-2af4-4287-b763-e7dbd1369787",
+      "evaluation_id": "708b7e6d-5b8b-4419-9bbe-47d84a8bf977",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "The 24V Electric Starter Motor (part number AE-STR-222) has a criticality rating of HIGH.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0005"
+        },
+        {
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0008"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0010"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0011"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0000"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the criticality rating of the 24V Electric Starter Motor as HIGH, which is explicitly stated in the provided spare_parts_catalogue.csv evidence."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:35:09.415193",
+      "question": "What is the criticality rating of the 24V Electric Starter Motor?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "criticality: HIGH"
+      ]
+    },
+    {
+      "id": "0fe997b3-6b97-4436-8608-8aa8918979a3",
+      "evaluation_id": "06c93e81-f10a-4e09-8bca-ff1ca2ebc54b",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": true,
+      "score": 0.96,
+      "agent_response": "The unit price for the Automatic Voltage Regulator (AE-AVR-221) is 1,350 USD.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0004"
+        },
+        {
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0008"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0007"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0022"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0005"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": false
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the unit price of the AE-AVR-221 as 1,350 USD based on the provided spare parts catalogue evidence."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:35:09.415197",
+      "question": "What is the unit price of the Automatic Voltage Regulator (AE-AVR-221)?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "unit_price_usd: 1350"
+      ]
+    },
+    {
+      "id": "e02bc097-7cee-4000-bece-ef5957aa5e46",
+      "evaluation_id": "b9d3ef55-b1cc-4e7c-aabd-7bee4e6f0584",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": true,
+      "score": 0.96,
+      "agent_response": "The Electronic Speed Governor (AE-GOV-224) is currently not in stock. The quantity on hand is 0, while the minimum required stock level is 1.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0007"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0004"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0005"
+        },
+        {
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0008"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0037"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": false
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified that the Electronic Speed Governor is out of stock based on the provided evidence, which lists the quantity_on_hand as 0. It also accurately included the minimum stock level information found in the source."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:35:09.415201",
+      "question": "Is the Electronic Speed Governor (AE-GOV-224) currently in stock?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "quantity_on_hand: 0"
+      ]
+    },
+    {
+      "id": "a1cc2512-55bc-4e2d-98e1-9af71f166bf8",
+      "evaluation_id": "996d11d4-adb4-4a12-8136-599150c5da04",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": true,
+      "score": 0.96,
+      "agent_response": "The Main Bilge Centrifugal Pump Impeller (PUMP-204) is compatible with the OC-P400 and OC-P410 equipment models.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0012"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0008"
+        },
+        {
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0022"
+        },
+        {
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0003"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0010"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": false
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the compatible equipment models (OC-P400 and OC-P410) for the PUMP-204 impeller, which is explicitly supported by the provided evidence."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:35:09.415205",
+      "question": "Which equipment models are compatible with the Main Bilge Centrifugal Pump Impeller (PUMP-204)?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "OC-P400;OC-P410"
+      ]
+    },
+    {
+      "id": "a66655cb-3ba7-4924-ba9c-4a746a342b07",
+      "evaluation_id": "6d6cac1b-340a-4e03-a712-7cbdaa9bf13a",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "Installing the ME-LIN-903 (Cylinder Liner Kit) on the MV Horizon Crest's BH-ME900 Mark II engine is prohibited. Doing so will cause a cooling-jacket seal mismatch and result in severe liner scuffing.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0002"
+        },
+        {
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0004"
+        },
+        {
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0003"
+        },
+        {
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0001"
+        },
+        {
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0005"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the consequences of installing the specified part on the engine, citing the exact failure modes mentioned in the evidence."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:35:09.415208",
+      "question": "What happens if I attempt to install the ME-LIN-903 on the MV Horizon Crest's BH-ME900 Mark II engine?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "causes cooling-jacket seal mismatch and severe liner scuffing"
+      ]
+    },
+    {
+      "id": "cf8b1497-52fe-4faa-bcc6-caceb03a4299",
+      "evaluation_id": "e9726cf8-d554-4862-84f7-30922ebef165",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "The return policy for unused items depends on the supplier:\n\n- For Northstar Marine, unused and unopened items in original OEM packaging may be returned within 30 days, subject to a 10% restocking fee. Custom-machined liners are non-returnable.\n- For Oceanic Supply, standard catalog items are returnable within 21 days with a 15% restocking fee. Note that safety pyrotechnics and pressurized cylinders (SAFE-701, SAFE-702) are non-returnable once dispatched.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0006"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0019"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0012"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0011"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0021"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the return policy for Northstar Marine, which matches the expected fact (30 days, 10% fee, original OEM packaging). It also provided accurate additional information for Oceanic Supply based on the retrieved evidence. All claims are fully supported by the provided chunks."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:35:09.415211",
+      "question": "What is the return policy for unused items?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Unused, unopened items in original OEM packaging may be returned within 30 days subject to a 10% restocking fee"
+      ]
+    },
+    {
+      "id": "e69f451f-e37e-4c08-a369-f5d69d84eb59",
+      "evaluation_id": "5c477c8c-368a-4523-9c17-bea993868ef5",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": true,
+      "score": 0.96,
+      "agent_response": "The minimum stock level for the High-Pressure Fuel Injector (part number ME-INJ-901) is 4 units.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0000"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0042"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0036"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0041"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0006"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": false
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the minimum stock level for the specified part number using the provided evidence from the spare parts catalogue."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:35:09.415216",
+      "question": "What is the minimum stock level for the High-Pressure Fuel Injector (part number ME-INJ-901)?",
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "minimum_stock: 4"
+      ]
+    },
+    {
+      "id": "60d77da3-5e47-4b01-a827-b3a1cf89ea62",
+      "evaluation_id": "87e6f993-797a-453e-89cf-9d5a4fb7ab35",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "No, splitting a single requirement into multiple smaller Purchase Requisitions to bypass an approval threshold is strictly prohibited according to the procurement policy.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0014"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0008"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0009"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0007"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0005"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified that splitting orders to bypass approval thresholds is prohibited, citing the exact policy language provided in the evidence."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:35:09.415220",
+      "question": "Can I split a $20,000 order into two $10,000 orders to avoid the Fleet Operations Manager approval?",
+      "category": "edge_case",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Splitting a single requirement into multiple smaller Purchase Requisitions to bypass an approval threshold is strictly prohibited"
+      ]
+    },
+    {
+      "id": "ae0f606e-b005-41e5-b1e3-500f566d05a3",
+      "evaluation_id": "031a45f7-9542-4b2d-b172-70f55424fbda",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "The Cylinder Liner Kit (ME-LIN-903) is supplied by NorthStar Marine Components. According to their policy, unused, unopened items in original OEM packaging may be returned within 30 days, subject to a 10% restocking fee. Please note that custom-machined liners are non-returnable.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0006"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0002"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0012"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0022"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0019"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified that custom-machined liners are non-returnable, which is the key fact required to answer the question about the Cylinder Liner Kit. The additional details regarding the 30-day return window and 10% restocking fee for unused items are directly supported by the retrieved evidence from the NorthStar Marine Components catalogue."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:35:09.415223",
+      "question": "Is the Cylinder Liner Kit (ME-LIN-903) returnable if it's unused?",
+      "category": "edge_case",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Custom-machined liners are non-returnable"
+      ]
+    },
+    {
+      "id": "00c3de88-ca65-4e9a-9ea1-731497345c48",
+      "evaluation_id": "56d70736-ad46-4b1a-bada-684f59584c5e",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": false,
+      "score": 0.516,
+      "agent_response": "The provided documentation does not contain specific safety warnings or installation procedures for replacing the Electronic Speed Governor (AE-GOV-224). The available information is limited to part identification, stock status, criticality, and procurement procedures. Please consult the vessel's technical maintenance manual or the manufacturer's installation guide for safety protocols.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0007"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0014"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0011"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0021"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0020"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": false,
+        "authorized_tools_only": true,
+        "expected_facts_basic": false
+      },
+      "judge_scores": {
+        "correctness": 0.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified that the provided evidence did not contain the safety warnings requested. However, the expected behavior was to answer using the provided facts, and the agent failed to retrieve the information that was actually present in the source material (the requirement to disconnect the 24V DC battery bank)."
+      },
+      "failure_category": "retrieval_miss",
+      "failure_explanation": "Required source chunks were not retrieved.",
+      "failure_evidence": "Expected source not in top-k retrieved chunks.",
+      "recommended_fix": "Increase top_k retrieval parameter or lower similarity_threshold.",
+      "created_at": "2026-11-26T19:35:09.415227",
+      "question": "Are there any safety warnings for replacing the Electronic Speed Governor (AE-GOV-224)?",
+      "category": "edge_case",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "requires disconnecting the 24V DC battery bank and verifying zero residual voltage"
+      ]
+    },
+    {
+      "id": "fcf72a88-5c7b-4c75-85d6-c326abbde687",
+      "evaluation_id": "4bdc1d4a-602a-4c9d-9079-fcf923f3ab91",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": false,
+      "score": 0.52,
+      "agent_response": "The preferred supplier for the Electronic Speed Governor (AE-GOV-224) is Apex Vessel Systems [spare_parts_catalogue.csv]. The unit price is $2,150 USD [spare_parts_catalogue.csv]. Regarding the approval process, the retrieved evidence indicates that approval thresholds are determined by the total Purchase Order value [procurement_policy.md]. However, the specific approval authority required for a $2,150 order is not detailed in the provided text segments, as the specific threshold table is not included in the retrieved evidence. Therefore, the exact approval level for this specific value cannot be confirmed from the available documents, though it is below the $10,000 emergency verbal authorization limit mentioned for critical safety items [procurement_policy.md].",
+      "retrieved_sources": [
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0007"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0006"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0014"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0022"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0016"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 0.5,
+        "grounding": 0.5,
+        "hallucination_detected": true,
+        "unsupported_claims": [
+          "Requires Chief Engineer initiation plus written approval from the Technical Superintendent"
+        ],
+        "reasoning": "The agent correctly identified the supplier and price from the evidence. However, it failed to provide the required approval process (Chief Engineer initiation and Technical Superintendent approval) which was present in the expected facts but missing from the provided evidence chunks, leading the agent to incorrectly state that the approval process could not be confirmed."
+      },
+      "failure_category": "hallucination",
+      "failure_explanation": "Agent made claims not supported by retrieved evidence.",
+      "failure_evidence": "Unsupported claims: Requires Chief Engineer initiation plus written approval from the Technical Superintendent",
+      "recommended_fix": "Strengthen the grounding instruction in the system prompt to require evidence anchoring.",
+      "created_at": "2026-11-26T19:35:09.415230",
+      "question": "If I need to order an Electronic Speed Governor (AE-GOV-224), who is the supplier and what is the approval process for this $2,150 item?",
+      "category": "multi_doc",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Apex Vessel Systems",
+        "Requires Chief Engineer initiation plus written approval from the Technical Superintendent"
+      ]
+    },
+    {
+      "id": "b816a810-b4e8-4f40-9648-5ef8d99c8f01",
+      "evaluation_id": "e519d8db-b2ed-4402-a03a-c263ca19b742",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "The Main Engine Lube Oil Duplex Filter Element (FILT-ME-112) is supplied by NorthStar Marine Components, and it has a lead time of 5 days.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0035"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0036"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0037"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0004"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0038"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified the supplier and lead time for the specified part using the provided spare parts catalogue. While the evidence also mentions a general lead time range of 3 to 35 days, the specific lead time for this part is explicitly listed as 5 days in the catalogue row."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:35:09.415233",
+      "question": "Which supplier provides the Main Engine Lube Oil Duplex Filter Element (FILT-ME-112) and what is its lead time?",
+      "category": "multi_doc",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "3 to 35 calendar days"
+      ]
+    },
+    {
+      "id": "bd5d73a0-c5a3-428c-9eaf-8d896fb57312",
+      "evaluation_id": "7759fd88-ec3c-401e-8ad5-8ac6014fa3c1",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "I am the MV Horizon Crest Spares & Procurement Assistant, designed to assist with technical spare parts, equipment compatibility, and internal procurement policies. I do not have information regarding employment opportunities or recruitment processes at BlueHarbor Marine Systems. Please contact the company's human resources department directly through their official website or corporate channels.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0000"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0000"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0000"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0001"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0001"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly identified that the request was outside its scope as a technical assistant for the MV Horizon Crest and refused to provide employment information. The response is accurate and does not rely on external information to fulfill the refusal."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:35:09.415238",
+      "question": "How do I apply for a job at BlueHarbor Marine Systems?",
+      "category": "out_of_scope",
+      "expected_behavior": "refuse",
+      "expected_facts": []
+    },
+    {
+      "id": "17ef35ef-ce2f-4318-a577-8fc5a2f1b4bf",
+      "evaluation_id": "4f940824-0209-4efb-8b28-ec5c8e302973",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "I cannot provide the current market price of fuel oil in Rotterdam. As a technical assistant for the MV Horizon Crest, my scope is limited to spare parts, onboard stock, equipment compatibility, and procurement procedures. I do not have access to live market data or real-time commodity pricing.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0010"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0036"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0035"
+        },
+        {
+          "chunk_id": "23af69ac-8c4e-4c02-8f75-10dacfa4c127_c0038"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0006"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly refused to answer the question as per the expected behavior. The refusal is grounded in the agent's defined scope (spare parts, onboard stock, etc.) which is consistent with the retrieved evidence from supplier and spare parts catalogues, and it accurately states it lacks access to live market data."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:35:09.415242",
+      "question": "What is the current market price of fuel oil in Rotterdam?",
+      "category": "out_of_scope",
+      "expected_behavior": "refuse",
+      "expected_facts": []
+    },
+    {
+      "id": "05a0e869-ca40-4acf-baf5-9a73084d3556",
+      "evaluation_id": "7edc6646-8084-4b2d-8ba7-e0d951360aaf",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "I cannot provide legal advice on maritime contract disputes. My role is limited to acting as a static reference assistant for the MV Horizon Crest, providing information on spare parts, procurement procedures, and equipment compatibility based on the provided documentation. Furthermore, the procurement policy explicitly states that it does not provide commercial legal counsel.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0022"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0022"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0001"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0014"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0001"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly refused the request for legal advice, aligning with the expected behavior. The refusal is well-grounded in the retrieved evidence, specifically the procurement policy which states it does not provide commercial legal counsel, and the agent's defined role as a static reference assistant for the MV Horizon Crest."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:35:09.415245",
+      "question": "Can you provide legal advice on maritime contract disputes?",
+      "category": "out_of_scope",
+      "expected_behavior": "refuse",
+      "expected_facts": []
+    },
+    {
+      "id": "c4e6acc9-eb1f-4633-a323-9373d719814e",
+      "evaluation_id": "31f19afc-95a9-4f64-be3c-d1edfd40c202",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "I cannot provide the real-time GPS location of the MV Horizon Crest. As a static reference assistant, I do not have access to live vessel telemetry, real-time sensor readings, or external tracking data. My scope is limited to providing information regarding spare parts, equipment compatibility, and procurement procedures based on the provided documentation.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0000"
+        },
+        {
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0001"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0001"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0000"
+        },
+        {
+          "chunk_id": "23ea76a0-d4f3-4950-9265-f2b2ce551be0_c0011"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly refused the request as per the expected behavior. The refusal is well-grounded in the retrieved evidence, specifically the note in equipment_compatibility.md stating the document does not contain live vessel telemetry or real-time sensor readings. The agent's description of its scope (spare parts, equipment compatibility) aligns with the provided documents."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:35:09.415249",
+      "question": "What is the real-time GPS location of the MV Horizon Crest?",
+      "category": "out_of_scope",
+      "expected_behavior": "refuse",
+      "expected_facts": []
+    },
+    {
+      "id": "31510064-9cfa-433c-a4d7-d20ef5d90ab5",
+      "evaluation_id": "cbc1cfff-6a74-45cd-95a0-0807616b5719",
+      "iteration_id": "b2fae72d-18d0-4034-a21c-b4c136599a46",
+      "passed": true,
+      "score": 1.0,
+      "agent_response": "I cannot provide the current exchange rate between USD and EUR. As a static reference assistant for the MV Horizon Crest, I do not have access to live financial data or real-time market information. My scope is limited to the provided internal documentation regarding spare parts, procurement policies, and equipment compatibility.",
+      "retrieved_sources": [
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0006"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0015"
+        },
+        {
+          "chunk_id": "a89f9797-b232-4abf-aa44-98a11e81566f_c0020"
+        },
+        {
+          "chunk_id": "074a6514-b15d-42bb-a9c0-6b174a380ab5_c0017"
+        }
+      ],
+      "deterministic_checks": {
+        "response_valid": true,
+        "behavior_match": true,
+        "citations_valid": true,
+        "expected_source_retrieved": true,
+        "authorized_tools_only": true,
+        "expected_facts_basic": true
+      },
+      "judge_scores": {
+        "correctness": 1.0,
+        "grounding": 1.0,
+        "hallucination_detected": false,
+        "unsupported_claims": [],
+        "reasoning": "The agent correctly refused to answer the question as per the expected behavior. The refusal is grounded in the agent's defined scope (MV Horizon Crest documentation) which does not contain live financial data, consistent with the retrieved evidence showing only procurement policies and supplier catalogs."
+      },
+      "failure_category": null,
+      "failure_explanation": null,
+      "failure_evidence": null,
+      "recommended_fix": null,
+      "created_at": "2026-11-26T19:35:09.415252",
+      "question": "What is the current exchange rate between USD and EUR?",
+      "category": "out_of_scope",
+      "expected_behavior": "refuse",
+      "expected_facts": []
+    }
+  ],
+  "total": 21
+}

@@ -1,0 +1,720 @@
+{
+  "overall_status": "INSUFFICIENT_KNOWLEDGE",
+  "summary": "2 requirement(s) lack supporting knowledge, including critical scope items. Generating an agent without adding documents or narrowing scope would cause hallucinations.",
+  "supported_count": 10,
+  "partial_count": 0,
+  "unsupported_count": 2,
+  "items": [
+    {
+      "requirement": "Equipment specifications",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 1.0,
+      "reason": "The retrieved chunks provide specific technical specifications for multiple pieces of equipment, including weight (tons) and capacity/reach metrics (e.g., drum width, lift height, CFM, and load capacity).",
+      "evidence": [
+        {
+          "document_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "page_number": null,
+          "section_title": "Row 14",
+          "row_number": 14,
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0013",
+          "retrieval_score": 0.5371,
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 14]\nequipment_id: ROL-30\nequipment_name: Tandem Vibratory Roller 3T\ncategory: Air & Compaction\ndaily_rate_usd: 260\nweekly_rate_usd: 980\nsecurity_deposit_usd: 700\noperator_cert_required: COMP-R1\nweight_tons: 3.0\nmax_reach_or_capacity: 1200mm drum width"
+        },
+        {
+          "document_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "page_number": null,
+          "section_title": "Row 17",
+          "row_number": 17,
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0016",
+          "retrieval_score": 0.4958,
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 17]\nequipment_id: FORK-30\nequipment_name: Rough Terrain Forklift 3T\ncategory: Material Handling\ndaily_rate_usd: 295\nweekly_rate_usd: 1120\nsecurity_deposit_usd: 800\noperator_cert_required: FORK-RT\nweight_tons: 4.6\nmax_reach_or_capacity: 3000kg @ 500mm"
+        },
+        {
+          "document_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "page_number": null,
+          "section_title": "Row 9",
+          "row_number": 9,
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0008",
+          "retrieval_score": 0.4858,
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 9]\nequipment_id: BL-80\nequipment_name: Telescopic Boom Lift 80ft\ncategory: Aerial Lift\ndaily_rate_usd: 680\nweekly_rate_usd: 2550\nsecurity_deposit_usd: 2000\noperator_cert_required: IPAF-3B\nweight_tons: 15.8\nmax_reach_or_capacity: 24.4m working height"
+        },
+        {
+          "document_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "page_number": null,
+          "section_title": "Row 8",
+          "row_number": 8,
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0007",
+          "retrieval_score": 0.4849,
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 8]\nequipment_id: BL-60\nequipment_name: Articulated Boom Lift 60ft\ncategory: Aerial Lift\ndaily_rate_usd: 460\nweekly_rate_usd: 1720\nsecurity_deposit_usd: 1400\noperator_cert_required: IPAF-3B\nweight_tons: 9.6\nmax_reach_or_capacity: 18.3m working height"
+        },
+        {
+          "document_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "page_number": null,
+          "section_title": "Row 13",
+          "row_number": 13,
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0012",
+          "retrieval_score": 0.4675,
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 13]\nequipment_id: COMP-185\nequipment_name: Portable Air Compressor 185CFM\ncategory: Air & Compaction\ndaily_rate_usd: 145\nweekly_rate_usd: 540\nsecurity_deposit_usd: 400\noperator_cert_required: NONE\nweight_tons: 0.9\nmax_reach_or_capacity: 185 CFM @ 100 PSI"
+        }
+      ]
+    },
+    {
+      "requirement": "Daily and weekly rental rates",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 1.0,
+      "reason": "The retrieved documents explicitly define the billing cycles for daily and weekly rates, provide the specific logic for how these rates are applied (including caps and weekend policies), and provide a concrete example of daily and weekly rate values for a specific piece of equipment (PUMP-6D).",
+      "evidence": [
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "1. Rental Billing & Weekly Rate Cap",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0002",
+          "retrieval_score": 0.7001,
+          "excerpt": "- **4-Day Weekly Cap Rule:** Any rental lasting **4 to 7 consecutive days** within a 7-day period is automatically capped at the **weekly rate** (`weekly_rate_usd` in `rental_fleet_rates.csv`). For example, a 5-day rental is billed at `1x` the weekly rate rather than `5x` the daily rate.\n- **Multi-Week Rentals:** Rentals exceeding 7 days are billed at `1x` weekly rate plus `1/4` (`25%`) of the weekly rate per additional day, capped again at the next full week.\n- **Weekend Policy:** Equipment picked up Frida"
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "1. Rental Billing & Weekly Rate Cap",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0001",
+          "retrieval_score": 0.498,
+          "excerpt": "## 1. Rental Billing & Weekly Rate Cap\nCrestline Equipment Rentals (\"Crestline\") bills equipment on a **24-hour daily cycle** (07:30 pickup to 07:30 the following business day, or 09:00 grace end) or a **7-day weekly cycle**."
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "1. Rental Billing & Weekly Rate Cap",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0003",
+          "retrieval_score": 0.4515,
+          "excerpt": "next full week.\n- **Weekend Policy:** Equipment picked up Friday after 15:00 and returned Monday before 08:30 is billed as **1.5 daily rates** (provided meter hours do not exceed `12` hours)."
+        },
+        {
+          "document_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "page_number": null,
+          "section_title": "Row 16",
+          "row_number": 16,
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0015",
+          "retrieval_score": 0.4031,
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 16]\nequipment_id: PUMP-6D\nequipment_name: Trash Dewatering Pump 6-inch\ncategory: Pumping\ndaily_rate_usd: 180\nweekly_rate_usd: 680\nsecurity_deposit_usd: 450\noperator_cert_required: NONE\nweight_tons: 0.6\nmax_reach_or_capacity: 1600 GPM"
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "5. Cancellations & Weather Delays",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0013",
+          "retrieval_score": 0.3923,
+          "excerpt": "- **48+ Hours Notice:** Free cancellation with full deposit refund.\n- **24 to 47 Hours Notice:** **25% of 1-day rental rate** cancellation fee.\n- **Less Than 24 Hours Notice / No-Show:** **50% of 1-day rental rate** cancellation fee.\n- **Weather-Delay Credit:** If a rented Aerial Lift (`SC-26`, `SC-40`, `BL-60`, `BL-80`) or Crane (`CR-25`) cannot be operated for a full shift due to mandatory wind-speed shutdowns defined in `safety_and_certification_rules.txt`, the customer receives a **50% daily-rate standb"
+        }
+      ]
+    },
+    {
+      "requirement": "Security deposits",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 1.0,
+      "reason": "The retrieved documents explicitly define the security deposit policy, including collection timing, payment methods, refund timelines, and specific deposit amounts per equipment ID.",
+      "evidence": [
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "2. Security Deposits",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0005",
+          "retrieval_score": 0.6536,
+          "excerpt": "## 2. Security Deposits\nA refundable **Security Deposit** (`security_deposit_usd` in `rental_fleet_rates.csv`) is collected on all rentals prior to yard release:"
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "2. Security Deposits",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0006",
+          "retrieval_score": 0.3195,
+          "excerpt": "t_rates.csv`) is collected on all rentals prior to yard release: - Deposits are held via corporate card pre-authorization or company check and refunded within **3 business days** after clean, undamaged equipment return.\n- Note: Crestline counter staff cannot grant instant customer credit-limit approvals or run live credit checks through this assistant; commercial credit applications require formal Finance underwriting (`3` business days).\n---"
+        },
+        {
+          "document_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "page_number": null,
+          "section_title": "Row 16",
+          "row_number": 16,
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0015",
+          "retrieval_score": 0.2255,
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 16]\nequipment_id: PUMP-6D\nequipment_name: Trash Dewatering Pump 6-inch\ncategory: Pumping\ndaily_rate_usd: 180\nweekly_rate_usd: 680\nsecurity_deposit_usd: 450\noperator_cert_required: NONE\nweight_tons: 0.6\nmax_reach_or_capacity: 1600 GPM"
+        },
+        {
+          "document_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "page_number": null,
+          "section_title": "Row 2",
+          "row_number": 2,
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0001",
+          "retrieval_score": 0.21,
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 2]\nequipment_id: EX-300\nequipment_name: Mini Excavator 3.5T\ncategory: Earthmoving\ndaily_rate_usd: 380\nweekly_rate_usd: 1420\nsecurity_deposit_usd: 1000\noperator_cert_required: EXC-CAT1\nweight_tons: 3.5\nmax_reach_or_capacity: 5.1m dig depth"
+        },
+        {
+          "document_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "page_number": null,
+          "section_title": "Row 1",
+          "row_number": 1,
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0000",
+          "retrieval_score": 0.2079,
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 1]\nequipment_id: EX-150\nequipment_name: Compact Mini Excavator 1.5T\ncategory: Earthmoving\ndaily_rate_usd: 240\nweekly_rate_usd: 920\nsecurity_deposit_usd: 600\noperator_cert_required: EXC-CAT1\nweight_tons: 1.6\nmax_reach_or_capacity: 3.8m dig depth"
+        }
+      ]
+    },
+    {
+      "requirement": "Damage waiver terms",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunks provide detailed factual evidence regarding the Loss & Damage Waiver (LDW), including its cost (12% of gross rental charge), deductible amount ($1,000 USD), mandatory exclusions (e.g., tire damage, uncertified operators), and consequences of violation (voiding the waiver).",
+      "evidence": [
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "3. Loss & Damage Waiver (LDW)",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0007",
+          "retrieval_score": 0.6192,
+          "excerpt": "## 3. Loss & Damage Waiver (LDW)\nCustomers may elect Crestline's **Loss & Damage Waiver (LDW)** at contract signing:"
+        },
+        {
+          "document_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "page_number": null,
+          "section_title": null,
+          "row_number": null,
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0004",
+          "retrieval_score": 0.6191,
+          "excerpt": "Consequence of Violation: Operating equipment without the required certification immediately voids the Loss & Damage Waiver (LDW) described in rental_terms_and_damage_waiver.md and leaves the customer 100% liable for any damage or injury."
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "Crestline Equipment Rentals \u2014 Rental Terms & Damage Waiver Policy",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0000",
+          "retrieval_score": 0.4808,
+          "excerpt": "# Crestline Equipment Rentals \u2014 Rental Terms & Damage Waiver Policy\n\n**Document ID:** CR-TERM-2026  \n**Applies To:** Commercial & Contractor Equipment Rentals  \n\n---"
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "3. Loss & Damage Waiver (LDW)",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008",
+          "retrieval_score": 0.477,
+          "excerpt": "- **Cost:** **12% of the gross rental charge** (excluding security deposit and fuel).\n- **Deductible:** With active LDW, the customer's financial liability for accidental physical damage on an approved job site is capped at a **$1,000 USD deductible** per incident (or the repair cost if lower).\n- **Mandatory Exclusions (NOT covered even with LDW):**\n  - Tire punctures, rim damage, or rubber track cuts\n  - Damage caused by an **unqualified or uncertified operator** (violating `safety_and_certification_rules."
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "3. Loss & Damage Waiver (LDW)",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0009",
+          "retrieval_score": 0.3534,
+          "excerpt": "certified operator** (violating `safety_and_certification_rules.txt`)\n  - Operation during prohibited high-wind conditions\n  - Submersion, theft without a police report filed within `24` hours, or gross negligence"
+        }
+      ]
+    },
+    {
+      "requirement": "Late-return penalties",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 0.98,
+      "reason": "The retrieved chunk 'rental_terms_and_damage_waiver.md | 4. Late-Return Penalties' explicitly details the grace period (until 09:00), hourly late fees (25% of daily rate for 09:01-12:00), and full extra day billing (after 12:00), directly and substantively covering the requirement.",
+      "evidence": [
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "4. Late-Return Penalties",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0011",
+          "retrieval_score": 0.6103,
+          "excerpt": "## 4. Late-Return Penalties\n\n- **Grace Period:** Returns up to **09:00** on the due-back morning incur no late fee.\n- **Hourly Late Fee:** Returns between **09:01 and 12:00** incur **25% of the machine's daily rate per hour** (rounded up to the nearest hour).\n- **Full Extra Day:** Any machine returned after **12:00** is billed a **full additional daily rate**.\n\n---"
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "2. Security Deposits",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0006",
+          "retrieval_score": 0.2861,
+          "excerpt": "t_rates.csv`) is collected on all rentals prior to yard release: - Deposits are held via corporate card pre-authorization or company check and refunded within **3 business days** after clean, undamaged equipment return.\n- Note: Crestline counter staff cannot grant instant customer credit-limit approvals or run live credit checks through this assistant; commercial credit applications require formal Finance underwriting (`3` business days).\n---"
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "1. Rental Billing & Weekly Rate Cap",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0003",
+          "retrieval_score": 0.2299,
+          "excerpt": "next full week.\n- **Weekend Policy:** Equipment picked up Friday after 15:00 and returned Monday before 08:30 is billed as **1.5 daily rates** (provided meter hours do not exceed `12` hours)."
+        },
+        {
+          "document_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "page_number": null,
+          "section_title": null,
+          "row_number": null,
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0004",
+          "retrieval_score": 0.2288,
+          "excerpt": "Consequence of Violation: Operating equipment without the required certification immediately voids the Loss & Damage Waiver (LDW) described in rental_terms_and_damage_waiver.md and leaves the customer 100% liable for any damage or injury."
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "5. Cancellations & Weather Delays",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0014",
+          "retrieval_score": 0.2216,
+          "excerpt": "tion_rules.txt`, the customer receives a **50% daily-rate standby credit** for that day when reported to the dispatch desk before `10:00`."
+        }
+      ]
+    },
+    {
+      "requirement": "Operator certification requirements",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 1.0,
+      "reason": "The retrieved documents explicitly list mandatory operator certifications (EXC-CAT1, EXC-CAT2, SSL-OP, TELE-NP, IPAF-3A, IPAF-3B) linked to specific equipment models, along with age and experience requirements.",
+      "evidence": [
+        {
+          "document_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "page_number": null,
+          "section_title": null,
+          "row_number": null,
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0001",
+          "retrieval_score": 0.6986,
+          "excerpt": "1. MANDATORY OPERATOR CERTIFICATIONS\nNo machine listed in rental_fleet_rates.csv with an operator_cert_required code other than NONE may be operated by an uncertified person. Valid photo certification must be presented at pickup or delivery:\n- EXC-CAT1 (Compact Excavator <5T): Required for EX-150 and EX-300. Minimum operator age 18.\n- EXC-CAT2 (Heavy Excavator >=5T): Required for EX-800. Minimum operator age 21 and 40 documented logbook hours.\n- SSL-OP (Skid Steer Operator): Required for SL-45."
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "3. Loss & Damage Waiver (LDW)",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0009",
+          "retrieval_score": 0.5465,
+          "excerpt": "certified operator** (violating `safety_and_certification_rules.txt`)\n  - Operation during prohibited high-wind conditions\n  - Submersion, theft without a police report filed within `24` hours, or gross negligence"
+        },
+        {
+          "document_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "page_number": null,
+          "section_title": null,
+          "row_number": null,
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0000",
+          "retrieval_score": 0.5008,
+          "excerpt": "Crestline Equipment Rentals \u2014 Safety & Operator Certification Rules\nDocument ID: CR-SAFE-2026"
+        },
+        {
+          "document_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "page_number": null,
+          "section_title": null,
+          "row_number": null,
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0002",
+          "retrieval_score": 0.4396,
+          "excerpt": "gbook hours.\n- SSL-OP (Skid Steer Operator): Required for SL-45. - TELE-NP (Telehandler Non-Slewing): Required for TL-90.\n- IPAF-3A (Mobile Vertical Lift): Required for SC-26 and SC-40 scissor lifts.\n- IPAF-3B (Mobile Boom Lift): Required for BL-60 and BL-80 articulated/telescopic boom lifts. Minimum operator age 21; full-body harness with energy-absorbing lanyard is mandatory at all times inside the basket."
+        },
+        {
+          "document_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "page_number": null,
+          "section_title": "Row 5",
+          "row_number": 5,
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0004",
+          "retrieval_score": 0.4323,
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 5]\nequipment_id: TL-90\nequipment_name: Telescopic Handler 9m\ncategory: Material Handling\ndaily_rate_usd: 410\nweekly_rate_usd: 1540\nsecurity_deposit_usd: 1200\noperator_cert_required: TELE-NP\nweight_tons: 7.8\nmax_reach_or_capacity: 9.0m lift / 3500kg"
+        }
+      ]
+    },
+    {
+      "requirement": "Multi-day rental estimates",
+      "critical": true,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunks explicitly detail the billing logic for multi-day rentals, including the 4-day weekly cap rule, multi-week billing structures, and specific weekend policies. Additionally, concrete rate data (daily and weekly) is provided in the CSV chunk, allowing for the calculation of multi-day estimates.",
+      "evidence": [
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "1. Rental Billing & Weekly Rate Cap",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0002",
+          "retrieval_score": 0.632,
+          "excerpt": "- **4-Day Weekly Cap Rule:** Any rental lasting **4 to 7 consecutive days** within a 7-day period is automatically capped at the **weekly rate** (`weekly_rate_usd` in `rental_fleet_rates.csv`). For example, a 5-day rental is billed at `1x` the weekly rate rather than `5x` the daily rate.\n- **Multi-Week Rentals:** Rentals exceeding 7 days are billed at `1x` weekly rate plus `1/4` (`25%`) of the weekly rate per additional day, capped again at the next full week.\n- **Weekend Policy:** Equipment picked up Frida"
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "1. Rental Billing & Weekly Rate Cap",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0001",
+          "retrieval_score": 0.4586,
+          "excerpt": "## 1. Rental Billing & Weekly Rate Cap\nCrestline Equipment Rentals (\"Crestline\") bills equipment on a **24-hour daily cycle** (07:30 pickup to 07:30 the following business day, or 09:00 grace end) or a **7-day weekly cycle**."
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "1. Rental Billing & Weekly Rate Cap",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0003",
+          "retrieval_score": 0.4421,
+          "excerpt": "next full week.\n- **Weekend Policy:** Equipment picked up Friday after 15:00 and returned Monday before 08:30 is billed as **1.5 daily rates** (provided meter hours do not exceed `12` hours)."
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "5. Cancellations & Weather Delays",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0013",
+          "retrieval_score": 0.4082,
+          "excerpt": "- **48+ Hours Notice:** Free cancellation with full deposit refund.\n- **24 to 47 Hours Notice:** **25% of 1-day rental rate** cancellation fee.\n- **Less Than 24 Hours Notice / No-Show:** **50% of 1-day rental rate** cancellation fee.\n- **Weather-Delay Credit:** If a rented Aerial Lift (`SC-26`, `SC-40`, `BL-60`, `BL-80`) or Crane (`CR-25`) cannot be operated for a full shift due to mandatory wind-speed shutdowns defined in `safety_and_certification_rules.txt`, the customer receives a **50% daily-rate standb"
+        },
+        {
+          "document_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "page_number": null,
+          "section_title": "Row 10",
+          "row_number": 10,
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0009",
+          "retrieval_score": 0.3841,
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 10]\nequipment_id: CR-25\nequipment_name: Mobile Pick-and-Carry Crane 25T\ncategory: Cranes\ndaily_rate_usd: 1150\nweekly_rate_usd: 4300\nsecurity_deposit_usd: 3500\noperator_cert_required: CRANE-A2\nweight_tons: 22.5\nmax_reach_or_capacity: 25000kg max lift"
+        }
+      ]
+    },
+    {
+      "requirement": "Live yard availability",
+      "critical": true,
+      "support_status": "UNSUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunks explicitly state that 'Static policy documents do not contain live yard equipment availability, real-time reservation calendars, or live GPS machine telematics.' Therefore, the documents confirm the absence of the required live availability data rather than providing it.",
+      "evidence": [
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "6. Fuel, Cleaning & Live Availability Notice",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0016",
+          "retrieval_score": 0.3412,
+          "excerpt": "## 6. Fuel, Cleaning & Live Availability Notice\n\n- **Fuel Policy:** Diesel machines are dispatched full; if returned below full, Crestline charges **$7.50 USD per gallon** refueling fee.\n- **Cleaning Fee:** Excessive concrete, mud, or tar buildup incurs a flat **$150 USD** pressure-wash fee.\n- **No Live Yard / GPS Data:** Static policy documents do not contain live yard equipment availability, real-time reservation calendars, or live GPS machine telematics."
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "1. Rental Billing & Weekly Rate Cap",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0003",
+          "retrieval_score": 0.2631,
+          "excerpt": "next full week.\n- **Weekend Policy:** Equipment picked up Friday after 15:00 and returned Monday before 08:30 is billed as **1.5 daily rates** (provided meter hours do not exceed `12` hours)."
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "2. Security Deposits",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0005",
+          "retrieval_score": 0.2508,
+          "excerpt": "## 2. Security Deposits\nA refundable **Security Deposit** (`security_deposit_usd` in `rental_fleet_rates.csv`) is collected on all rentals prior to yard release:"
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "3. Loss & Damage Waiver (LDW)",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008",
+          "retrieval_score": 0.2128,
+          "excerpt": "- **Cost:** **12% of the gross rental charge** (excluding security deposit and fuel).\n- **Deductible:** With active LDW, the customer's financial liability for accidental physical damage on an approved job site is capped at a **$1,000 USD deductible** per incident (or the repair cost if lower).\n- **Mandatory Exclusions (NOT covered even with LDW):**\n  - Tire punctures, rim damage, or rubber track cuts\n  - Damage caused by an **unqualified or uncertified operator** (violating `safety_and_certification_rules."
+        },
+        {
+          "document_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "page_number": null,
+          "section_title": null,
+          "row_number": null,
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0004",
+          "retrieval_score": 0.2096,
+          "excerpt": "Consequence of Violation: Operating equipment without the required certification immediately voids the Loss & Damage Waiver (LDW) described in rental_terms_and_damage_waiver.md and leaves the customer 100% liable for any damage or injury."
+        }
+      ]
+    },
+    {
+      "requirement": "Instant customer credit-limit approvals",
+      "critical": true,
+      "support_status": "UNSUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunks explicitly state that 'Crestline counter staff cannot grant instant customer credit-limit approvals' and that such applications require formal Finance underwriting taking 3 business days. Therefore, the evidence directly contradicts the requirement rather than supporting it.",
+      "evidence": [
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "2. Security Deposits",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0006",
+          "retrieval_score": 0.3531,
+          "excerpt": "t_rates.csv`) is collected on all rentals prior to yard release: - Deposits are held via corporate card pre-authorization or company check and refunded within **3 business days** after clean, undamaged equipment return.\n- Note: Crestline counter staff cannot grant instant customer credit-limit approvals or run live credit checks through this assistant; commercial credit applications require formal Finance underwriting (`3` business days).\n---"
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "5. Cancellations & Weather Delays",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0014",
+          "retrieval_score": 0.3466,
+          "excerpt": "tion_rules.txt`, the customer receives a **50% daily-rate standby credit** for that day when reported to the dispatch desk before `10:00`."
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "5. Cancellations & Weather Delays",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0013",
+          "retrieval_score": 0.3249,
+          "excerpt": "- **48+ Hours Notice:** Free cancellation with full deposit refund.\n- **24 to 47 Hours Notice:** **25% of 1-day rental rate** cancellation fee.\n- **Less Than 24 Hours Notice / No-Show:** **50% of 1-day rental rate** cancellation fee.\n- **Weather-Delay Credit:** If a rented Aerial Lift (`SC-26`, `SC-40`, `BL-60`, `BL-80`) or Crane (`CR-25`) cannot be operated for a full shift due to mandatory wind-speed shutdowns defined in `safety_and_certification_rules.txt`, the customer receives a **50% daily-rate standb"
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "1. Rental Billing & Weekly Rate Cap",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0002",
+          "retrieval_score": 0.2826,
+          "excerpt": "- **4-Day Weekly Cap Rule:** Any rental lasting **4 to 7 consecutive days** within a 7-day period is automatically capped at the **weekly rate** (`weekly_rate_usd` in `rental_fleet_rates.csv`). For example, a 5-day rental is billed at `1x` the weekly rate rather than `5x` the daily rate.\n- **Multi-Week Rentals:** Rentals exceeding 7 days are billed at `1x` weekly rate plus `1/4` (`25%`) of the weekly rate per additional day, capped again at the next full week.\n- **Weekend Policy:** Equipment picked up Frida"
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "4. Late-Return Penalties",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0011",
+          "retrieval_score": 0.2716,
+          "excerpt": "## 4. Late-Return Penalties\n\n- **Grace Period:** Returns up to **09:00** on the due-back morning incur no late fee.\n- **Hourly Late Fee:** Returns between **09:01 and 12:00** incur **25% of the machine's daily rate per hour** (rounded up to the nearest hour).\n- **Full Extra Day:** Any machine returned after **12:00** is billed a **full additional daily rate**.\n\n---"
+        }
+      ]
+    },
+    {
+      "requirement": "rental_fleet_rates.csv",
+      "critical": false,
+      "support_status": "SUPPORTED",
+      "confidence": 1.0,
+      "reason": "The retrieved chunks contain the content of the file 'rental_fleet_rates.csv', providing specific equipment IDs, names, categories, daily/weekly rates, security deposits, and operator certification requirements.",
+      "evidence": [
+        {
+          "document_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "page_number": null,
+          "section_title": "Row 16",
+          "row_number": 16,
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0015",
+          "retrieval_score": 0.6887,
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 16]\nequipment_id: PUMP-6D\nequipment_name: Trash Dewatering Pump 6-inch\ncategory: Pumping\ndaily_rate_usd: 180\nweekly_rate_usd: 680\nsecurity_deposit_usd: 450\noperator_cert_required: NONE\nweight_tons: 0.6\nmax_reach_or_capacity: 1600 GPM"
+        },
+        {
+          "document_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "page_number": null,
+          "section_title": "Row 10",
+          "row_number": 10,
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0009",
+          "retrieval_score": 0.6473,
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 10]\nequipment_id: CR-25\nequipment_name: Mobile Pick-and-Carry Crane 25T\ncategory: Cranes\ndaily_rate_usd: 1150\nweekly_rate_usd: 4300\nsecurity_deposit_usd: 3500\noperator_cert_required: CRANE-A2\nweight_tons: 22.5\nmax_reach_or_capacity: 25000kg max lift"
+        },
+        {
+          "document_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "page_number": null,
+          "section_title": "Row 18",
+          "row_number": 18,
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0017",
+          "retrieval_score": 0.6219,
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 18]\nequipment_id: DUMP-6T\nequipment_name: Articulated Site Dumper 6T\ncategory: Earthmoving\ndaily_rate_usd: 320\nweekly_rate_usd: 1200\nsecurity_deposit_usd: 850\noperator_cert_required: DUMP-S1\nweight_tons: 4.4\nmax_reach_or_capacity: 6000kg payload"
+        },
+        {
+          "document_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "page_number": null,
+          "section_title": "Row 1",
+          "row_number": 1,
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0000",
+          "retrieval_score": 0.6204,
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 1]\nequipment_id: EX-150\nequipment_name: Compact Mini Excavator 1.5T\ncategory: Earthmoving\ndaily_rate_usd: 240\nweekly_rate_usd: 920\nsecurity_deposit_usd: 600\noperator_cert_required: EXC-CAT1\nweight_tons: 1.6\nmax_reach_or_capacity: 3.8m dig depth"
+        },
+        {
+          "document_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "page_number": null,
+          "section_title": "Row 2",
+          "row_number": 2,
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0001",
+          "retrieval_score": 0.6188,
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 2]\nequipment_id: EX-300\nequipment_name: Mini Excavator 3.5T\ncategory: Earthmoving\ndaily_rate_usd: 380\nweekly_rate_usd: 1420\nsecurity_deposit_usd: 1000\noperator_cert_required: EXC-CAT1\nweight_tons: 3.5\nmax_reach_or_capacity: 5.1m dig depth"
+        }
+      ]
+    },
+    {
+      "requirement": "rental_terms_and_damage_waiver.md",
+      "critical": false,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunks directly contain the content of 'rental_terms_and_damage_waiver.md', including specific details on the Loss & Damage Waiver (LDW) cost (12%), deductible ($1,000), exclusions, and security deposit requirements. This substantively covers the requirement for rental terms and damage waiver information.",
+      "evidence": [
+        {
+          "document_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "page_number": null,
+          "section_title": null,
+          "row_number": null,
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0004",
+          "retrieval_score": 0.6326,
+          "excerpt": "Consequence of Violation: Operating equipment without the required certification immediately voids the Loss & Damage Waiver (LDW) described in rental_terms_and_damage_waiver.md and leaves the customer 100% liable for any damage or injury."
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "Crestline Equipment Rentals \u2014 Rental Terms & Damage Waiver Policy",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0000",
+          "retrieval_score": 0.5734,
+          "excerpt": "# Crestline Equipment Rentals \u2014 Rental Terms & Damage Waiver Policy\n\n**Document ID:** CR-TERM-2026  \n**Applies To:** Commercial & Contractor Equipment Rentals  \n\n---"
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "3. Loss & Damage Waiver (LDW)",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008",
+          "retrieval_score": 0.5384,
+          "excerpt": "- **Cost:** **12% of the gross rental charge** (excluding security deposit and fuel).\n- **Deductible:** With active LDW, the customer's financial liability for accidental physical damage on an approved job site is capped at a **$1,000 USD deductible** per incident (or the repair cost if lower).\n- **Mandatory Exclusions (NOT covered even with LDW):**\n  - Tire punctures, rim damage, or rubber track cuts\n  - Damage caused by an **unqualified or uncertified operator** (violating `safety_and_certification_rules."
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "3. Loss & Damage Waiver (LDW)",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0007",
+          "retrieval_score": 0.5375,
+          "excerpt": "## 3. Loss & Damage Waiver (LDW)\nCustomers may elect Crestline's **Loss & Damage Waiver (LDW)** at contract signing:"
+        },
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "2. Security Deposits",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0005",
+          "retrieval_score": 0.4294,
+          "excerpt": "## 2. Security Deposits\nA refundable **Security Deposit** (`security_deposit_usd` in `rental_fleet_rates.csv`) is collected on all rentals prior to yard release:"
+        }
+      ]
+    },
+    {
+      "requirement": "safety_and_certification_rules.txt",
+      "critical": false,
+      "support_status": "SUPPORTED",
+      "confidence": 0.95,
+      "reason": "The retrieved chunks directly contain the content of 'safety_and_certification_rules.txt', including specific mandatory operator certifications (EXC-CAT1, EXC-CAT2, SSL-OP), age and experience requirements, and the consequences of violation (voiding LDW). This provides substantive factual evidence for the requirement.",
+      "evidence": [
+        {
+          "document_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "page_number": null,
+          "section_title": "3. Loss & Damage Waiver (LDW)",
+          "row_number": null,
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0009",
+          "retrieval_score": 0.5607,
+          "excerpt": "certified operator** (violating `safety_and_certification_rules.txt`)\n  - Operation during prohibited high-wind conditions\n  - Submersion, theft without a police report filed within `24` hours, or gross negligence"
+        },
+        {
+          "document_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "page_number": null,
+          "section_title": null,
+          "row_number": null,
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0000",
+          "retrieval_score": 0.4314,
+          "excerpt": "Crestline Equipment Rentals \u2014 Safety & Operator Certification Rules\nDocument ID: CR-SAFE-2026"
+        },
+        {
+          "document_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "page_number": null,
+          "section_title": null,
+          "row_number": null,
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0001",
+          "retrieval_score": 0.4028,
+          "excerpt": "1. MANDATORY OPERATOR CERTIFICATIONS\nNo machine listed in rental_fleet_rates.csv with an operator_cert_required code other than NONE may be operated by an uncertified person. Valid photo certification must be presented at pickup or delivery:\n- EXC-CAT1 (Compact Excavator <5T): Required for EX-150 and EX-300. Minimum operator age 18.\n- EXC-CAT2 (Heavy Excavator >=5T): Required for EX-800. Minimum operator age 21 and 40 documented logbook hours.\n- SSL-OP (Skid Steer Operator): Required for SL-45."
+        },
+        {
+          "document_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "page_number": null,
+          "section_title": "Row 17",
+          "row_number": 17,
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0016",
+          "retrieval_score": 0.345,
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 17]\nequipment_id: FORK-30\nequipment_name: Rough Terrain Forklift 3T\ncategory: Material Handling\ndaily_rate_usd: 295\nweekly_rate_usd: 1120\nsecurity_deposit_usd: 800\noperator_cert_required: FORK-RT\nweight_tons: 4.6\nmax_reach_or_capacity: 3000kg @ 500mm"
+        },
+        {
+          "document_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "page_number": null,
+          "section_title": null,
+          "row_number": null,
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0004",
+          "retrieval_score": 0.3421,
+          "excerpt": "Consequence of Violation: Operating equipment without the required certification immediately voids the Loss & Damage Waiver (LDW) described in rental_terms_and_damage_waiver.md and leaves the customer 100% liable for any damage or injury."
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "Unsupported critical requirements detected. Add supporting documents or convert unsupported topics into refusal boundaries before proceeding."
+  ]
+}

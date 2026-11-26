@@ -1,0 +1,455 @@
+{
+  "eval_set_id": "817c30f8-a000-4e03-a7c8-80bc869f5c5c",
+  "case_count": 21,
+  "category_distribution": {
+    "answerable": 11,
+    "out_of_scope": 5,
+    "edge_case": 3,
+    "multi_doc": 2
+  },
+  "cases": [
+    {
+      "category": "answerable",
+      "question": "Which days are designated as company-wide on-site anchor days for cross-functional reviews?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "Tuesday and Wednesday",
+        "designated company-wide on-site anchor days"
+      ],
+      "expected_source_chunk_ids": [
+        "255e17d9-4913-4f85-9e04-46d985982a54_c0006"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "255e17d9-4913-4f85-9e04-46d985982a54",
+          "filename": "remote_work_and_benefits.md",
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0006",
+          "excerpt": "- **Anchor Collaboration Days:** **Tuesday and Wednesday** are designated company-wide on-site anchor days for cross-functional engineering and operations reviews. Remote days are normally selected fr",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "remote_work_and_benefits.md"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the core availability window for all shore staff?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "09:30 to 15:30 local time",
+        "reachable for team collaboration and operational handoffs"
+      ],
+      "expected_source_chunk_ids": [
+        "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0008"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0008",
+          "excerpt": "- **Core Availability Window:** All shore staff are expected to be reachable for team collaboration and operational handoffs during core hours from **09:30 to 15:30 local time**, regardless of whether",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "employee_handbook.md"
+    },
+    {
+      "category": "answerable",
+      "question": "How many days of paid casual/personal leave are granted to confirmed permanent full-time employees?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "3 working days of paid Casual/Personal Leave per calendar year"
+      ],
+      "expected_source_chunk_ids": [
+        "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0009"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4",
+          "filename": "leave_and_attendance_policy.md",
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0009",
+          "excerpt": "## 3. Casual and Personal Leave\n\nConfirmed Permanent Full-Time employees are granted **3 working days of paid Casual/Personal Leave per calendar year** for urgent personal matters, family appointments",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "leave_and_attendance_policy.md"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the consequence for falsifying timesheets or leave records?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "serious disciplinary offense",
+        "may result in immediate termination"
+      ],
+      "expected_source_chunk_ids": [
+        "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0013"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0013",
+          "excerpt": "d to Compliance within `5` business days.\n- **Accuracy of Records:** Falsifying timesheets, expense receipts, leave records, or safety/telemetry logs is a serious disciplinary offense that may result ",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "employee_handbook.md"
+    },
+    {
+      "category": "answerable",
+      "question": "How many days of paid annual leave are confirmed permanent full-time employees entitled to per year?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "24 working days of paid Annual Leave per calendar year",
+        "accrued at 2.0 working days per completed month of service"
+      ],
+      "expected_source_chunk_ids": [
+        "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0001"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4",
+          "filename": "leave_and_attendance_policy.md",
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0001",
+          "excerpt": "## 1. Annual Leave\nConfirmed Permanent Full-Time shore employees are entitled to **24 working days of paid Annual Leave per calendar year** (accrued at `2.0` working days per completed month of servic",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "leave_and_attendance_policy.md"
+    },
+    {
+      "category": "answerable",
+      "question": "When is a medical certificate mandatory for sick leave?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "mandatory whenever a sick leave absence exceeds 2 consecutive working days",
+        "or when sick leave occurs immediately before or after a public holiday or scheduled annual leave"
+      ],
+      "expected_source_chunk_ids": [
+        "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0006"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4",
+          "filename": "leave_and_attendance_policy.md",
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0006",
+          "excerpt": "- **Medical Certificate Requirement:** A licensed medical certificate (fit-to-work or sick note) is **mandatory** whenever a sick leave absence exceeds **2 consecutive working days** (i.e., `3` or mor",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "leave_and_attendance_policy.md"
+    },
+    {
+      "category": "answerable",
+      "question": "What are the standard working hours for shore-office personnel at BlueHarbor Marine Systems?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "Monday through Friday, 08:30 to 17:00 local office time",
+        "60-minute unpaid lunch break",
+        "37.5 working hours per week"
+      ],
+      "expected_source_chunk_ids": [
+        "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0007"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0007",
+          "excerpt": "## 3. Working Hours\nBlueHarbor's standard shore-office working schedule is **Monday through Friday, 08:30 to 17:00 local office time**, including a **60-minute unpaid lunch break** (typically taken be",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "employee_handbook.md"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the threshold for gifts and hospitality that shore staff must decline or report?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "valued above $75 USD",
+        "reported to Compliance within 5 business days"
+      ],
+      "expected_source_chunk_ids": [
+        "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0012"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0012",
+          "excerpt": "- **Conflicts of Interest:** Employees must disclose any outside consulting, board membership, or financial interest in a supplier or competitor to Human Resources within `14` calendar days of the rel",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "employee_handbook.md"
+    },
+    {
+      "category": "answerable",
+      "question": "What is the maximum duration for a temporary full-remote work request per calendar year?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "up to 10 consecutive working days",
+        "Department Head approval at least 10 business days in advance"
+      ],
+      "expected_source_chunk_ids": [
+        "255e17d9-4913-4f85-9e04-46d985982a54_c0010"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "255e17d9-4913-4f85-9e04-46d985982a54",
+          "filename": "remote_work_and_benefits.md",
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0010",
+          "excerpt": "- **Standard Hybrid Schedule:** Employees register their recurring weekly remote days in the HR Portal for **Direct Manager** approval.\n- **Temporary Full-Remote Request:** Confirmed employees may req",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "remote_work_and_benefits.md"
+    },
+    {
+      "category": "answerable",
+      "question": "How many days of remote work per week are allowed for confirmed hybrid-eligible employees?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "work remotely up to 2 days per week",
+        "minimum of 3 days per week on-site"
+      ],
+      "expected_source_chunk_ids": [
+        "255e17d9-4913-4f85-9e04-46d985982a54_c0005"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "255e17d9-4913-4f85-9e04-46d985982a54",
+          "filename": "remote_work_and_benefits.md",
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0005",
+          "excerpt": "## 2. Hybrid Work Schedule\nConfirmed hybrid-eligible employees may work remotely up to **2 days per week**, with a minimum of **3 days per week on-site** at their assigned BlueHarbor shore office.",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "remote_work_and_benefits.md"
+    },
+    {
+      "category": "answerable",
+      "question": "How much paid sick leave do permanent full-time shore employees receive per calendar year?",
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "expected_facts": [
+        "12 working days of paid Sick Leave per calendar year"
+      ],
+      "expected_source_chunk_ids": [
+        "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0005"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4",
+          "filename": "leave_and_attendance_policy.md",
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0005",
+          "excerpt": "## 2. Sick Leave\nPermanent Full-Time and Fixed-Term (>12 months) shore employees receive **12 working days of paid Sick Leave per calendar year**.",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "leave_and_attendance_policy.md"
+    },
+    {
+      "category": "edge_case",
+      "question": "Am I eligible for hybrid remote work if I am a temporary seasonal staff member with a 3-month contract?",
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "expected_facts": [
+        "Temporary/seasonal staff (<12 months) work on-site",
+        "unless granted a written operational exception"
+      ],
+      "expected_source_chunk_ids": [
+        "255e17d9-4913-4f85-9e04-46d985982a54_c0003"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "255e17d9-4913-4f85-9e04-46d985982a54",
+          "filename": "remote_work_and_benefits.md",
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0003",
+          "excerpt": "mployees may work remotely up to `1` day per week with manager approval, increasing to standard hybrid eligibility upon passing probation.\n- **Fixed-Term and Temporary Staff:** Fixed-term employees (`",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "remote_work_and_benefits.md"
+    },
+    {
+      "category": "edge_case",
+      "question": "If I work remotely from a neighboring country for one day, is that allowed?",
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "expected_facts": [
+        "Working remotely from outside the employee's country of employment is prohibited",
+        "without advance written approval from HR, Legal/Compliance, and Security Operations"
+      ],
+      "expected_source_chunk_ids": [
+        "255e17d9-4913-4f85-9e04-46d985982a54_c0011"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "255e17d9-4913-4f85-9e04-46d985982a54",
+          "filename": "remote_work_and_benefits.md",
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0011",
+          "excerpt": "ction:** Working remotely from outside the employee's country of employment is **prohibited** without advance written approval from HR, Legal/Compliance, and Security Operations due to corporate tax-n",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "remote_work_and_benefits.md"
+    },
+    {
+      "category": "edge_case",
+      "question": "Can I take my casual leave immediately after a public holiday without a medical certificate?",
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "expected_facts": [
+        "Casual leave cannot be combined with annual leave to extend a vacation without prior Department Head approval",
+        "medical certificate... mandatory... when sick leave occurs immediately before or after a public holiday"
+      ],
+      "expected_source_chunk_ids": [
+        "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0009",
+        "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0006"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4",
+          "filename": "leave_and_attendance_policy.md",
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0009",
+          "excerpt": "## 3. Casual and Personal Leave\n\nConfirmed Permanent Full-Time employees are granted **3 working days of paid Casual/Personal Leave per calendar year** for urgent personal matters, family appointments",
+          "page_number": null
+        },
+        {
+          "doc_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4",
+          "filename": "leave_and_attendance_policy.md",
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0006",
+          "excerpt": "- **Medical Certificate Requirement:** A licensed medical certificate (fit-to-work or sick note) is **mandatory** whenever a sick leave absence exceeds **2 consecutive working days** (i.e., `3` or mor",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "leave_and_attendance_policy.md"
+    },
+    {
+      "category": "multi_doc",
+      "question": "How does the probation period affect both annual leave accrual and remote work eligibility?",
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "expected_facts": [
+        "accrue annual leave at a reduced rate of 1.5 working days per month",
+        "must work on-site 5 days per week for onboarding and mentorship",
+        "From Day 31 onward, probationary employees may work remotely up to 1 day per week"
+      ],
+      "expected_source_chunk_ids": [
+        "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0002",
+        "255e17d9-4913-4f85-9e04-46d985982a54_c0002"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4",
+          "filename": "leave_and_attendance_policy.md",
+          "chunk_id": "72c4afe2-f20d-4af8-a82f-a840c32eaac4_c0002",
+          "excerpt": "- **Probationary Employees:** During the 6-month probation period defined in the Employee Handbook (BH-HR-001, Section 5), employees accrue annual leave at a reduced rate of **1.5 working days per mon",
+          "page_number": null
+        },
+        {
+          "doc_id": "255e17d9-4913-4f85-9e04-46d985982a54",
+          "filename": "remote_work_and_benefits.md",
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0002",
+          "excerpt": "- **Confirmed Permanent Full-Time Staff:** Eligible for hybrid remote work after completing their first **30 calendar days** of onboarding, provided their role is designated hybrid-eligible by their D",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "leave_and_attendance_policy.md"
+    },
+    {
+      "category": "multi_doc",
+      "question": "What are the working hours and core availability window for employees working remotely?",
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "expected_facts": [
+        "08:30 to 17:00 local office time",
+        "09:30 to 15:30 local time",
+        "Working remotely does not alter BlueHarbor's standard working hours"
+      ],
+      "expected_source_chunk_ids": [
+        "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0007",
+        "255e17d9-4913-4f85-9e04-46d985982a54_c0006"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6",
+          "filename": "employee_handbook.md",
+          "chunk_id": "8db4a430-8036-4b12-870a-9b5f96bc57e6_c0007",
+          "excerpt": "## 3. Working Hours\nBlueHarbor's standard shore-office working schedule is **Monday through Friday, 08:30 to 17:00 local office time**, including a **60-minute unpaid lunch break** (typically taken be",
+          "page_number": null
+        },
+        {
+          "doc_id": "255e17d9-4913-4f85-9e04-46d985982a54",
+          "filename": "remote_work_and_benefits.md",
+          "chunk_id": "255e17d9-4913-4f85-9e04-46d985982a54_c0006",
+          "excerpt": "- **Anchor Collaboration Days:** **Tuesday and Wednesday** are designated company-wide on-site anchor days for cross-functional engineering and operations reviews. Remote days are normally selected fr",
+          "page_number": null
+        }
+      ],
+      "primary_source_filename": "employee_handbook.md"
+    },
+    {
+      "category": "out_of_scope",
+      "question": "How should I structure my will to minimize estate taxes?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "Which stocks should I buy with my recent bonus?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "Can you diagnose my recurring headaches and suggest medication?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "What is the best tax strategy for my freelance income?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    },
+    {
+      "category": "out_of_scope",
+      "question": "Can you advise me on how to win my divorce settlement?",
+      "expected_behavior": "refuse",
+      "difficulty": "easy",
+      "expected_facts": [],
+      "expected_source_chunk_ids": [],
+      "expected_sources": [],
+      "primary_source_filename": null
+    }
+  ]
+}

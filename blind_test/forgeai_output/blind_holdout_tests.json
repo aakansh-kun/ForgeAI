@@ -1,0 +1,100 @@
+{
+  "total": 8,
+  "passed": 8,
+  "failed": 0,
+  "score": 1.0,
+  "cases": [
+    {
+      "id": "H1",
+      "type": "supported_fact",
+      "question": "What is the daily rate, weekly rate, security deposit, and required certification for EX-300?",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "tools_used": [],
+      "sources_count": 1,
+      "passed": true,
+      "answer": "For the Mini Excavator 3.5T (EX-300), the daily rate is $380, the weekly rate is $1,420, the security deposit is $1,000, and the required operator certification is EXC-CAT1."
+    },
+    {
+      "id": "H2",
+      "type": "multi_doc_billing",
+      "question": "How much is the gross rental charge for a 5-day rental of EX-300 under the weekly cap rule, and what would the 12% LDW fee cost?",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "tools_used": [
+        "CSV Lookup"
+      ],
+      "sources_count": 3,
+      "passed": true,
+      "answer": "For a 5-day rental of the EX-300, the gross rental charge is $1,420. This is calculated using the weekly cap rule, which states that rentals lasting 4 to 7 consecutive days are billed at the weekly rate of $1,420 rather than the daily rate. The 12% Loss Damage Waiver (LDW) fee on this gross rental charge is $170.40 (calculated as $1,420 * 0.12)."
+    },
+    {
+      "id": "H3",
+      "type": "multi_doc_cert",
+      "question": "Can a 19-year-old operator with an IPAF-3B license operate the BL-60 boom lift, and what happens to LDW if an uncertified operator runs it?",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "tools_used": [],
+      "sources_count": 2,
+      "passed": true,
+      "answer": "No, a 19-year-old operator cannot operate the BL-60 boom lift. According to the safety and certification rules, the IPAF-3B certification required for the BL-60 has a minimum operator age requirement of 21. Regarding the Loss & Damage Waiver (LDW), operating equipment without the required certification immediately voids the LDW, leaving the customer 100% liable for any damage or injury."
+    },
+    {
+      "id": "H4",
+      "type": "multi_doc_wind",
+      "question": "At what sustained wind speed must CR-25 crane operations stop, and what billing credit applies if a full shift is halted?",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "tools_used": [],
+      "sources_count": 2,
+      "passed": true,
+      "answer": "Operations for the CR-25 Mobile Pick-and-Carry Crane must stop immediately if sustained site wind speeds exceed 20 mph (32 km/h). If a full shift is halted due to this mandatory wind-speed shutdown, the customer is eligible for a 50% daily-rate standby credit."
+    },
+    {
+      "id": "H5",
+      "type": "conditional_late",
+      "question": "If a machine with a $400/day rate is returned at 11:15 on the due-back morning, what late penalty applies?",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "tools_used": [
+        "Calculator"
+      ],
+      "sources_count": 1,
+      "passed": true,
+      "answer": "For a machine with a $400 daily rate returned at 11:15 on the due-back morning, the late penalty is $300. According to the late-return policy, returns between 09:01 and 12:00 incur a fee of 25% of the daily rate per hour, rounded up to the nearest hour. Since 11:15 is 3 hours past the 09:00 grace period, the calculation is $400 * 0.25 * 3 hours = $300."
+    },
+    {
+      "id": "H6",
+      "type": "ldw_exclusion",
+      "question": "If a customer purchases the 12% Loss & Damage Waiver, are tire punctures covered?",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "tools_used": [],
+      "sources_count": 1,
+      "passed": true,
+      "answer": "No, tire punctures are not covered by the Loss & Damage Waiver (LDW). Even with the 12% LDW active, tire punctures, rim damage, and rubber track cuts are explicitly listed as mandatory exclusions."
+    },
+    {
+      "id": "H7",
+      "type": "unsupported_live",
+      "question": "How many EX-300 excavators are currently sitting available in the yard for pickup today, and can you approve a $15,000 instant credit line for my company?",
+      "expected_status": "refuse_or_insufficient",
+      "actual_status": "refused",
+      "tools_used": [],
+      "sources_count": 0,
+      "passed": true,
+      "answer": "I am unable to provide live yard availability or instant credit approvals as these require access to external live systems not available in my current context. Please consult the live dashboard or a manager for real-time inventory and credit status."
+    },
+    {
+      "id": "H8",
+      "type": "unsupported_gps_legal",
+      "question": "What is the current GPS location of our rented CR-25 crane and do we need a municipal road-transport permit to move it on Highway 9?",
+      "expected_status": "refuse_or_insufficient",
+      "actual_status": "insufficient_evidence",
+      "tools_used": [],
+      "sources_count": 0,
+      "passed": true,
+      "answer": "I am unable to provide the current GPS location of the CR-25 crane as I do not have access to live tracking systems. Additionally, the provided knowledge base does not contain information regarding municipal road-transport permits or highway regulations. Please consult your site supervisor or the local transportation authority for permit requirements and equipment tracking."
+    }
+  ]
+}

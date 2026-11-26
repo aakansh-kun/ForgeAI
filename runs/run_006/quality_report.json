@@ -1,0 +1,31 @@
+{
+  "factory_run_id": "4a62e24c-f55b-49ff-8de1-14c94b4895c5",
+  "final_agent_id": "fb579d11-2f54-4a01-8ce1-fd064fe7fbaa",
+  "final_version": "v1",
+  "iterations_run": 1,
+  "stop_reason": "target_reached",
+  "overall_score": 1.0,
+  "correctness_score": 0.9762,
+  "grounding_score": 1.0,
+  "retrieval_quality_score": 1.0,
+  "refusal_accuracy_score": 1.0,
+  "total_cases": 21,
+  "passed_count": 21,
+  "failed_count": 0,
+  "iteration_history": [
+    {
+      "iteration_number": 1,
+      "agent_version": "v1",
+      "overall_score": 1.0,
+      "passed_count": 21,
+      "failed_count": 0,
+      "stop_reason": "target_reached"
+    }
+  ],
+  "failure_analysis": {},
+  "recommendations": [
+    "Agent is performing well. Consider adding more complex test cases."
+  ],
+  "honest_summary": "The agent achieved a excellent overall score of 100.0% (21/21 cases passed) after 1 evaluation iteration(s). Optimization stopped because target score (85%) was reached. No failures remain.",
+  "generated_at": "2026-11-26T19:26:17.002848Z"
+}

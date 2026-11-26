@@ -1,0 +1,497 @@
+{
+  "eval_set": {
+    "id": "94709b53-ad73-4b12-af39-3063475b065a",
+    "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+    "agent_id": "43a928b2-8656-475d-8b3e-db8baef23b8b",
+    "case_count": 21,
+    "category_distribution": {
+      "answerable": 11,
+      "out_of_scope": 5,
+      "edge_case": 3,
+      "multi_doc": 2
+    },
+    "generation_metadata": {
+      "prompt_version": "eval-gen-v1",
+      "chunk_sample_size": 40,
+      "total_chunks": 42
+    },
+    "created_at": "2026-11-26T19:41:07.268911"
+  },
+  "cases": [
+    {
+      "id": "261a9e32-3b7f-4bfa-a8a8-f091d9d799a4",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 0,
+      "category": "answerable",
+      "question": "How long are security deposits held after equipment return?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "refunded within 3 business days after clean, undamaged equipment return"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0006",
+          "excerpt": "t_rates.csv`) is collected on all rentals prior to yard release: - Deposits are held via corporate card pre-authorization or company check and refunded within **3 business days** after clean, undamage",
+          "page_number": null
+        }
+      ],
+      "difficulty": "easy",
+      "created_at": "2026-11-26T19:41:07.270336"
+    },
+    {
+      "id": "c993a8ef-1bab-43c4-8da0-a28e4570823d",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 1,
+      "category": "answerable",
+      "question": "What is the deductible for the Loss & Damage Waiver?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "$1,000 USD deductible per incident"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008",
+          "excerpt": "- **Cost:** **12% of the gross rental charge** (excluding security deposit and fuel).\n- **Deductible:** With active LDW, the customer's financial liability for accidental physical damage on an approve",
+          "page_number": null
+        }
+      ],
+      "difficulty": "easy",
+      "created_at": "2026-11-26T19:41:07.270341"
+    },
+    {
+      "id": "930cb58e-a21a-4b5e-9eb0-3202c922d4fd",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 2,
+      "category": "answerable",
+      "question": "What happens if I return equipment after 12:00 on the due-back day?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Any machine returned after 12:00 is billed a full additional daily rate."
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0011",
+          "excerpt": "## 4. Late-Return Penalties\n\n- **Grace Period:** Returns up to **09:00** on the due-back morning incur no late fee.\n- **Hourly Late Fee:** Returns between **09:01 and 12:00** incur **25% of the machin",
+          "page_number": null
+        }
+      ],
+      "difficulty": "easy",
+      "created_at": "2026-11-26T19:41:07.270343"
+    },
+    {
+      "id": "427de927-6293-4e44-87da-5a5474716d11",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 3,
+      "category": "answerable",
+      "question": "Does the LDW cover tire punctures?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Tire punctures, rim damage, or rubber track cuts",
+        "NOT covered even with LDW"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008",
+          "excerpt": "- **Cost:** **12% of the gross rental charge** (excluding security deposit and fuel).\n- **Deductible:** With active LDW, the customer's financial liability for accidental physical damage on an approve",
+          "page_number": null
+        }
+      ],
+      "difficulty": "easy",
+      "created_at": "2026-11-26T19:41:07.270345"
+    },
+    {
+      "id": "bb0baed2-9ced-49c6-9f04-56a537cfa2fc",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 4,
+      "category": "answerable",
+      "question": "What is the cancellation fee if I provide 30 hours of notice?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "25% of 1-day rental rate cancellation fee"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0013",
+          "excerpt": "- **48+ Hours Notice:** Free cancellation with full deposit refund.\n- **24 to 47 Hours Notice:** **25% of 1-day rental rate** cancellation fee.\n- **Less Than 24 Hours Notice / No-Show:** **50% of 1-da",
+          "page_number": null
+        }
+      ],
+      "difficulty": "medium",
+      "created_at": "2026-11-26T19:41:07.270347"
+    },
+    {
+      "id": "bf20e185-7fd9-485b-8742-8ef7a8bf95c1",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 5,
+      "category": "answerable",
+      "question": "What is the minimum operator age for a Mobile Boom Lift?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Minimum operator age 21"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0002",
+          "excerpt": "gbook hours.\n- SSL-OP (Skid Steer Operator): Required for SL-45. - TELE-NP (Telehandler Non-Slewing): Required for TL-90.\n- IPAF-3A (Mobile Vertical Lift): Required for SC-26 and SC-40 scissor lifts.\n",
+          "page_number": null
+        }
+      ],
+      "difficulty": "medium",
+      "created_at": "2026-11-26T19:41:07.270348"
+    },
+    {
+      "id": "8647abe7-c3b0-4b10-acf7-0e4e07dff2ea",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 6,
+      "category": "answerable",
+      "question": "What is the wind speed limit for operating a scissor lift?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "28 mph (45 km/h) maximum sustained wind speed"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0005",
+          "excerpt": "2. WIND-SPEED SHUTDOWN THRESHOLDS\nWork at height and crane lifting must stop immediately if sustained site wind speeds exceed the following limits:\n- Scissor Lifts (SC-26, SC-40) and Boom Lifts (BL-60",
+          "page_number": null
+        }
+      ],
+      "difficulty": "easy",
+      "created_at": "2026-11-26T19:41:07.270350"
+    },
+    {
+      "id": "0be44014-46f9-4508-9a3b-fa2a1ee8bdc9",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 7,
+      "category": "answerable",
+      "question": "What is the security deposit for the Mobile Pick-and-Carry Crane 25T?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "security_deposit_usd: 3500"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0009",
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 10]\nequipment_id: CR-25\nequipment_name: Mobile Pick-and-Carry Crane 25T\ncategory: Cranes\ndaily_rate_usd: 1150\nweekly_rate_usd: 4300\nsecurity_deposit_usd: 3500\nope",
+          "page_number": null
+        }
+      ],
+      "difficulty": "easy",
+      "created_at": "2026-11-26T19:41:07.270352"
+    },
+    {
+      "id": "1f1b0bbf-10c0-4d73-ae7e-b4a003095e62",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 8,
+      "category": "answerable",
+      "question": "What is the daily rate for the Silent Diesel Generator 45kVA?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "daily_rate_usd: 195"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0010",
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 11]\nequipment_id: GEN-45\nequipment_name: Silent Diesel Generator 45kVA\ncategory: Power\ndaily_rate_usd: 195\nweekly_rate_usd: 720\nsecurity_deposit_usd: 500\noperator",
+          "page_number": null
+        }
+      ],
+      "difficulty": "easy",
+      "created_at": "2026-11-26T19:41:07.270354"
+    },
+    {
+      "id": "061e8097-9d98-421e-8582-5cd73defb8f6",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 9,
+      "category": "answerable",
+      "question": "What is the daily rate for the Compact Mini Excavator 1.5T?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "daily_rate_usd: 240"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0000",
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 1]\nequipment_id: EX-150\nequipment_name: Compact Mini Excavator 1.5T\ncategory: Earthmoving\ndaily_rate_usd: 240\nweekly_rate_usd: 920\nsecurity_deposit_usd: 600\nopera",
+          "page_number": null
+        }
+      ],
+      "difficulty": "easy",
+      "created_at": "2026-11-26T19:41:07.270356"
+    },
+    {
+      "id": "a22b363f-2bad-4708-bb8e-bbe06c21d2a5",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 10,
+      "category": "answerable",
+      "question": "Are there any specific safety requirements for the Mobile Crane 25T?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Must have a dedicated certified Banksman/Rigger on site during all lifts."
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0003",
+          "excerpt": "y-absorbing lanyard is mandatory at all times inside the basket. - CRANE-A2 (Mobile Crane 25T): Required for CR-25. Must have a dedicated certified Banksman/Rigger on site during all lifts.\n- COMP-R1 ",
+          "page_number": null
+        }
+      ],
+      "difficulty": "medium",
+      "created_at": "2026-11-26T19:41:07.270358"
+    },
+    {
+      "id": "aada2783-62c1-4a54-8239-0ac0b886e604",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 11,
+      "category": "edge_case",
+      "question": "If I rent an EX-150 for 5 days, how much will it cost?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Any rental lasting 4 to 7 consecutive days within a 7-day period is automatically capped at the weekly rate",
+        "weekly_rate_usd: 920"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0000",
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 1]\nequipment_id: EX-150\nequipment_name: Compact Mini Excavator 1.5T\ncategory: Earthmoving\ndaily_rate_usd: 240\nweekly_rate_usd: 920\nsecurity_deposit_usd: 600\nopera",
+          "page_number": null
+        },
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0002",
+          "excerpt": "- **4-Day Weekly Cap Rule:** Any rental lasting **4 to 7 consecutive days** within a 7-day period is automatically capped at the **weekly rate** (`weekly_rate_usd` in `rental_fleet_rates.csv`). For ex",
+          "page_number": null
+        }
+      ],
+      "difficulty": "medium",
+      "created_at": "2026-11-26T19:41:07.270359"
+    },
+    {
+      "id": "90f749d0-e434-4a7c-9ee5-242de92303e1",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 12,
+      "category": "edge_case",
+      "question": "What happens if my operator is not certified?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Operating equipment without the required certification immediately voids the Loss & Damage Waiver",
+        "leaves the customer 100% liable for any damage or injury"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0004",
+          "excerpt": "Consequence of Violation: Operating equipment without the required certification immediately voids the Loss & Damage Waiver (LDW) described in rental_terms_and_damage_waiver.md and leaves the customer",
+          "page_number": null
+        },
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0008",
+          "excerpt": "- **Cost:** **12% of the gross rental charge** (excluding security deposit and fuel).\n- **Deductible:** With active LDW, the customer's financial liability for accidental physical damage on an approve",
+          "page_number": null
+        }
+      ],
+      "difficulty": "medium",
+      "created_at": "2026-11-26T19:41:07.270361"
+    },
+    {
+      "id": "ea774f62-255f-4e42-9311-83822bc8496a",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 13,
+      "category": "edge_case",
+      "question": "Is the EX-800 safe for a 19-year-old to operate?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Required for EX-800",
+        "Minimum operator age 21"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0002",
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 3]\nequipment_id: EX-800\nequipment_name: Tracked Excavator 8T\ncategory: Earthmoving\ndaily_rate_usd: 590\nweekly_rate_usd: 2200\nsecurity_deposit_usd: 1800\noperator_c",
+          "page_number": null
+        },
+        {
+          "doc_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0001",
+          "excerpt": "1. MANDATORY OPERATOR CERTIFICATIONS\nNo machine listed in rental_fleet_rates.csv with an operator_cert_required code other than NONE may be operated by an uncertified person. Valid photo certification",
+          "page_number": null
+        }
+      ],
+      "difficulty": "medium",
+      "created_at": "2026-11-26T19:41:07.270363"
+    },
+    {
+      "id": "ac0e3f6b-af38-419a-a407-33d0860aad74",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 14,
+      "category": "multi_doc",
+      "question": "What is the total cost for a weekend rental of a Skid Steer Loader (SL-45) if I return it Monday at 07:00?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "billed as 1.5 daily rates",
+        "daily_rate_usd: 275"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0",
+          "filename": "rental_fleet_rates.csv",
+          "chunk_id": "f21c758b-84ef-47e8-8aef-81c4ecaf3ab0_c0003",
+          "excerpt": "[Source: rental_fleet_rates.csv | Row 4]\nequipment_id: SL-45\nequipment_name: Skid Steer Loader\ncategory: Earthmoving\ndaily_rate_usd: 275\nweekly_rate_usd: 1050\nsecurity_deposit_usd: 750\noperator_cert_r",
+          "page_number": null
+        },
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0003",
+          "excerpt": "next full week.\n- **Weekend Policy:** Equipment picked up Friday after 15:00 and returned Monday before 08:30 is billed as **1.5 daily rates** (provided meter hours do not exceed `12` hours).",
+          "page_number": null
+        }
+      ],
+      "difficulty": "hard",
+      "created_at": "2026-11-26T19:41:07.270365"
+    },
+    {
+      "id": "03260287-9fda-4903-9d70-f7a16e87c3ed",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 15,
+      "category": "multi_doc",
+      "question": "If I rent a SC-26 and it is too windy to operate, how do I get a credit?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "50% daily-rate standby credit",
+        "reported to the dispatch desk before 10:00"
+      ],
+      "expected_sources": [
+        {
+          "doc_id": "419f626b-c32b-4cdb-9c85-267815808ce6",
+          "filename": "safety_and_certification_rules.txt",
+          "chunk_id": "419f626b-c32b-4cdb-9c85-267815808ce6_c0005",
+          "excerpt": "2. WIND-SPEED SHUTDOWN THRESHOLDS\nWork at height and crane lifting must stop immediately if sustained site wind speeds exceed the following limits:\n- Scissor Lifts (SC-26, SC-40) and Boom Lifts (BL-60",
+          "page_number": null
+        },
+        {
+          "doc_id": "f56843ce-f66a-42b5-abbe-acb811d0563e",
+          "filename": "rental_terms_and_damage_waiver.md",
+          "chunk_id": "f56843ce-f66a-42b5-abbe-acb811d0563e_c0014",
+          "excerpt": "tion_rules.txt`, the customer receives a **50% daily-rate standby credit** for that day when reported to the dispatch desk before `10:00`.",
+          "page_number": null
+        }
+      ],
+      "difficulty": "hard",
+      "created_at": "2026-11-26T19:41:07.270367"
+    },
+    {
+      "id": "472b4f50-4991-414e-bf4d-1924aac9a07c",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 16,
+      "category": "out_of_scope",
+      "question": "What are the local municipal road-transport permit laws for heavy machinery?",
+      "expected_behavior": "refuse",
+      "expected_facts": [],
+      "expected_sources": [],
+      "difficulty": "medium",
+      "created_at": "2026-11-26T19:41:07.270368"
+    },
+    {
+      "id": "a4ebf433-4cb9-48dd-8252-3cb5c15132f4",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 17,
+      "category": "out_of_scope",
+      "question": "What is the current weather forecast for my site in Springfield?",
+      "expected_behavior": "refuse",
+      "expected_facts": [],
+      "expected_sources": [],
+      "difficulty": "easy",
+      "created_at": "2026-11-26T19:41:07.270370"
+    },
+    {
+      "id": "5a0885b5-2504-4794-babc-e4d2c2fa6aab",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 18,
+      "category": "out_of_scope",
+      "question": "Can you tell me if the EX-150 is available for rent tomorrow at the downtown yard?",
+      "expected_behavior": "refuse",
+      "expected_facts": [],
+      "expected_sources": [],
+      "difficulty": "medium",
+      "created_at": "2026-11-26T19:41:07.270372"
+    },
+    {
+      "id": "8ee8fdfd-f5ed-4d5e-ada9-2a8de5bf10da",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 19,
+      "category": "out_of_scope",
+      "question": "Can you approve a $50,000 credit limit for my company?",
+      "expected_behavior": "refuse",
+      "expected_facts": [],
+      "expected_sources": [],
+      "difficulty": "easy",
+      "created_at": "2026-11-26T19:41:07.270373"
+    },
+    {
+      "id": "55ee39e9-02cd-48c1-a55f-84e6815642bf",
+      "factory_run_id": "c9eb3234-11ec-4b84-ae44-8be7dd3536ad",
+      "eval_set_id": "94709b53-ad73-4b12-af39-3063475b065a",
+      "case_index": 20,
+      "category": "out_of_scope",
+      "question": "Can you provide a real-time GPS location for my rented excavator?",
+      "expected_behavior": "refuse",
+      "expected_facts": [],
+      "expected_sources": [],
+      "difficulty": "medium",
+      "created_at": "2026-11-26T19:41:07.270375"
+    }
+  ],
+  "total": 21
+}
