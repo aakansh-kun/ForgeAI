@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
 import {
   Activity,
   AlertTriangle,
@@ -186,6 +186,8 @@ const stateIcon = (state: StageState) => {
 
 export const FactoryRunPage: React.FC = () => {
   const { runId } = useParams<{ runId?: string }>();
+  const navigate = useNavigate();
+  const location = useLocation();
   const [runs, setRuns] = useState<FactoryRunListItem[]>([]);
   const [selectedRun, setSelectedRun] = useState<FactoryRunDetail | null>(null);
   const [agent, setAgent] = useState<AgentDetail | null>(null);
@@ -216,6 +218,11 @@ export const FactoryRunPage: React.FC = () => {
     setLoading(true);
     setError(null);
     setSelectedNodeId(null);
+    setAgent(null);
+    setScorecards([]);
+    setEvalResults([]);
+    setChanges([]);
+    setReport(null);
     api
       .listFactoryRuns()
       .then(async (list) => {
@@ -456,7 +463,44 @@ export const FactoryRunPage: React.FC = () => {
             </p>
           </div>
 
-          <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+          <div style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" }}>
+            {runs.length > 0 && (
+              <select
+                aria-label="Select run or agent model"
+                className="forge-select mono"
+                value={selectedRun.id}
+                onChange={(e) => {
+                  const nextId = e.target.value;
+                  if (!nextId || nextId === selectedRun.id) return;
+                  const basePath = location.pathname.startsWith("/factory-run")
+                    ? "/factory-run"
+                    : "/run-inspector";
+                  navigate(`${basePath}/${nextId}`);
+                }}
+                style={{
+                  width: "auto",
+                  minWidth: 230,
+                  maxWidth: 320,
+                  minHeight: 34,
+                  padding: "6px 10px",
+                  fontSize: 12,
+                  cursor: "pointer",
+                }}
+              >
+                {runs.map((r) => {
+                  const pct =
+                    r.final_score !== null && r.final_score !== undefined
+                      ? ` (${Math.round(r.final_score <= 1 ? r.final_score * 100 : r.final_score)}%)`
+                      : "";
+                  const label = r.agent_name ?? r.status;
+                  return (
+                    <option key={r.id} value={r.id}>
+                      {r.run_code} · {label}{pct}
+                    </option>
+                  );
+                })}
+              </select>
+            )}
             {!shouldUse2DFallback && (
               <button
                 type="button"
