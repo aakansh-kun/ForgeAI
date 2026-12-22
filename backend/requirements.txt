@@ -10,5 +10,7 @@ python-dotenv>=1.0.1
 pypdf>=5.0.0
 faiss-cpu>=1.9.0
 torch==2.5.1+cpu; sys_platform == "linux"
-sentence-transformers>=3.0.0
+transformers==4.46.3; sys_platform == "linux"
+sentence-transformers==3.3.1; sys_platform == "linux"
+sentence-transformers>=3.0.0; sys_platform != "linux"
 pytest>=8.0.0
