@@ -1,0 +1,9 @@
+{
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dimension": 384,
+  "count": 2,
+  "chunk_ids": [
+    "53784113-5882-42a8-9684-53bf64caf55a_c0000",
+    "53784113-5882-42a8-9684-53bf64caf55a_c0001"
+  ]
+}

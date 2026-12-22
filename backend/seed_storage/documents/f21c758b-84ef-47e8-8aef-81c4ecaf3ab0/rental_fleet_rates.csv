@@ -1,0 +1,19 @@
+equipment_id,equipment_name,category,daily_rate_usd,weekly_rate_usd,security_deposit_usd,operator_cert_required,weight_tons,max_reach_or_capacity
+EX-150,Compact Mini Excavator 1.5T,Earthmoving,240,920,600,EXC-CAT1,1.6,3.8m dig depth
+EX-300,Mini Excavator 3.5T,Earthmoving,380,1420,1000,EXC-CAT1,3.5,5.1m dig depth
+EX-800,Tracked Excavator 8T,Earthmoving,590,2200,1800,EXC-CAT2,8.2,6.9m dig depth
+SL-45,Skid Steer Loader,Earthmoving,275,1050,750,SSL-OP,3.1,950kg rated load
+TL-90,Telescopic Handler 9m,Material Handling,410,1540,1200,TELE-NP,7.8,9.0m lift / 3500kg
+SC-26,Electric Scissor Lift 26ft,Aerial Lift,135,480,350,IPAF-3A,1.9,7.9m platform height
+SC-40,Rough Terrain Scissor Lift 40ft,Aerial Lift,225,840,550,IPAF-3A,4.4,12.2m platform height
+BL-60,Articulated Boom Lift 60ft,Aerial Lift,460,1720,1400,IPAF-3B,9.6,18.3m working height
+BL-80,Telescopic Boom Lift 80ft,Aerial Lift,680,2550,2000,IPAF-3B,15.8,24.4m working height
+CR-25,Mobile Pick-and-Carry Crane 25T,Cranes,1150,4300,3500,CRANE-A2,22.5,25000kg max lift
+GEN-45,Silent Diesel Generator 45kVA,Power,195,720,500,NONE,1.2,45kVA 3-phase
+GEN-120,Towable Diesel Generator 120kVA,Power,360,1350,900,NONE,2.3,120kVA 3-phase
+COMP-185,Portable Air Compressor 185CFM,Air & Compaction,145,540,400,NONE,0.9,185 CFM @ 100 PSI
+ROL-30,Tandem Vibratory Roller 3T,Air & Compaction,260,980,700,COMP-R1,3.0,1200mm drum width
+LT-4K,LED Light Tower 4000W,Site Lighting,95,350,250,NONE,0.7,4x1000W LED mast
+PUMP-6D,Trash Dewatering Pump 6-inch,Pumping,180,680,450,NONE,0.6,1600 GPM
+FORK-30,Rough Terrain Forklift 3T,Material Handling,295,1120,800,FORK-RT,4.6,3000kg @ 500mm
+DUMP-6T,Articulated Site Dumper 6T,Earthmoving,320,1200,850,DUMP-S1,4.4,6000kg payload

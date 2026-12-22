@@ -6,6 +6,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 ROOT_DIR = Path(__file__).resolve().parents[3]
+BACKEND_DIR = Path(__file__).resolve().parents[2]
 IS_VERCEL = bool(os.environ.get("VERCEL"))
 
 
@@ -17,7 +18,7 @@ def _prepare_vercel_runtime() -> tuple[str, str, str]:
 
     dst_db = runtime_root / "forgeai.db"
     if not dst_db.exists():
-        for cand in (ROOT_DIR / "backend" / "forgeai.db", Path("forgeai.db")):
+        for cand in (BACKEND_DIR / "forgeai.db", ROOT_DIR / "backend" / "forgeai.db", Path("forgeai.db")):
             if cand.exists():
                 shutil.copy2(cand, dst_db)
                 break
@@ -31,11 +32,14 @@ def _prepare_vercel_runtime() -> tuple[str, str, str]:
             dst_runs.mkdir(parents=True, exist_ok=True)
 
     dst_storage = runtime_root / "storage"
-    if not dst_storage.exists():
-        src_storage = ROOT_DIR / "storage"
-        if src_storage.exists():
-            shutil.copytree(src_storage, dst_storage, dirs_exist_ok=True)
-        else:
+    if not (dst_storage / "indexes").exists():
+        copied = False
+        for src_storage in (BACKEND_DIR / "seed_storage", ROOT_DIR / "storage", Path("seed_storage")):
+            if src_storage.exists() and (src_storage / "indexes").exists():
+                shutil.copytree(src_storage, dst_storage, dirs_exist_ok=True)
+                copied = True
+                break
+        if not copied:
             dst_storage.mkdir(parents=True, exist_ok=True)
 
     return f"sqlite:///{dst_db}", str(dst_runs), str(dst_storage)

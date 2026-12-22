@@ -491,7 +491,29 @@ class KnowledgeService:
 
         store = self._vector_store(kb_id)
         if not store.exists():
-            raise KnowledgeError("Persisted FAISS index is missing. Rebuild the index.", status_code=404)
+            # Auto-rebuild FAISS index from persisted DocumentChunk rows if missing on disk
+            db_chunks = (
+                db.query(DocumentChunk)
+                .filter(DocumentChunk.knowledge_base_id == kb_id)
+                .order_by(DocumentChunk.vector_index.asc(), DocumentChunk.chunk_index.asc())
+                .all()
+            )
+            if not db_chunks:
+                raise KnowledgeError("Persisted FAISS index is missing. Rebuild the index.", status_code=404)
+            try:
+                texts = [c.text for c in db_chunks]
+                chunk_ids_for_index = [c.id for c in db_chunks]
+                vectors = self.embedding_service.embed_texts(texts)
+                store.create_and_persist(vectors, chunk_ids_for_index, self.embedding_service.model_name)
+                for idx_pos, chunk_row in enumerate(db_chunks):
+                    chunk_row.vector_index = idx_pos
+                db.commit()
+                logger.info("Auto-rebuilt missing FAISS index for KB '%s' (%d chunks)", kb_id, len(db_chunks))
+            except (EmbeddingError, VectorStoreError) as exc:
+                raise KnowledgeError(
+                    f"Persisted FAISS index is missing and auto-rebuild failed: {exc}",
+                    status_code=500,
+                ) from exc
 
         try:
             q_vec = self.embedding_service.embed_query(query)

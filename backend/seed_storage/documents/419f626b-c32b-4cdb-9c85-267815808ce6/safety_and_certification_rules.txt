@@ -1,0 +1,29 @@
+Crestline Equipment Rentals — Safety & Operator Certification Rules
+Document ID: CR-SAFE-2026
+
+1. MANDATORY OPERATOR CERTIFICATIONS
+No machine listed in rental_fleet_rates.csv with an operator_cert_required code other than NONE may be operated by an uncertified person. Valid photo certification must be presented at pickup or delivery:
+- EXC-CAT1 (Compact Excavator <5T): Required for EX-150 and EX-300. Minimum operator age 18.
+- EXC-CAT2 (Heavy Excavator >=5T): Required for EX-800. Minimum operator age 21 and 40 documented logbook hours.
+- SSL-OP (Skid Steer Operator): Required for SL-45.
+- TELE-NP (Telehandler Non-Slewing): Required for TL-90.
+- IPAF-3A (Mobile Vertical Lift): Required for SC-26 and SC-40 scissor lifts.
+- IPAF-3B (Mobile Boom Lift): Required for BL-60 and BL-80 articulated/telescopic boom lifts. Minimum operator age 21; full-body harness with energy-absorbing lanyard is mandatory at all times inside the basket.
+- CRANE-A2 (Mobile Crane 25T): Required for CR-25. Must have a dedicated certified Banksman/Rigger on site during all lifts.
+- COMP-R1 (Ride-On Roller): Required for ROL-30.
+- FORK-RT (Rough Terrain Forklift): Required for FORK-30.
+- DUMP-S1 (Site Dumper): Required for DUMP-6T.
+
+Consequence of Violation: Operating equipment without the required certification immediately voids the Loss & Damage Waiver (LDW) described in rental_terms_and_damage_waiver.md and leaves the customer 100% liable for any damage or injury.
+
+2. WIND-SPEED SHUTDOWN THRESHOLDS
+Work at height and crane lifting must stop immediately if sustained site wind speeds exceed the following limits:
+- Scissor Lifts (SC-26, SC-40) and Boom Lifts (BL-60, BL-80): 28 mph (45 km/h) maximum sustained wind speed.
+- Mobile Crane (CR-25): 20 mph (32 km/h) maximum sustained wind speed.
+When operations are halted by these thresholds, customers may apply for the 50% weather-delay standby credit under rental_terms_and_damage_waiver.md Section 5.
+
+3. DAILY PRE-START INSPECTION
+Operators must complete a walk-around inspection before each shift covering hydraulic hoses, tire/track condition, emergency stop buttons, backup alarms, and fluid levels. Any defect must be reported to Crestline Maintenance before operating.
+
+4. BOUNDARIES & EXTERNAL ADVICE
+Crestline does not provide municipal road-transport permit legal advice, live site weather forecasts, or real-time GPS telematics through policy documentation.
